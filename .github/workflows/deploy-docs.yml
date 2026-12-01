@@ -1,13 +1,20 @@
-name: 部署到 Netlify
+
+name: 部署到 Netlify 和阿里云 OSS
 
 on:
   push:
     branches:
       - main
+  workflow_dispatch:
+
+concurrency:
+  group: docs-production-deploy
+  cancel-in-progress: false
 
 jobs:
-  deploy-to-netlify:
+  deploy-docs:
     runs-on: ubuntu-latest
+
     steps:
       - name: 检出代码
         uses: actions/checkout@v4
@@ -20,16 +27,22 @@ jobs:
           node-version: 22
           cache: npm
 
-      - name: 安装依赖 (保留你的遗留依赖处理)
+      - name: 安装依赖
         run: |
           corepack enable
           npm install --legacy-peer-deps
 
-      - name: 构建文档 (分配 6GB 内存防止 GitHub Actions 内存溢出)
+      - name: 构建文档
         env:
           NODE_OPTIONS: --max_old_space_size=6144
         run: npm run docs:build
 
+      - name: 检查构建产物
+        run: |
+          test -s src/.vuepress/dist/index.html
+          du -sh src/.vuepress/dist
+
+      # 原有的 Netlify 部署
       - name: 部署到 Netlify
         uses: nwtgck/actions-netlify@v3.0
         with:
@@ -38,3 +51,37 @@ jobs:
         env:
           NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
           NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+
+      # 新增：安装阿里云 OSS 官方命令行工具
+      - name: 安装 ossutil 2.0
+        run: |
+          curl -fsSL \
+            https://gosspublic.alicdn.com/ossutil/v2/2.4.1/ossutil-2.4.1-linux-amd64.zip \
+            -o ossutil.zip
+
+          echo "57ee4c56796a40144acd6b0b96b53b4ba75e5cec09c01d8d0313c09a5524022f  ossutil.zip" \
+            | sha256sum -c -
+
+          unzip -q ossutil.zip
+          sudo install -m 755 \
+            ossutil-2.4.1-linux-amd64/ossutil \
+            /usr/local/bin/ossutil
+
+          ossutil --version
+
+      # 新增：同步构建产物到阿里云 OSS
+      - name: 部署到阿里云 OSS
+        env:
+          OSS_ACCESS_KEY_ID: ${{ secrets.OSS_ACCESS_KEY_ID }}
+          OSS_ACCESS_KEY_SECRET: ${{ secrets.OSS_ACCESS_KEY_SECRET }}
+          OSS_BUCKET: ${{ secrets.OSS_BUCKET }}
+          OSS_REGION: ${{ secrets.OSS_REGION }}
+        run: |
+          test -n "$OSS_BUCKET"
+          test -n "$OSS_REGION"
+          test -s src/.vuepress/dist/index.html
+
+          ossutil sync src/.vuepress/dist/ \
+            "oss://${OSS_BUCKET}/" \
+            --region "$OSS_REGION" \
+            --force
