@@ -67,7 +67,7 @@ jobs:
             ossutil-2.4.1-linux-amd64/ossutil \
             /usr/local/bin/ossutil
 
-          ossutil --version
+          ossutil version
 
       # 新增：同步构建产物到阿里云 OSS
       - name: 部署到阿里云 OSS
