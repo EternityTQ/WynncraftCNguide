@@ -5,13 +5,13 @@ icon: skull
 
 ## 任务信息 / Information
 任务等级：Level 33 / 推荐等级：Level 33
-任务时长：中等 / 任务难度：中等
+任务时长：长 / 任务难度：中等
 中文译名：沙海帝国
 
 
 ## 奖励清单 / Rewards
 
-+ 10500 经验值![=20x](/assets/icon/Experience_Orb.gif)
++ 10000 经验值![=20x](/assets/icon/Experience_Orb.gif)
 + 192 绿宝石![=20x](/assets/icon/Emerald.png)
 + 1 Sand-Swept Tomb地牢钥匙
 + 1 Hashr's Bone(SST通关奖励)

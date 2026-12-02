@@ -1,72 +1,78 @@
 ---
-title: Ensemble of Hope (level 118)
+title: Ensemble of Hope (Level 118)
 icon: scroll
 ---
 
 ## 任务信息 / Information
-任务等级：Level 106 / 推荐等级： Level 106 
-任务时长：长 / 任务难度：中等 
+任务等级：Level 118 / 推荐等级： Level 118
+任务时长：长 / 任务难度：困难
 中文译名：
+前置任务：[Overture to Despair (Level 116)](/quests/lvl111-120/level%20116%20-%20overture%20to%20despair.html)
 
 ## 奖励清单 / Rewards
 
-+ 13500000 经验值![=20x](/assets/icon/Experience_Orb.gif)
-+ 8192 绿宝石![=20x](/assets/icon/Emerald.png)
++ 41000000 经验值![=20x](/assets/icon/Experience_Orb.gif)
++ 16384 绿宝石![=20x](/assets/icon/Emerald.png)
++ 1个 Dimachaerus
++ 解锁 Aelumia Citadel
 
-### Step 1 接取任务
+### Step 1 突袭 Auburn 森林升降梯
 ---
 
+在 Hyloch 旅馆 5 号房 <CC>-1370 109 -1248</CC> 和队友碰面商讨对策，随后前往 Auburn 森林升降梯 <CC>-1592 124 -1056</CC> 选择 `Let's do this!`。
 
-### Step 2 XXXX
+在 <CC>-1615 124 -1037</CC> 迎战守护升降梯的 **6 波士兵**（最后一波包含 120 级 Boss `Royal Dam Wings Commander Kaezu`，1,225,000 HP）。打赢后去 <CC>-1610 124 -1051</CC> 再次和队友交谈。
+
+### Step 2 前往 Canopy 新基地筹划
 ---
 
+前往 Mistwoods 寻找 Canopy 的新藏身处 <CC>-1459 31 -549</CC>，走进基地到高处的 <CC>-1455 39 -535</CC> 找 <NPC>Rex</NPC> 和 <NPC>Azael</NPC> 选择 `Sure!` 参与作战会议。
 
-### Step 3 XXXX
+商定“分头佯攻与自首牵制”的计划后，前往 <CC>-1490 37 -525</CC> 在床铺 <CC>-1489 35 -525</CC> 右键休息等待数日。
+
+### Step 3 再访报刊亭并自首入狱
 ---
 
+回到 Hyloch 报刊亭 <CC>-1323 108 -1265</CC> 找老板 <NPC>Newspaper Merchant</NPC><CC>-1325 108 -1270</CC> 对话，随后到门口 <CC>-1326 108 -1256</CC> 与 <NPC>Sui</NPC> 碰面并和追出来的 <NPC>Bleeding Rose</NPC> 谈话。
 
-### Step 4 XXXX
---- 
+回旅馆 <CC>-1370 109 -1248</CC> 的 5 号房 <CC>-1159 11 5511</CC> 床上 <CC>-1155 12 5498</CC> 睡一晚。醒来后独自前往城门 <CC>-1552 129 -959</CC> 向守军自首。
 
+:::tip 失误或掉线重返坐标
+从自首进牢房到后续镜中世界及逃出皇宫期间（Stage 11–17），如果中途阵亡、退队或离开任务场景，**只需回到城门 <CC>-1552 129 -959</CC> 即可重新传入当前阶段**。
+:::
 
-### Step 5 XXXX
+### Step 4 牢房与皇宫觐见女王
 ---
 
+被关进压制魔法的牢房后，攻击墙上的木盖 <CC>-1191 22 8287</CC> 打穿看一眼隔壁的 <NPC>Soosu</NPC>。很快 <NPC>Sovereign Two</NPC> 会来打开牢门，跟着她乘电梯来到女王会议室。
 
-### Step 6 XXXX
---- 
+站到长桌尽头与女王、Majin、Tasim、Zhiraok 对话（选项任意），等庆典暴乱爆发众人离去后，被 <NPC>Sovereign Two</NPC> 拉入她的镜中世界。
 
-
-### Step 7 XXXX
---- 
-
-
-### Step 8 XXXX
---- 
-
-
-### Step 9 XXXX
---- 
-
-
-### Step 10 XXXX
---- 
-
-
-### Step 11 XXXX
+### Step 5 穿过三块可能性碎片（镜像世界）
 ---
 
+在纯黑虚空里右键面前的镜子，随后在出现的多面镜子中**只选择完好无损的那面镜子**继续前进（碎裂的镜子点不动），接着依次穿过三块“可能性碎片”：
 
-### Step 12 XXXX
+1. **碎片一（被暗吞噬的 Wynn）**：沿着路穿过翡翠小道、Nivla 森林入口和 Detlas，途中避开或清理暗系怪物（注意 `Which Wroughts Flesh` 会把人抓起来高伤吞噬，被抓时**快速晃动鼠标视角**即可挣脱）。最后在 Detlas 东侧 <CC>-946 5 8682</CC> 右键镜子离开。
+2. **碎片二（被光吞噬的 Gavel）**：一路穿过道路和 Cinfras 城墙，前往 Cinfras 东侧 <CC>-1000 8 9043</CC> 右键镜子离开。
+3. **碎片三（虚无的 Fruma 大门）**：来到空无一物的 Fruma 大门南端 <CC>-568 44 8828</CC> 右键镜子离开，看完紫色幻象后回到皇宫会议室。
+
+### Step 6 杀出皇宫前往安全区
 ---
 
+Two 离开后，一路打穿驻守的皇宫士兵（110–130 级水/雷/土/风/火各属性守卫与 Gendarme 精英）逃出皇宫大门。
 
-### Step 13 XXXX
+在宫殿外 <CC>-1625 129 -764</CC> 找到 <NPC>Rurie</NPC>，跟着他穿过墙洞来到市场广场安全区 <CC>-1577 128 -773</CC>（找 <CC>-1556 129 -770</CC> 的 Rurie 对话）。
+
+### Step 7 确认安全区众人状况
 ---
 
+在安全区里必须把以下 **3 个人全部对话一遍** 才能继续推进：
++ <NPC>Yuman</NPC>：<CC>-1563 129 -796</CC>
++ <NPC>Yulie</NPC>：<CC>-1545 129 -785</CC>
++ <NPC>Captain Fuhue</NPC>：<CC>-1539 129 -813</CC>
 
-### Step 14 XXXX
----
+全部聊完后走进充当指挥部的银行 <CC>-1569 129 -813</CC> 与各位领袖交谈，最后跟着 <NPC>Rurie</NPC> 从隧道 <CC>-1551 129 -795</CC> 出发前往 Hyloch，任务完成。
 
 
 ## 剧情省流 / Summary
@@ -89,3 +95,7 @@ icon: scroll
 回到现实后，冒险者在一路击败了皇宫士兵、波浪赐福的士兵、皇宫雷电使者以及各种宪兵骑士等皇家守卫后，成功逃出了皇宫。Rurie队长在门外接应，将冒险者带到了市场广场的安全区。Rurie通报说他们已经成功控制了广场，但牺牲了三名战友。在安全区内，冒险者看到了干劲十足的Yuman、被繁琐排班表搞得焦头烂额的Yulie，以及正在抱怨物资乱放的Fuhue队长。
 
 冒险者来到充当指挥中心的银行，见到了Azael、Quill和Yusanu。他们的神色异常凝重，因为负责袭击城门的第一小队在突袭后便彻底失去了联系。就在这时，Rurie队长带来了一个令人不安的消息：Hyloch街道上已经挤满了皇家士兵，民众被强行聚集在庆典广场上，而Sovereign Majin和女王极有可能就在现场。Yusanu听后陷入了极度的恐慌，担忧朋友们的安危。面对紧迫的局势，冒险者挺身而出，自告奋勇前往Hyloch进行营救。Rurie队长立刻为冒险者指明了一条通往堡垒外部的秘密地道，冒险者义无反顾地踏上了营救同伴的未知旅途。
+
+:::info 来源说明
+本页任务流程文字参考自官方 [Wynncraft Wiki - Ensemble of Hope](https://wynncraft.wiki.gg/wiki/Ensemble_of_Hope)。
+:::

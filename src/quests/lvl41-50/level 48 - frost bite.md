@@ -5,12 +5,12 @@ icon: scroll
 
 ## 任务信息 / Information
 任务等级：Level 48 / 推荐等级： Level 48
-任务时长：中等 / 任务难度：简单
+任务时长：长 / 任务难度：中等
 中文译名：冰封的啮痕
 
 ## 奖励清单 / Rewards
 
-+ 60000 经验值![=20x](/assets/icon/Experience_Orb.gif)
++ 61000 经验值![=20x](/assets/icon/Experience_Orb.gif)
 + 640 绿宝石![=20x](/assets/icon/Emerald.png)
 + Glaciate(护腿) 
 

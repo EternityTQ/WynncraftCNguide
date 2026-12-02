@@ -1,72 +1,71 @@
 ---
-title: Apotheosis (level 119)
+title: Apotheosis (Level 119)
 icon: scroll
 ---
 
 ## 任务信息 / Information
-任务等级：Level 106 / 推荐等级： Level 106 
-任务时长：长 / 任务难度：中等 
+任务等级：Level 119 / 推荐等级： Level 119
+任务时长：长 / 任务难度：困难
 中文译名：
+前置任务：[Ensemble of Hope (Level 118)](/quests/lvl111-120/level%20118%20-%20ensemble%20of%20hope.html)
 
 ## 奖励清单 / Rewards
 
-+ 13500000 经验值![=20x](/assets/icon/Experience_Orb.gif)
-+ 8192 绿宝石![=20x](/assets/icon/Emerald.png)
++ 45000000 经验值![=20x](/assets/icon/Experience_Orb.gif)
++ 32768 绿宝石![=20x](/assets/icon/Emerald.png)
++ 4个 Ek Rune
++ 1个 Shattershard
++ 解锁 The Wartorn Palace（Raid 副本）
 
-### Step 1 接取任务
+:::danger 观前警告
+本任务包含三场非常艰难的BOSS战，务必准备好再来挑战！
+:::
+
+### Step 1 杀入 Hyloch 集结队友
 ---
 
+从正门进入 Hyloch <CC>-1351 106 -1210</CC> 进入戒严版城市（若中途离开或阵亡，可右键 <CC>-1350 106 -1216</CC> 处的传送点重返）。一路依次找出分散的队友：
 
-### Step 2 XXXX
+1. **Rex**：推进到 <CC>-1610 88 4963</CC> 触发剧情，击败雷属性队长，随后 Rex 会射开路障 <CC>-1620 88 4948</CC>。
+2. **Zeph**：顺着穿插在建筑间的路线来到 <CC>-1657 96 4975</CC>，帮 Zeph 击败火属性队长，他会打开路障 <CC>-1651 92 5002</CC>。
+3. **Cileon**：向西来到 <CC>-1671 100 5012</CC> 击败`Highlands Constable`，Cileon 会打开路障 <CC>-1699 102 4983</CC>。
+4. **Sui**：继续推进到 <CC>-1704 102 4975</CC> 再到 <CC>-1705 102 4956</CC> 与 Sui 汇合，随后过桥 <CC>-1703 101 4943</CC> 前往庆典广场 <CC>-1735 102 4910</CC>。
+
+### Step 2 击败 Sovereign Majin
 ---
 
+在广场听完女王打算用洪水淹没 Auburn 森林以及 Zhiraok 当场决裂的剧情后，Majin 会把其他队友传走并将你单独拉入星空领域。
 
-### Step 3 XXXX
+全力击败 <mob>Sovereign Majin</mob>（如果不小心阵亡，**前往 <CC>-1351 106 -1216</CC> 右键传送点即可直接重返 Majin Boss 战**）。
+
+打赢后掉落回庆典广场，与回归的队友和赶来的 <NPC>Rurie</NPC> 交谈。
+
+### Step 3 赶往大坝迎战 Tasim 与女王
 ---
 
+火速赶往大坝 <CC>-1593 126 -1235</CC> 阻止女王。Sui 跳下去用冰堵住决口后，你将连续经历两场硬仗（**这两场战斗若阵亡，回到大坝 <CC>-1600 123 -1237</CC> 右键传送点即可重返战斗**）：
 
-### Step 4 XXXX
---- 
+1. **第一战：击败 <mob>Sovereign Tasim</mob>**。
+2. **第二战：击败 <mob>Her Majesty</mob>（Fruma 女王）**。
 
 
-### Step 5 XXXX
+
+### Step 4 杀穿 Aelumia 堡垒前往皇宫
 ---
 
+大坝危机暂缓后，前往 Aelumia 堡垒大门 <CC>-1553 131 -958</CC>，避开兵力密集的封锁区一路杀进市场广场安全区 <CC>-1554 131 -790</CC>。
 
-### Step 6 XXXX
---- 
+在安全区分别与 **3 组队友** 对话汇报情况：
++ <NPC>Rurie</NPC>、<NPC>Cileon</NPC>、<NPC>Fuhue</NPC>：<CC>-1554 129 -788</CC>
++ <NPC>Zeph</NPC>、<NPC>Yuman</NPC>、<NPC>Yulie</NPC>：<CC>-1558 129 -768</CC>
++ <NPC>Quill</NPC>、<NPC>Azael</NPC>：<CC>-1554 129 -812</CC>
 
+全聊完后和赶来的 <NPC>Sui</NPC><CC>-1562 132 -794</CC> 交谈，随后走向皇宫方向 <CC>-1601 128 -772</CC> 与 <NPC>Tasim</NPC> 对峙，最终抵达皇宫入口 <CC>-1624 143 -707</CC> 告别 <NPC>Sovereign Two</NPC>，任务完成并解锁 Raid 副本 **The Wartorn Palace**。
 
-### Step 7 XXXX
---- 
-
-
-### Step 8 XXXX
---- 
-
-
-### Step 9 XXXX
---- 
-
-
-### Step 10 XXXX
---- 
-
-
-### Step 11 XXXX
----
-
-
-### Step 12 XXXX
----
-
-
-### Step 13 XXXX
----
-
-
-### Step 14 XXXX
----
+:::tip 任务后全账号解锁与彩蛋
+1. 完成本任务（以及通关 The Wartorn Palace）后，同账号下其他 **104 级以上角色** 可以直接开启并进入 Fruma 区域、Espren、工业区与 Aelumia 堡垒（注：如果某个小号已经接了或做完了 `Queen's Recruit`，该角色仍需重做一次 `A Journey Home` 才能通过正门）。
+2. 通关 `The Wartorn Palace` 后，还可以去 Auburn 森林墓地 <CC>-2268 20 -1215</CC> 的 Aledar 墓前触发 Tasim 与遗书的终局彩蛋。
+:::
 
 
 ## 剧情省流 / Summary
@@ -94,3 +93,7 @@ Majin将其他同伴传送走，用魔法将冒险者单独拉入了他那如同
 ....
 
 过了许久，冒险者在战火纷飞的宫殿中成功击杀了女王。一切尘埃落定后，Tasim回到了Auburn森林的墓地，在老友Aledar的坟前静静地伫立。他默默诉说着无法言喻的遗憾，并读着Aledar生前留给他的一封充满期盼的信件，以此作为无声的告别。
+
+:::info 来源说明
+本页任务流程文字参考自官方 [Wynncraft Wiki - Apotheosis](https://wynncraft.wiki.gg/wiki/Apotheosis_(Quest))。
+:::

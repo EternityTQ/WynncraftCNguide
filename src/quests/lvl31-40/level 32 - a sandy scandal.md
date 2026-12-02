@@ -5,14 +5,14 @@ icon: scroll
 
 ## 任务信息 / Information
 任务等级：Level 32 / 推荐等级： Level 32
-任务时长：中等 / 任务难度：中等
+任务时长：长 / 任务难度：困难
 中文译名：沙城劫案
 
 
 ## 奖励清单 / Rewards
 
-+ 22000 经验值![=20x](/assets/icon/Experience_Orb.gif)
-+ 128 绿宝石![=20x](/assets/icon/Emerald.png)
++ 24000 经验值![=20x](/assets/icon/Experience_Orb.gif)
++ 256 绿宝石![=20x](/assets/icon/Emerald.png)
 
 ### Step 1 接取任务
 ---
@@ -55,7 +55,7 @@ icon: scroll
 
 ### Step 6 调查爆炸
 --- 
-调查爆炸的来源<CC>-13900, 37, 21019</CC>
+调查爆炸的来源<CC>-13902 32 21022</CC>
 
 ![](/assets/img/lvl32-1.jpg)
 

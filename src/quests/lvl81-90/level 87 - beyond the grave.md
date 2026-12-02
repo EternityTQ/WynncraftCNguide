@@ -5,12 +5,12 @@ icon: scroll
 
 ## 任务信息 / Information
 任务等级：Level 87 / 推荐等级：Level 87  
-任务时长： / 任务难度：  
+任务时长：中等 / 任务难度：中等  
 中文译名：鬼门关
 
 ## 奖励清单 / Rewards
 + 2100000 经验值![=20x](/assets/icon/Experience_Orb.gif)
-+ 8912 绿宝石![=20x](/assets/icon/Emerald.png)
++ 8192 绿宝石![=20x](/assets/icon/Emerald.png)
 + Raging Wind(戒指)
 
 

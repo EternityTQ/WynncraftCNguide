@@ -5,16 +5,15 @@ icon: scroll
 
 ## 任务信息 / Information
 任务等级：Level 28 / 推荐等级： Level 28
-任务时长：中等 / 任务难度： 长
+任务时长：长 / 任务难度：中等
 中文译名：海上冒险
 
 
 ## 奖励清单 / Rewards
 
 + 8500 经验值![=20x](/assets/icon/Experience_Orb.gif)
-+ 320 绿宝石![=20x](/assets/icon/Emerald.png)
 + 今后去Selchar无需支付船票
-+ 任务途中获得的各种材料
++ 任务途中获得的各种材料与绿宝石（任务结算本身不直接发放绿宝石，船上宝箱与 Honip 处最多可拿到 5 EB / 320 绿宝石）
 
 :::tip
 Selchar可以前往海洋中绝大部分的岛屿。

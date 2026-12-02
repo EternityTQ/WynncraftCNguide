@@ -7,11 +7,13 @@ icon: scroll
 任务等级：Level 106 / 推荐等级： Level 106 
 任务时长：长 / 任务难度：中等 
 中文译名：被诅咒之人
+前置任务：[A New Beginning (Level 105)](/quests/lvl101-110/level%20105%20-%20a%20new%20beginning.html)
 
 ## 奖励清单 / Rewards
 
 + 13500000 经验值![=20x](/assets/icon/Experience_Orb.gif)
 + 8192 绿宝石![=20x](/assets/icon/Emerald.png)
++ 1个 Diverted Loyalty
 
 ### Step 1 接取任务
 ---

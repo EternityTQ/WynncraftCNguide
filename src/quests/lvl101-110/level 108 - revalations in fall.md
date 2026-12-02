@@ -1,16 +1,17 @@
 ---
-title: Revalations in fall (Level 108)
+title: Revelations in Fall (Level 108)
 icon: scroll
 ---
 
 ## 任务信息 / Information
 任务等级：Level 108 / 推荐等级： Level 108
-任务时长：中等 / 任务难度：中等
+任务时长：长 / 任务难度：困难
 中文译名：
+前置任务：[The Cursed One (Level 106)](/quests/lvl101-110/level%20106%20-%20the%20cursed%20one.html)
 
 ## 奖励清单 / Rewards
 
-+ 1700000 经验值![=20x](/assets/icon/Experience_Orb.gif)
++ 17000000 经验值![=20x](/assets/icon/Experience_Orb.gif)
 + 24576 绿宝石![=20x](/assets/icon/Emerald.png)
 + 1个 Sureshot
 + 可以进入Roughworks了

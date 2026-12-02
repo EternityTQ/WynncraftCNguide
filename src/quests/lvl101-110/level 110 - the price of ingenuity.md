@@ -5,13 +5,15 @@ icon: scroll
 
 ## 任务信息 / Information
 任务等级：Level 110 / 推荐等级： Level 110
-任务时长：中等 / 任务难度：中等
+任务时长：长 / 任务难度：中等
 中文译名：
+前置任务：[Solidarity of Steel (Level 109)](/quests/lvl101-110/level%20109%20-%20solidarity%20of%20steel.html)
 
 ## 奖励清单 / Rewards
 
-+ 10240000 经验值![=20x](/assets/icon/Experience_Orb.gif)
++ 19000000 经验值![=20x](/assets/icon/Experience_Orb.gif)
 + 16384 绿宝石![=20x](/assets/icon/Emerald.png)
++ 1个 Espionage
 
 ### Step 1 接取任务
 ---

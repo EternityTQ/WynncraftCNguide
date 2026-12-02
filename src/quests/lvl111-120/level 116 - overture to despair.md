@@ -1,72 +1,64 @@
 ---
-title: Overture to despair (level 116)
+title: Overture to Despair (Level 116)
 icon: scroll
 ---
 
 ## 任务信息 / Information
-任务等级：Level 106 / 推荐等级： Level 106 
-任务时长：长 / 任务难度：中等 
+任务等级：Level 116 / 推荐等级： Level 116
+任务时长：长 / 任务难度：中等
 中文译名：
+前置任务：[True Colours (Level 115)](/quests/lvl111-120/level%20115%20-%20true%20colours.html)
 
 ## 奖励清单 / Rewards
 
-+ 13500000 经验值![=20x](/assets/icon/Experience_Orb.gif)
-+ 8192 绿宝石![=20x](/assets/icon/Emerald.png)
++ 35000000 经验值![=20x](/assets/icon/Experience_Orb.gif)
++ 16384 绿宝石![=20x](/assets/icon/Emerald.png)
++ 1个 Concord Protocol
 
-### Step 1 接取任务
+### Step 1 抵达 Hyloch 买衣服与订房
 ---
 
+在 Hyloch 城外 <CC>-1358 108 -1194</CC> 与 <NPC>Sui</NPC> 汇合。
 
-### Step 2 XXXX
+1. 进城找服装商人 <NPC>Clothes Merchant</NPC><CC>-1332 106 -1276</CC> 花费 **32 EB** 买一套 `Hyloch Clothes`（注意提前带够绿宝石，Wiki 提示如果第一次选没钱离开再回来付钱曾存在交互异常，建议一次带够 32 EB 直接买完）。
+2. 前往 Crown Jewel 旅馆 <CC>-1370 109 -1254</CC> 订房，上右转楼梯进 5 号房 <CC>-1159 11 5511</CC>，在 <CC>-1159 11 5493</CC> 找 <NPC>Sui</NPC> 对话并跟她出去。
+
+### Step 2 解开四个风铃谜题
 ---
 
+在旅馆门口 <CC>-1370 109 -1248</CC> 和 <NPC>Sui</NPC> 看过风铃后，依次前往以下 4 个风铃位置交互解谜：
 
-### Step 3 XXXX
+1. **海滨房屋侧面**：<CC>-1437 124 -1256</CC>（水边房子侧面）。
+2. **银行顶部**：<CC>-1382 153 -1237</CC>（先从旁边楼 <CC>-1403 118 -1280</CC> 后方梯子 <CC>-1401 119 -1256</CC> 爬上去，再用位移技能跳上银行屋顶）。
+3. **火车站售票亭侧面**：<CC>-1285 84 -1213</CC>。
+4. **报刊亭外侧**：<CC>-1324 110 -1263</CC>。
+
+查完第四个风铃后进报刊亭找老板 <NPC>Newspaper Merchant</NPC><CC>-1325 108 -1270</CC> 对暗号，选项选择 `Where regions meet...` 再接上 `May we...`。
+
+### Step 3 消磨时间并参加地下集会
 ---
 
+走出报刊亭西侧触发对话，此时可在两个消磨方式中任选其一（不影响主线）：
++ **去餐厅吃饭**：前往鉴定师楼上的餐厅 <CC>-1344 113 -1266</CC> 坐下，聊完后选 `Let's just wait.`。
++ **回旅馆休息**：回房间 <CC>-1371 109 -1255</CC>（注：其中 `Tell me about Mora.` 选项在 Wiki 上标注暂无台词，直接选 `I'm ready to go to sleep.` 即可推进）。
 
-### Step 4 XXXX
---- 
+随后重返报刊亭 <CC>-1323 108 -1265</CC> 对完暗号下到地下室参与反抗军聚会，等 <NPC>Sui</NPC> 离开后出报刊亭在 <CC>-1324 106 -1253</CC> 找她接下“正面闯城堡吸引火力”的计划。
 
-
-### Step 5 XXXX
+### Step 4 造访 Majin 的城堡
 ---
 
+往东来到 Majin 城堡大门外与 <NPC>Sui</NPC><CC>-1028 100 -1150</CC>（坐标指引 <CC>-1029 102 -1151</CC>）对话，选 `Let's do this!` 看 Sui 强攻开路，随后走到正厅 <CC>-1000 132 -1054</CC> 见 <NPC>Sovereign Majin</NPC>。
 
-### Step 6 XXXX
---- 
+接下来跟着 <NPC>Majin</NPC> 参观城堡并听完他自吹自擂：沿着楼梯 <CC>-1015 130 -1089</CC> 一路上到顶层 <CC>-1010 148 -1093</CC>，再一路跟随他穿过各房间抵达 <CC>-956 159 -1125</CC> 见到间谍总管 <NPC>Sovereign Two</NPC>，向她讲述光暗之战的经历并观看幻象。
 
-
-### Step 7 XXXX
---- 
-
-
-### Step 8 XXXX
---- 
-
-
-### Step 9 XXXX
---- 
-
-
-### Step 10 XXXX
---- 
-
-
-### Step 11 XXXX
+### Step 5 杀出城堡并赴高地水坝之约
 ---
 
+对话结束后从 <CC>-971 154 -1125</CC> 开始撤离（下楼会传送到刷怪版城堡），从 <CC>-1033 112 6074</CC> 下楼沿走廊通往 <CC>-1050 95 6098</CC>，一路清理或甩开 116–117 级高地守卫冲出正门。
 
-### Step 12 XXXX
----
+返回 Crown Jewel 旅馆 <CC>-1370 109 -1248</CC> 5 号房，与成功获救的 Rex、Zeph 汇合并拿到床上的信件。
 
-
-### Step 13 XXXX
----
-
-
-### Step 14 XXXX
----
+最后根据信上约定前往高地水坝 <CC>-1599 124 -1238</CC> 单独会见 <NPC>Sovereign Tasim</NPC>（根据你在 `Queen's Recruit` 是否告知 Aledar 死讯，这里他的态度会有明显区别），看完水坝过场后任务完成。
 
 
 ## 剧情省流 / Summary
@@ -81,3 +73,7 @@ icon: scroll
 交谈结束后，冒险者击退了高地治安官等守卫逃出城堡，回到旅馆与众人会合。Sui成功救出了Rex和Zeph，但当众人为Syndra和Mora的死感到悲痛时，Sui却表现出一种令人不安的冷酷与务实。随后，Rex交给了冒险者一封留在床上的信。
 
 这封信是领主Tasim留下的，他约冒险者在高地水坝见面。当冒险者赶到时，Tasim愤怒地质问冒险者为何一直隐瞒他挚友的死讯，并确认了正是冒险者杀死了他。Tasim对此感到极度痛苦和背叛，当场宣布与冒险者彻底决裂。最后，一段回忆显现，Tasim曾与女王在此处交谈，女王向他倾诉了自己作为战争化身的孤独与想要守护Fruma的决心，而Tasim对这种失去一切的感受深有共鸣。
+
+:::info 来源说明
+本页任务流程文字参考自官方 [Wynncraft Wiki - Overture to Despair](https://wynncraft.wiki.gg/wiki/Overture_to_Despair)。
+:::

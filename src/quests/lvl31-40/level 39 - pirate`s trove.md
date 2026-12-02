@@ -12,7 +12,7 @@ icon: scroll
 ## 奖励清单 / Rewards
 
 + 26000 经验值![=20x](/assets/icon/Experience_Orb.gif)
-+ 168 绿宝石![=20x](/assets/icon/Emerald.png)
++ 150 绿宝石![=20x](/assets/icon/Emerald.png)
 
 ### Step 1 接取任务
 ---
