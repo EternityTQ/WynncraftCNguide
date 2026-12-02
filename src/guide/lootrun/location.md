@@ -198,6 +198,10 @@ lights out选手稍微拉个仇恨就能解决这一轮。
 
 **强烈建议其他职业做完The canyon guides的任务，这样才能解锁弹跳云的使用权**，不然真的很麻烦。这是分存档解锁的，其他存档就算解锁了LR也要去做一遍
 
+## 峡谷北部 / Canyon of the Lost Excursion (North)
+
+> 咕
+
 ## Corkus / The Corkus Traversal
 
 **洞穴强度**：5/5 令人发指的洞穴强度，大部分洞穴都弯弯绕绕非常膈应人，很多人不喜欢跑Corkus很大程度上就是因为Corkus的洞穴，而且新版本还额外加了一个4箱洞穴，我呸。

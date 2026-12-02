@@ -5,8 +5,8 @@ icon: scroll
 
 
 ## 任务信息 / Information
-任务等级：Level 34 / 推荐等级： Level 34
-任务时长：短 / 任务难度：简单
+任务等级：Level 35 / 推荐等级： Level 35
+任务时长：短 / 任务难度：中等
 中文译名：部落冲突
 
 
