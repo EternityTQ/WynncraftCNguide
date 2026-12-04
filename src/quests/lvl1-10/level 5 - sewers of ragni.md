@@ -12,9 +12,10 @@ icon: skull
 
 ## 奖励清单 / Rewards
 
-+ 350 exp
++ 450 经验值![=20x](/assets/icon/Experience_Orb.gif)
 + Thoracic(胸甲，需要鉴定)
 + 1 Decrepit Sewers Dungeon Key(Ragni下水道副本的钥匙)
++ 1 Witherhead's Rib（Dungeon Fragments 素材）
 
 
 ### Step 1 接取任务

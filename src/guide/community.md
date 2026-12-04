@@ -42,6 +42,14 @@ Wynncraft大群二号：680695042
 
 其中，一群日常比较活跃
 
+### Dolly Bot
+<https://bot.q.qq.com/s/ucpCgGqnfO>
+Wynncraft 查询机器人，支持订阅Anni提醒等实用功能。
+
+:::tip 如何使用Dolly?
+可在Wynncraft大群二号(等群聊)内 `@Dolly /help` 或私聊发送 `/help` 查看完整命令和用法。
+:::
+
 ## 第三方网页工具 Nori
 
 Wynncraft第三方网页工具 Nori

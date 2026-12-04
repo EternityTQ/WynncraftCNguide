@@ -34,129 +34,131 @@ Ability Shard的来源为每日宝箱奖励/市场购买/Raid奖励
 ### Step 1 接取任务
 ---
 
-和<NPC>Dr. Picard</NPC> <CC>103 90 -1200</CC> 对话
+在遗忘之塔(Tower of Amnesia)找到<NPC>Dr. Picard</NPC><CC>101 108 -1200</CC>并与他对话。
 
-![](/assets/img/lv25-12.png)
+Picard博士刚刚成功恢复了自己的记忆，希望你能帮他寻找同样来自Fruma的测试对象。
+
+![](/assets/img/lv25-19.png)
 
 ### Step 2 第一个倒霉蛋
 ---
 
-帮助<NPC>Dr. Picard</NPC>抓到第一个倒霉蛋来帮忙做记忆复苏的实验。
+沿路离开塔楼前往Elkurn，在过桥后的河边找到正在捣鼓自己船只的<NPC>Sailor Caid</NPC><CC>-44 69 -1216</CC>。
 
-沿着路直走，直到走到河边，和<NPC>Sailor Caid</NPC><CC>-45 65 -1217</CC>对话
+Caid答应跟你去塔楼，但他要先把船造完。他缺最后一个零件，请你从Elkurn的铁匠铺“拿”一个包裹过来。
 
-![](/assets/img/lv25-13.png)
+![](/assets/img/lv25-20.png)
 
-### Step 3 寻找帮助
+### Step 3 铁匠铺的箱子
 ---
 
- <NPC>Sailor Caid</NPC>的船只卡在河里出不去了，你得帮他找朋友帮忙。
+![](/assets/img/lv25-21.png)
 
-跟村子里的<NPC>Alchemist</NPC> <CC>22 75 -1166</CC> 对话
+前往Elkurn铁匠的房子<CC>-8 79 -1188</CC>，右键屋内的大箱子开始推箱子解谜。
 
-![](/assets/img/lv25-14.png)
+![](/assets/img/lv25-22.png)
 
-### Step 4 搜集材料
---- 
+- 用移动键预览移动方向，按跳跃键确认，按住Shift重置
+- 目标是把箱子推出门外，掉下楼梯
 
- <NPC>Alchemist</NPC>的药水还缺少原材料，你得帮他找齐。
+:::details 解谜答案
+左、左、左、下、右、右、上、左、左、左、下、下
+:::
 
-在<CC>-9 72 -1229</CC>的教堂后院找到`Bloom of Doom`，然后拿回去交给<NPC>Alchemist</NPC><CC>22 75 -1166</CC>
+箱子掉落后会摔碎，从残骸中取得`Wrapped Package`，然后返回Caid处。
 
-注意，打掉的时候会刷怪。
-
-![](/assets/img/lv25-15.png)
-
-### Step 5 缩小船只
+### Step 4 把包裹交给Caid
 ---
 
-把缩小药水拿回去交给<NPC>Sailor Caid</NPC><CC>-45 65 -1217</CC>
+把包裹交给<NPC>Sailor Caid</NPC><CC>-44 69 -1216</CC>。
 
-![](/assets/img/lv25-13.png)
+Caid从包裹里取出船铃装到船上，随后兑现承诺，跟你前往塔楼。
 
-### Step 6 带人回去
---- 
+### Step 5 带Caid回塔楼
+---
 
-你帮他完成了任务，现在将<NPC>Sailor Caid</NPC>带回去给<NPC>Dr. Picard</NPC> <CC>103 90 -1200</CC>
+带着<NPC>Sailor Caid</NPC>返回<NPC>Dr. Picard</NPC><CC>101 108 -1200</CC>处。
 
-![](/assets/img/lv25-12.png)
+### Step 6 观看Caid的记忆
+---
 
+剧情结束后，Picard博士会让你去寻找下一位测试对象——正在桥边执勤的侦察兵Scout Reynauld。
 
-### Step 7 观看记忆
---- 
+### Step 7 寻找Scout Reynauld
+---
 
-你观看了<NPC>Sailor Caid</NPC>的记忆...
+在通往Roots of Corruption的桥边橙色岗哨处找到<NPC>Scout Reynauld</NPC><CC>32 69 -1235</CC>。
 
-现在和<NPC>Dr. Picard</NPC> <CC>103 90 -1200</CC>再次对话。
+![](/assets/img/lv25-23.png)
 
-### Step 8 第二个倒霉蛋
---- 
+Reynauld愿意参加实验，但他不能擅离职守。你需要说服他先找个人代为看守Elkurn。
 
-离开塔楼，去找守卫村庄的士兵<NPC>Scout Reynauld</NPC><CC>28 66 -1247</CC>对话
+### Step 8 说服Caid看守桥
+---
+
+前往Elkurn的Bovine教堂<CC>-10 75 -1242</CC>找到<NPC>Sailor Caid</NPC>，说服他暂时替Reynauld看守桥头。
+
+![](/assets/img/lv25-24.png)
+
+随后带着Reynauld返回塔楼。
+
+### Step 9 带Reynauld回塔楼
+---
+
+带着<NPC>Scout Reynauld</NPC>返回<NPC>Dr. Picard</NPC><CC>101 108 -1200</CC>处。
+
+### Step 10 观看Reynauld的记忆
+---
+
+记忆结束后，<NPC>Tasim</NPC>突然赶来报告：腐化军队正在向Elkurn集结。
+
+### Step 11 前往桥头
+---
+
+赶到桥头<CC>37 69 -1251</CC>，与<NPC>Scout Reynauld</NPC>对话，开始防守。
 
 ![](/assets/img/lv25-16.png)
 
-### Step 9 守卫村庄
---- 
+### Step 12 守卫Elkurn
+---
 
-再次对话，帮助<NPC>Scout Reynauld</NPC>和<NPC>Tasim</NPC>一起守卫村庄。
+:::warning
+战斗分为两段，需要分别坚持60秒和90秒，期间<NPC>Tasim</NPC>会协助你清理小怪
 
-:::tip
-注意怪物数量较多血量较高 做好准备后再来
-
-整个作战过程中，你需要击杀2波小怪，每波需要击杀20只。
-
-每完成一波，就会推进剧情。
-
-两波小怪均完成后，BOSS就会下来，此时才能攻击BOSS
 :::
 
-### Step 10 带人回去
---- 
+撑过两段防守后，Caid会驾船撞断一根腐化尖刺，Reynauld则击碎另一根。
 
-你帮士兵完成了任务，现在将<NPC>Scout Reynauld</NPC>带回去给<NPC>Dr. Picard</NPC> <CC>103 90 -1200</CC>
+随后迎战腐化指挥官<font color=FF5555><b>Infernal Captain</b></font>（Lv30），将其击杀。
 
-![](/assets/img/lv25-12.png)
-
-
-### Step 11 再次观看记忆
+### Step 13 带Tasim回塔楼
 ---
 
-你观看了<NPC>Scout Reynauld</NPC>的记忆...
+战斗结束后，带着<NPC>Tasim</NPC>返回<NPC>Dr. Picard</NPC><CC>101 108 -1200</CC>处。
 
-现在和<NPC>Dr. Picard</NPC> <CC>103 90 -1200</CC>再次对话，然后观看<NPC>Tasim</NPC>的记忆。
-
-![令人感叹](/assets/img/lv25-17.png)
-
-### Step 12 逃离监狱
+### Step 14 观看Tasim的记忆
 ---
 
-你在观看<NPC>Tasim</NPC>的记忆时不慎陷入了进去..
+Tasim的记忆揭示了他在Fruma的遭遇。记忆结束后，Picard博士会让你亲自尝试记忆装置。
 
-尽快逃离监狱。
+![](/assets/img/lv25-25.png)
 
-路很好找，直来直去即可
+触发水晶球后装置会过载爆炸，Picard博士把奖励交给你，并告诉你Tasim正在塔外。
 
-
-
-### Step 13 自己的回忆
+### Step 15 在塔外找到Tasim
 ---
 
-触发水晶球，观看你自己的记忆。
+在塔楼外<NPC>Tasim</NPC><CC>85 76 -1200</CC>处与他对话，任务完成。
 
-### Step 14 结算任务
----
-
-
-在塔楼外和<NPC>Tasim</NPC><CC>86 76 -1194</CC>对话
-
-![](/assets/img/lv25-18.png)
+![](/assets/img/lv25-26.png)
 
 ## 剧情省流 / Summary
 
-Dr. Picard在塔楼发明记忆恢复装置，邀请玩家协助寻找来自Fruma的测试对象。首个对象水手Caid因船只卡住无法移动，玩家协助取得缩小药水（Potion of Shrinking）后，其记忆揭露曾在Fruma盗窃帝国物资被捕。
+Dr. Picard在遗忘之塔发明记忆恢复装置，邀请玩家协助寻找来自Fruma的测试对象。水手Caid为了完成自己的船，请玩家从Elkurn铁匠铺偷来包裹（里面是船铃），随后同意前往塔楼。其记忆揭露他曾在Fruma盗窃帝国物资被捕。
 
-随后，玩家与侦察兵Reynauld及战友Tasim共同抵御腐化召唤师（Corrupted Summoner）对Elkurn桥的进攻。Reynauld的记忆显示他曾与Caid勾结倒卖物资，最终遭帝国清洗。
+随后，玩家在桥边找到侦察兵Reynauld；为了让Reynauld能离开岗位，玩家说服Caid在Bovine教堂代为守望。Reynauld的记忆显示他曾与Caid勾结倒卖物资，最终遭帝国清洗。
+
+此时Tasim赶来示警：腐化军队正在进攻Elkurn。玩家与Reynauld、Tasim一同坚守桥头，Caid驾船撞断腐化尖刺，众人合力击杀Infernal Captain。
 
 Tasim的记忆揭示其因救助被诅咒者Aledar，被帝国审判并洗脑，强制派往Wynn参战。玩家尝试查看自身记忆时，装置过载损毁，暗示其过去异常。
 
