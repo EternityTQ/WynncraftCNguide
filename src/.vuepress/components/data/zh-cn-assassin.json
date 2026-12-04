@@ -115,7 +115,7 @@
 },
 "Poisoned Blade": {
 "name": "§h§lPoisoned Blade",
-"description": "§7装备每提供2%或2点固定普通攻击伤害，便获得+1/3秒毒伤。（上限10/3秒）\n\n§7普通攻击的距离增加。\n\n§2➼ §7范围：§f+1格",
+"description": "§7装备每提供§f2%§7或§f2§7点固定§n普通攻击§r§7伤害，便获得§f+1/3§7秒毒伤。（上限§f10/3§7秒）§n普通攻击§r§7的距离增加。\n\n§2➼ §7范围: §f+1 格",
 "customName": "剧毒利刃",
 "note": "",
 "unlockingWillBlock": [
@@ -192,7 +192,7 @@
 },
 "Vanish": {
 "name": "§j§lVanish",
-"description": "§7突进会让你隐入阴影。隐身期间无法受到治疗或获得法力。（攻击或受击会解除隐身）\n\n§d✧ §7效果：§f自身隐身\n§d⌛ §7持续时间：§f5秒\n§6⌚ §7冷却：§f4秒",
+"description": "§7§n突进§r§7会让你隐入阴影。隐身期间无法受到治疗或获得法力。（攻击或受击会解除隐身）\n\n§d✧ §7效果: §f自身隐身\n§d⌛ §7持续时间: §f5 秒\n§6⌚ §7冷却: §f4 秒",
 "customName": "隐身",
 "note": "",
 "unlockingWillBlock": [],
@@ -216,7 +216,7 @@
 },
 "Petal Storm": {
 "name": "§h§lPetal Storm",
-"description": "§7茉莉绽放达到最大范围时，天鹅俯冲会消耗花域，化为一场巨大的落樱风暴，伤害和范围均提高。\n\n§c⚔ §7爆炸伤害：§f+200%\n§3☀ §7作用范围：§f+3格",
+"description": "§7§n茉莉绽放§r§7达到最大范围时，§n天鹅俯冲§r§7会消耗花域，化为一场巨大的§n落樱风暴§r§7，伤害和范围均提高。\n\n§c⚔ §7爆炸伤害: §f+200%\n§3☀ §7作用范围: §f+3 格",
 "customName": "落樱风暴",
 "note": "",
 "unlockingWillBlock": [],
@@ -332,7 +332,7 @@
 },
 "Paranoia": {
 "name": "§h§lParanoia",
-"description": "§7失去一个镜像分身后，获得移动速度加成。\n\n§d✧ §7效果：§f自身移动速度+25%\n§d⌛ §7持续时间：§f4秒",
+"description": "§7失去一个镜像分身后，获得移动速度加成。\n\n§d✧ §7效果: §f自身移动速度+25%\n§d⌛ §7持续时间: §f4 秒",
 "customName": "疑心生暗",
 "note": "",
 "unlockingWillBlock": [],
@@ -436,7 +436,7 @@
 },
 "Disappearing Act": {
 "name": "§h§lDisappearing Act",
-"description": "§7失去所有镜像分身后，下次进入隐身时引发爆炸。\n\n§c⚔ §7总伤害：§f800%（主武器伤害倍率）\n    §8(§6✣ §8中性伤害：550%)\n    §8(§c✹ §8火伤害：250%)\n§3☀ §7作用范围：§f5格（圆形）",
+"description": "§7失去所有镜像分身后，下次进入§n隐身§r§7时引发爆炸。\n\n§c⚔ §7总伤害: §f800% §8(主武器伤害倍率)\n §8(§6✣ §8伤害: 550%)\n §8(§c✹ §8火: 250%)\n§3☀ §7作用范围: §f5 格 §8(圆形)",
 "customName": "遁影幻灭",
 "note": "",
 "unlockingWillBlock": [],
@@ -448,7 +448,7 @@
 },
 "Hop": {
 "name": "§i§lHop",
-"description": "§7二段跳时，朝当前移动方向跃出。\n\n§6⌚ §7冷却：§f2秒",
+"description": "§7二段跳时，朝当前移动方向跃出。\n\n§6⌚ §7冷却: §f2 秒",
 "customName": "雀跃",
 "note": "",
 "unlockingWillBlock": [],
@@ -458,7 +458,7 @@
 },
 "Sandbagging": {
 "name": "§i§lSandbagging",
-"description": "§7受到低于自身最大生命值10%的单次伤害，或幻影分身成功引诱敌人时，你所有能力的冷却缩短30%。\n\n§6⌚ §7冷却：§f1秒",
+"description": "§7受到低于自身最大生命值§f10%§7的单次伤害，或§n幻象分身§r§7成功引诱敌人时，你所有能力的冷却缩短§f30%§7。\n\n§6⌚ §7冷却: §f1 秒",
 "customName": "以己之长",
 "note": "",
 "unlockingWillBlock": [],
@@ -490,7 +490,7 @@
 },
 "Noxious Haze": {
 "name": "§k§lNoxious Haze",
-"description": "§7你和盟友站在烟雾弹中时会进入毒岚状态，离开烟雾后效果仍会短暂保留。\n\n§7处于毒岚状态时，敌人身上每有一种减益，你对其造成的伤害就提高+10%。（上限5种）盟友只获得该加成的25%。\n\n§d⌛ §7持续时间：§f2秒",
+"description": "§7你和盟友站在§n烟雾弹§r§7中时会进入毒岚状态，离开烟雾后效果仍会短暂保留。处于毒岚状态时，敌人身上每有一种减益，你对其造成的伤害就提高§f+10%§7。（上限§f5§7种）盟友只获得该加成的§f25%§7。\n\n§d⌛ §7持续时间: §f2 秒",
 "customName": "剧毒烟岚",
 "note": "",
 "unlockingWillBlock": [
@@ -620,7 +620,7 @@
 },
 "Ambush": {
 "name": "§f§lAmbush",
-"description": "§7奇袭的伤害提高+40%。",
+"description": "§7使§n奇袭§7的伤害提高 §f+40%§7。",
 "customName": "伏击",
 "note": "",
 "unlockingWillBlock": [],
@@ -656,7 +656,7 @@
 },
 "Nightcloak Knife": {
 "name": "§j§lNightcloak Knife",
-"description": "§7隐身时施放旋风斩，会消耗附近敌人身上的全部标记。每消耗1个标记，召唤一把夜刃。（上限5把）\n\n§7造成伤害时，所有夜刃会飞向你的目标，每把造成相当于该次伤害13%的额外伤害。\n\n§2➼ §7范围：§f6格（圆形）\n§d⌛ §7持续时间：§f40秒",
+"description": "§7§n隐身§r§7时施放§n旋风斩§r§7，会消耗附近敌人身上的全部标记。每消耗§f1§7个标记，召唤一把夜刃。（上限§f5§7把）造成伤害时，所有夜刃会飞向你的目标，每把造成相当于该次伤害§f13%§7的额外伤害。\n\n§2➼ §7范围: §f6 格 §8(圆形)\n§d⌛ §7持续时间: §f40 秒",
 "customName": "夜刃",
 "note": "",
 "unlockingWillBlock": [],
@@ -704,7 +704,7 @@
 },
 "Eviscerate": {
 "name": "§f§lEviscerate",
-"description": "§7撕裂伤害提高，额外斩击+1次，且攻击范围扩大。\n\n§c⚔ §7总伤害：§f+10%（主武器伤害倍率）\n    §8(§e✦ §8电伤害：+10%)\n§3☀ §7作用范围：§f+1格（圆形）",
+"description": "§7§n撕裂§r§7伤害提高，额外斩击§f+1§7次，且攻击范围扩大。\n\n§c⚔ §7总伤害: §f+10% §8(主武器伤害倍率)\n §8(§e✦ §8电: +10%)\n§3☀ §7作用范围: §f+1 格 §8(圆形)",
 "customName": "剔骨",
 "note": "",
 "unlockingWillBlock": [],
@@ -764,7 +764,7 @@
 },
 "Harvester": {
 "name": "§j§lHarvester",
-"description": "§7击杀敌人时，该敌人身上每个剩余标记都会为你回复+3点法力；技能每消耗一个标记也会回复等量法力。（每秒最多回复30点）",
+"description": "§7击杀敌人时，该敌人身上每个剩余标记都会为你回复§f+3§7点法力；技能每消耗一个标记也会回复等量法力。（每秒最多回复§f30§7点）",
 "customName": "影逝收割",
 "note": "",
 "unlockingWillBlock": [],
@@ -776,7 +776,7 @@
 },
 "More Marks": {
 "name": "§f§lMore Marks",
-"description": "§7标记上限增加+2。",
+"description": "§7标记上限增加§f+2§7。",
 "customName": "标记扩容",
 "note": "",
 "unlockingWillBlock": [],
@@ -846,7 +846,7 @@
 },
 "Jasmine Bloom": {
 "name": "§k§lJasmine Bloom",
-"description": "§7消耗40点法力或获得4层动能后，你脚下会绽放一片花域，每0.3秒对下方敌人造成伤害。\n\n§7每次绽放都会刷新持续时间并扩大半径。（最多绽放5次）\n\n§c⚔ §7总伤害：§f120%（主武器伤害倍率）\n    §8(§6✣ §8中性伤害：75%)\n    §8(§2✤ §8地伤害：15%)\n    §8(§b❉ §8水伤害：15%)\n    §8(§f❋ §8气伤害：15%)\n§d⌛ §7持续时间：§f5秒\n§3☀ §7作用范围：§f+1.5格（每次绽放）",
+"description": "§7消耗§f40§7点法力或获得§f4§7层动能后，你脚下会绽放一片花域，每§f0.3§7秒对下方敌人造成伤害。每次绽放都会刷新持续时间并扩大半径。（最多绽放§f5§7次）\n\n§c⚔ §7总伤害: §f120% §8(主武器伤害倍率)\n §8(§6✣ §8伤害: 75%)\n §8(§2✤ §8地: 15%)\n §8(§b❉ §8水: 15%)\n §8(§f❋ §8气: 15%)\n§d⌛ §7持续时间: §f5 秒\n§3☀ §7作用范围: §f+1.5 格 §8(每次绽放)",
 "customName": "茉莉绽放",
 "note": "",
 "unlockingWillBlock": [],
@@ -876,7 +876,7 @@
 },
 "Thrill": {
 "name": "§h§lThrill",
-"description": "§7背刺成功命中后，获得+35%移动速度。\n\n§d⌛ §7持续时间：§f2秒",
+"description": "§7§n背刺§r§7成功命中后，获得§f+35%§7移动速度。\n\n§d⌛ §7持续时间: §f2 秒",
 "customName": "亢奋",
 "note": "",
 "unlockingWillBlock": [],
@@ -888,7 +888,7 @@
 },
 "Marked for Death": {
 "name": "§f§lMarked for Death",
-"description": "§7标记的伤害加成提高+4%。",
+"description": "§7使§n死亡标记§7的伤害加成提高 §f+4%§7。",
 "customName": "死亡印记",
 "note": "",
 "unlockingWillBlock": [],
@@ -898,7 +898,7 @@
 },
 "Devour": {
 "name": "§f§lDevour",
-"description": "§7影逝收割每次回复的法力增加+2点，每秒回复上限增加+20点。",
+"description": "§7§n影逝收割§r§7每次回复的法力增加§f+2§7点，每秒回复上限增加§f+20§7点。",
 "customName": "吞噬",
 "note": "",
 "unlockingWillBlock": [],
@@ -922,7 +922,7 @@
 },
 "Ripple": {
 "name": "§i§lRipple",
-"description": "§7从至少5格高处坠落时，落地会对周围造成伤害。\n\n§7超过这个高度后，每多下落一格，伤害提高+12%，至多计算额外+10格。\n\n§c⚔ §7总伤害：§f120%（主武器伤害倍率）\n    §8(§6✣ §8中性伤害：90%)\n    §8(§b❉ §8水伤害：15%)\n    §8(§f❋ §8气伤害：15%)\n§3☀ §7作用范围：§f8格（圆形）",
+"description": "§7从至少§f5§7格高处坠落时，落地会对周围造成伤害。超过这个高度后，每多下落一格，伤害提高§f+12%§7，至多计算额外§f+10§7格。\n\n§c⚔ §7总伤害: §f120% §8(主武器伤害倍率)\n §8(§6✣ §8伤害: 90%)\n §8(§b❉ §8水: 15%)\n §8(§f❋ §8气: 15%)\n§3☀ §7作用范围: §f8 格 §8(圆形)",
 "customName": "狂乱震荡",
 "note": "",
 "unlockingWillBlock": [],
@@ -946,7 +946,7 @@
 },
 "Swan Dive": {
 "name": "§k§lSwan Dive",
-"description": "§7在空中对一名敌人累计命中15次，获得+1层动能。（上限10层）\n\n§7狂乱震荡消耗动能，引发造成巨量伤害和短暂致盲的爆炸。每层动能使爆炸伤害提高+10%。\n\n§7在空中按住潜行键可快速下落。\n\n§c⚔ §7总伤害：§f480%（主武器伤害倍率，合计5次命中）\n    §8(§6✣ §8中性伤害：400%)\n    §8(§2✤ §8地伤害：40%)\n    §8(§f❋ §8气伤害：40%)\n§3☀ §7作用范围：§f12格（圆形）\n§d✧ §7效果：§f敌人致盲\n§d⌛ §7持续时间：§f1秒",
+"description": "§7在空中对一名敌人累计命中§f15§7次，获得§f+1§7层动能。（上限§f10§7层）§n狂乱震荡§r§7消耗动能，引发造成巨量伤害和短暂致盲的爆炸。每层动能使爆炸伤害提高§f+10%§7。在空中按住潜行键可快速下落。\n\n§c⚔ §7总伤害: §f480% §8(主武器伤害倍率，合计5次命中)\n §8(§6✣ §8伤害: 400%)\n §8(§2✤ §8地: 40%)\n §8(§f❋ §8气: 40%)\n§3☀ §7作用范围: §f12 格 §8(圆形)\n§d✧ §7效果: §f敌人致盲\n§d⌛ §7持续时间: §f1 秒",
 "customName": "天鹅俯冲",
 "note": "",
 "unlockingWillBlock": [],
@@ -1035,7 +1035,7 @@
 },
 "Misdirection": {
 "name": "§h§lMisdirection",
-"description": "§7引爆敌人身上25+层诡计会使其陷入混乱。\n\n§7混乱的敌人受到来自你的电伤害提高+20%，并在每次攻击时受到伤害。\n\n§7敌人身上可储存的诡计上限增加+15层。\n\n§c⚔ §7总伤害：§f160%（主武器伤害倍率）\n    §8(§6✣ §8中性伤害：130%)\n    §8(§e✦ §8电伤害：30%)\n§6⌚ §7冷却：§f0.5秒\n§d⌛ §7持续时间：§f15秒",
+"description": "§7引爆敌人身上§f25+§7层诡计会使其陷入混乱。混乱的敌人受到来自你的电伤害提高§f+20%§7，并在每次攻击时受到伤害。敌人身上可储存的诡计上限增加§f+15§7层。\n\n§c⚔ §7总伤害: §f160% §8(主武器伤害倍率)\n §8(§6✣ §8伤害: 130%)\n §8(§e✦ §8电: 30%)\n§6⌚ §7冷却: §f0.5 秒\n§d⌛ §7持续时间: §f15 秒",
 "customName": "迷惑诡计",
 "note": "",
 "unlockingWillBlock": [],
@@ -1057,7 +1057,7 @@
 },
 "Toxic Sludge": {
 "name": "§h§lToxic Sludge",
-"description": "§7引爆敌人身上20+层诡计会用剧毒黏液污染他们。\n\n§7受污染的敌人受到来自你的地伤害提高+20%，死亡时会爆炸，伤害附近敌人。\n\n§7敌人身上可储存的诡计上限增加+15层。\n\n§c⚔ §7总伤害：§f400%（主武器伤害倍率）\n    §8(§6✣ §8中性伤害：350%)\n    §8(§2✤ §8地伤害：50%)\n§3☀ §7作用范围：§f5格（圆形）\n§d⌛ §7持续时间：§f25秒",
+"description": "§7引爆敌人身上§f20+§7层诡计会用剧毒黏液污染他们。受污染的敌人受到来自你的地伤害提高§f+20%§7，死亡时会爆炸，伤害附近敌人。敌人身上可储存的诡计上限增加§f+15§7层。\n\n§c⚔ §7总伤害: §f400% §8(主武器伤害倍率)\n §8(§6✣ §8伤害: 350%)\n §8(§2✤ §8地: 50%)\n§3☀ §7作用范围: §f5 格 §8(圆形)\n§d⌛ §7持续时间: §f25 秒",
 "customName": "剧毒泥潭",
 "note": "",
 "unlockingWillBlock": [],
@@ -1069,7 +1069,7 @@
 },
 "Soul Siphon": {
 "name": "§j§lSoul Siphon",
-"description": "§7引爆敌人身上30+层诡计时，对其施加200%的虹吸，使其受到来自你的水伤害提高+20%。\n\n§7你或盟友攻击被虹吸的敌人时，会抽取7.5%的虹吸值，转化为7.5%的超额生命，在20秒内衰减。（上限25%）\n\n§7敌人身上可储存的诡计上限增加+20层。\n\n§6⌚ §7冷却：§f2秒\n§d⌛ §7持续时间：§f25秒",
+"description": "§7引爆敌人身上§f30+§7层诡计时，对其施加§f200%§7的虹吸，使其受到来自你的水伤害提高§f+20%§7。你或盟友攻击被虹吸的敌人时，会抽取§f7.5%§7的虹吸值，转化为§f7.5%§7的超额生命，在§f20§7秒内衰减。（上限§f25%§7）敌人身上可储存的诡计上限增加§f+20§7层。\n\n§6⌚ §7冷却: §f2 秒\n§d⌛ §7持续时间: §f25 秒",
 "customName": "灵魂虹吸",
 "note": "",
 "unlockingWillBlock": [],
@@ -1117,7 +1117,7 @@
 },
 "Pierce the Veil": {
 "name": "§5§lPierce the Veil",
-"description": "§6操作组合：§d§lF\n\n§7用阴影包裹自身，在持续期间获得隐身的全部增益。此时仍可回复生命和法力，且隐身不会被解除。\n\n§7被阴影包裹期间，附近敌人每0.25秒获得+1个标记。\n\n§3☀ §7作用范围：§f10格（圆形）\n§d⌛ §7持续时间：§f12秒\n\n§7触发技能，将终极技能槽充至§f100%§7。",
+"description": "§6连击顺序: §d§lF\n\n§7用阴影包裹自身，在持续期间获得§n隐身§r§7的全部增益。此时仍可回复生命和法力，且§n隐身§r§7不会被解除。被阴影包裹期间，附近敌人每§f0.25§7秒获得§f+1§7个标记。\n\n§3☀ §7作用范围: §f10 格 §8(圆形)\n§d⌛ §7持续时间: §f12 秒\n§7触发技能，将终极技能槽充至§f100%§7。",
 "customName": "刺破幽纱",
 "note": "",
 "unlockingWillBlock": [],
@@ -1125,10 +1125,10 @@
 "archetypePointsRequired": 16,
 "requires": []
 },
-"Cheaper Dash": {"name":"§f§lCheaper Dash","description":"§7降低突进的技能消耗。\n\n§b✺ §7技能消耗：§f-5点","customName":"突进减耗 I","note":"","unlockingWillBlock":[],"pointsRequired":1,"archetypePointsRequired":0,"requires":["5"]},
-"Cheaper Smoke Bomb": {"name":"§f§lCheaper Smoke Bomb","description":"§7降低烟雾弹的技能消耗。\n\n§b✺ §7技能消耗：§f-5点","customName":"烟雾弹减耗 I","note":"","unlockingWillBlock":[],"pointsRequired":1,"archetypePointsRequired":0,"requires":["7"]},
-"Deflagrate": {"name":"§d§lDeflagrate","description":"§7瞬身斩会将易燃催化物覆在命中的敌人身上。之后每次攻击这些敌人，都会为其增加+1%引燃进度。\n\n§7进度达到100%或持续时间结束时，催化物会爆燃，按目标的引燃进度造成伤害。\n\n§7引燃的敌人受到来自你的火伤害提高+30%。\n\n§c⚔ §7总伤害：§f15%（主武器伤害倍率，每1%引燃进度）\n    §8(§6✣ §8中性伤害：12%)\n    §8(§c✹ §8火伤害：3%)\n§d⌛ §7持续时间：§f8秒\n§6⌚ §7冷却：§f8秒","customName":"燃尽之焰","note":"","unlockingWillBlock":[],"pointsRequired":2,"archetypePointsRequired":8,"requires":["70"]},
-"Doppelganger": {"name":"§f§lDoppelganger","description":"§7镜影幻术额外召唤+1个镜像分身。","customName":"分身术","note":"","unlockingWillBlock":[],"pointsRequired":1,"archetypePointsRequired":0,"requires":["22"]}
+"Cheaper Dash": {"name":"§f§lCheaper Dash","description":"§7降低§n突进§r§7的技能消耗。\n\n§b✺ §7技能消耗: §f-5 点","customName":"突进减耗 I","note":"","unlockingWillBlock":[],"pointsRequired":1,"archetypePointsRequired":0,"requires":["5"]},
+"Cheaper Smoke Bomb": {"name":"§f§lCheaper Smoke Bomb","description":"§7降低§n烟雾弹§r§7的技能消耗。\n\n§b✺ §7技能消耗: §f-5 点","customName":"烟雾弹减耗 I","note":"","unlockingWillBlock":[],"pointsRequired":1,"archetypePointsRequired":0,"requires":["7"]},
+"Deflagrate": {"name":"§d§lDeflagrate","description":"§7§n瞬身斩§r§7会将易燃催化物覆在命中的敌人身上。之后每次攻击这些敌人，都会为其增加§f+1%§7引燃进度。进度达到§f100%§7或持续时间结束时，催化物会爆燃，按目标的引燃进度造成伤害。引燃的敌人受到来自你的火伤害提高§f+30%§7。\n\n§c⚔ §7总伤害: §f15% §8(主武器伤害倍率，每1%引燃进度)\n §8(§6✣ §8伤害: 12%)\n §8(§c✹ §8火: 3%)\n§d⌛ §7持续时间: §f8 秒\n§6⌚ §7冷却: §f8 秒","customName":"燃尽之焰","note":"","unlockingWillBlock":[],"pointsRequired":2,"archetypePointsRequired":8,"requires":["70"]},
+"Doppelganger": {"name":"§f§lDoppelganger","description":"§7§n镜影幻术§r§7额外召唤§f+1§7个镜像分身。","customName":"分身术","note":"","unlockingWillBlock":[],"pointsRequired":1,"archetypePointsRequired":0,"requires":["22"]}
 },
 "cellMap": {
 "5": {
