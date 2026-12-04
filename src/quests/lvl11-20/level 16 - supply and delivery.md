@@ -4,7 +4,7 @@ icon: route
 ---
 
 ## 任务信息 / Information
-任务等级：Level  / 推荐等级： Level 
+任务等级：Level 16 / 推荐等级： Level 16
 任务时长：短 / 任务难度：简单 
 中文译名：护送补给
 >前置任务：
