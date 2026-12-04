@@ -53,35 +53,130 @@ jobs:
           NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
 
       # 新增：安装阿里云 OSS 官方命令行工具
-      - name: 安装 ossutil 2.0
+      
+      - name: 安装阿里云 OSS SDK
         run: |
-          curl -fsSL \
-            https://gosspublic.alicdn.com/ossutil/v2/2.4.1/ossutil-2.4.1-linux-amd64.zip \
-            -o ossutil.zip
+          python3 -m venv "$RUNNER_TEMP/oss-venv"
+          "$RUNNER_TEMP/oss-venv/bin/pip" install oss2==2.19.1
 
-          echo "57ee4c56796a40144acd6b0b96b53b4ba75e5cec09c01d8d0313c09a5524022f  ossutil.zip" \
-            | sha256sum -c -
-
-          unzip -q ossutil.zip
-          sudo install -m 755 \
-            ossutil-2.4.1-linux-amd64/ossutil \
-            /usr/local/bin/ossutil
-
-          ossutil version
-
-      # 新增：同步构建产物到阿里云 OSS
-      - name: 部署到阿里云 OSS
+      - name: 增量部署到阿里云 OSS
         env:
           OSS_ACCESS_KEY_ID: ${{ secrets.OSS_ACCESS_KEY_ID }}
           OSS_ACCESS_KEY_SECRET: ${{ secrets.OSS_ACCESS_KEY_SECRET }}
           OSS_BUCKET: ${{ secrets.OSS_BUCKET }}
           OSS_REGION: ${{ secrets.OSS_REGION }}
         run: |
-          test -n "$OSS_BUCKET"
-          test -n "$OSS_REGION"
-          test -s src/.vuepress/dist/index.html
+          "$RUNNER_TEMP/oss-venv/bin/python" - <<'PY'
+          import os
+          import hashlib
+          import base64
+          import oss2
+          from pathlib import Path
+          from concurrent.futures import ThreadPoolExecutor
+          from oss2.credentials import EnvironmentVariableCredentialsProvider
 
-          ossutil sync src/.vuepress/dist/ \
-            "oss://${OSS_BUCKET}/" \
-            --region "$OSS_REGION" \
-            --force
+          root = Path("src/.vuepress/dist")
+          region = os.environ["OSS_REGION"]
+          bucket_name = os.environ["OSS_BUCKET"]
+
+          assert (root / "index.html").is_file()
+
+          auth = oss2.ProviderAuthV4(
+              EnvironmentVariableCredentialsProvider()
+          )
+          bucket = oss2.Bucket(
+              auth,
+              f"https://oss-{region}.aliyuncs.com",
+              bucket_name,
+              region=region
+          )
+
+          print("正在获取 OSS 文件列表...")
+          remote = {
+              obj.key: obj
+              for obj in oss2.ObjectIteratorV2(
+                  bucket, max_keys=1000
+              )
+          }
+          print(f"OSS 已有 {len(remote)} 个对象")
+
+          assets = []
+          pages = []
+          skipped = 0
+          total_bytes = 0
+
+          for path in sorted(root.rglob("*")):
+              if not path.is_file():
+                  continue
+
+              key = path.relative_to(root).as_posix()
+              size = path.stat().st_size
+
+              with path.open("rb") as f:
+                  digest = hashlib.file_digest(f, "md5")
+
+              md5 = digest.hexdigest()
+              old = remote.get(key)
+
+              if (
+                  old is not None
+                  and old.type == "Normal"
+                  and old.size == size
+                  and old.etag.strip('"').lower() == md5
+              ):
+                  skipped += 1
+                  continue
+
+              item = (
+                  path, key, size,
+                  base64.b64encode(digest.digest()).decode()
+              )
+
+              total_bytes += size
+
+              if path.suffix.lower() == ".html":
+                  pages.append(item)
+              else:
+                  assets.append(item)
+
+          print(f"跳过未修改文件：{skipped}")
+          print(f"待上传静态资源：{len(assets)}")
+          print(f"待上传 HTML：{len(pages)}")
+          print(f"待上传大小：{total_bytes / 1048576:.2f} MiB")
+
+          def upload(item):
+              path, key, size, content_md5 = item
+
+              headers = {
+                  "Content-MD5": content_md5,
+                  "Cache-Control": (
+                      "no-cache"
+                      if path.suffix.lower() == ".html"
+                      else "public, max-age=300"
+                  )
+              }
+
+              bucket.put_object_from_file(
+                  key, str(path), headers=headers
+              )
+              print(f"已上传：{key}", flush=True)
+
+          with ThreadPoolExecutor(max_workers=8) as pool:
+              list(pool.map(upload, assets))
+
+          with ThreadPoolExecutor(max_workers=8) as pool:
+              list(pool.map(
+                  upload,
+                  [p for p in pages if p[1] != "index.html"]
+              ))
+
+          for item in pages:
+              if item[1] == "index.html":
+                  upload(item)
+
+          print("OSS 增量部署成功")
+          print(f"跳过：{skipped} 个文件")
+          print(f"上传：{len(assets) + len(pages)} 个文件")
+          print(f"流量：{total_bytes / 1048576:.2f} MiB")
+          PY
+
