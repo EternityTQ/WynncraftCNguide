@@ -14,7 +14,7 @@
         class="skill-item-wrapper"
       >
         <div class="skill-icon-box">
-          <sn 
+          <SkillNodeSimple
             :name="skillName" 
             :current-class="data.baseClass" 
           />
@@ -32,6 +32,7 @@
 import { computed } from 'vue'
 import { useDarkMode } from "vuepress-theme-hope/client"
 import allData from './data/key-skills.json'
+import SkillNodeSimple from './SkillNodeSimple.vue'
 
 const { isDarkMode } = useDarkMode()
 
