@@ -38,6 +38,8 @@
     <ItemPanelBlock 
       v-if="hasValidData"
       :item="itemData"
+      :key="itemData.id ?? itemData.name"
+      :interactive="mode === 'block'"
       :interactive-powders="mode === 'block'"
       :icon="iconUrl" 
       :identifications="identifications" 
@@ -214,6 +216,7 @@ const idMap = {
   wDamRaw: { name: 'Water Damage', suffix: '' },
   fDamRaw: { name: 'Fire Damage', suffix: '' },
   aDamRaw: { name: 'Air Damage', suffix: '' },
+  rSdPct: { name: 'Elemental Spell Damage', suffix: '%' },
   rSdRaw: {name: 'Elemental Spell Damage', suffix: ''}, 
   rDefPct: {name: 'Elemental Defence', suffix: '%'},
   atkTier: {name: 'Attack Speed',suffix:' Tier'},
@@ -234,6 +237,7 @@ const identifications = computed(() => {
   const isFixed = !!item.fixID;
   
   for (const [key, meta] of Object.entries(idMap)) {
+    if (key === 'rSdPct' && props.mode !== 'block') continue;
     if (item[key] !== undefined) {
       let val = item[key];
       let currentIsFixed = isFixed;
@@ -253,7 +257,7 @@ const identifications = computed(() => {
       // 确保提取出来的值是数字，再传入 calcRoll 进行计算
       if (typeof val === 'number') {
         const { min, max, isPositive } = calcRoll(val, false, currentIsFixed);
-        results.push({ name: meta.name, min, max, suffix: meta.suffix, isPositive, isFixed: currentIsFixed });
+        results.push({ key, base: val, reversed: false, name: meta.name, min, max, suffix: meta.suffix, isPositive, isFixed: currentIsFixed });
       }
     }
   }
@@ -276,7 +280,7 @@ const identifications = computed(() => {
 
       if (typeof val === 'number') {
         const { min, max, isPositive } = calcRoll(val, true, currentIsFixed);
-        results.push({ name: spellName, min, max, suffix: isPct ? '%' : '', isPositive, isFixed: currentIsFixed });
+        results.push({ key: (isPct ? 'spPct' : 'spRaw') + i, base: val, reversed: true, name: spellName, min, max, suffix: isPct ? '%' : '', isPositive, isFixed: currentIsFixed });
       }
     };
 
@@ -294,6 +298,7 @@ const majorIds = computed(() => {
   return item.majorIds.map(id => {
     const majorData = majidJson[id] || {};
     return {
+      key: id,
       name: majorData.displayName || id,
       description: majorData.description || "Unknown Major ID effect."
     };
