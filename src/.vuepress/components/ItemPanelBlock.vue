@@ -11,15 +11,15 @@
       <p class="damage">
         <span v-if="item.hp" class="health">❤ Health: {{ item.hp > 0 ? '+' : '' }}{{ item.hp }}</span><br v-if="item.hp">
         
-        <span v-if="isNonZeroDamage(item.nDam)" class="neutral-damage">✤ Neutral Damage: {{ item.nDam }}<br></span>
-        <span v-if="isNonZeroDamage(item.eDam)"><span><span class="earth">❋ Earth</span> <span class="gray">Damage: {{ item.eDam }}</span></span><br></span>
-        <span v-if="isNonZeroDamage(item.tDam)"><span><span class="thunder">✦ Thunder</span> <span class="gray">Damage: {{ item.tDam }}</span></span><br></span>
-        <span v-if="isNonZeroDamage(item.wDam)"><span><span class="water">❉ Water</span> <span class="gray">Damage: {{ item.wDam }}</span></span><br></span>
-        <span v-if="isNonZeroDamage(item.fDam)"><span><span class="fire">✹ Fire</span> <span class="gray">Damage: {{ item.fDam }}</span></span><br></span>
-        <span v-if="isNonZeroDamage(item.aDam)"><span><span class="air">❋ Air</span> <span class="gray">Damage: {{ item.aDam }}</span></span><br></span>
+        <span v-if="isNonZeroDamage(displayItem.nDam)" class="neutral-damage">✤ Neutral Damage: {{ displayItem.nDam }}<br></span>
+        <span v-if="isNonZeroDamage(displayItem.eDam)"><span><span class="earth">❋ Earth</span> <span class="gray">Damage: {{ displayItem.eDam }}</span></span><br></span>
+        <span v-if="isNonZeroDamage(displayItem.tDam)"><span><span class="thunder">✦ Thunder</span> <span class="gray">Damage: {{ displayItem.tDam }}</span></span><br></span>
+        <span v-if="isNonZeroDamage(displayItem.wDam)"><span><span class="water">❉ Water</span> <span class="gray">Damage: {{ displayItem.wDam }}</span></span><br></span>
+        <span v-if="isNonZeroDamage(displayItem.fDam)"><span><span class="fire">✹ Fire</span> <span class="gray">Damage: {{ displayItem.fDam }}</span></span><br></span>
+        <span v-if="isNonZeroDamage(displayItem.aDam)"><span><span class="air">❋ Air</span> <span class="gray">Damage: {{ displayItem.aDam }}</span></span><br></span>
         
-        <span v-if="item.averageDps">
-          <span style="visibility: hidden;">✤ </span><span class="average-dps">Average DPS:</span> <span class="gray">{{ item.averageDps }}</span><br>
+        <span v-if="displayItem.averageDps">
+          <span style="visibility: hidden;">✤ </span><span class="average-dps">Average DPS:</span> <span class="gray">{{ displayItem.averageDps }}</span><br>
         </span>
         
         <span v-if="item.eDef"><span><span class="earth">❋ Earth</span> <span class="gray">Defence: {{ item.eDef }}</span></span><br></span>
@@ -65,7 +65,7 @@
       </p>
 
       <p class="powder-rarity">
-        <template v-if="item.slots">[{{ item.slots }}] Powder slots<br></template>
+        <template v-if="item.slots">[<PowderInput v-if="powderEnabled" :key="item.id ?? item.name" v-model="powderText" :slots="item.slots" :error="powderError" /><template v-else>{{ item.slots }}</template>] Powder slots<br></template>
         <span class="rarity" :class="item.tier?.toLowerCase()">{{ item.tier }} Item</span>
       </p>
 
@@ -86,11 +86,35 @@
 </template>
 
 <script setup>
-defineProps({
+import { computed, ref, watch } from 'vue';
+import PowderInput from './PowderInput.vue';
+import { canPowder, parsePowders, calculatePowders } from './powderCalculator.js';
+
+const props = defineProps({
   item: Object,
   icon: String,
   identifications: Array,
-  majorIds: Array
+  majorIds: Array,
+  interactivePowders: { type: Boolean, default: false }
+});
+
+const powderText = ref('');
+const applied = ref([]);
+const powderError = ref('');
+const powderEnabled = computed(() => props.interactivePowders && canPowder(props.item));
+watch([() => props.item, powderEnabled], () => {
+  powderText.value = ''; applied.value = []; powderError.value = '';
+}, { flush: 'sync' });
+watch(powderText, value => {
+  const result = parsePowders(value, props.item.slots);
+  powderError.value = result.message;
+  if (result.valid) applied.value = result.tokens;
+}, { flush: 'sync' });
+const displayItem = computed(() => {
+  if (!powderEnabled.value || !applied.value.length) return props.item;
+  const result = calculatePowders(props.item, applied.value);
+  // 显示值四舍五入为整数，计算过程保留原始精度。
+  return { ...props.item, ...result.display, averageDps: Math.round(result.dps) };
 });
 
 // 首字母大写函数

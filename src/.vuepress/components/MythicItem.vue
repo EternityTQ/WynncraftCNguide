@@ -37,7 +37,8 @@
   <div v-else class="mythic-block-wrapper">
     <ItemPanelBlock 
       v-if="hasValidData"
-      :item="itemData" 
+      :item="itemData"
+      :interactive-powders="mode === 'block'"
       :icon="iconUrl" 
       :identifications="identifications" 
       :major-ids="majorIds" 
