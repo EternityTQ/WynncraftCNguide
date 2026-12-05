@@ -247,6 +247,9 @@ const identifications = computed(() => {
         val = val.raw; // 提取实际的数值
       }
 
+      // 当前版本 Attack Speed 词条始终固定，优先于 fixID 和 static。
+      if (key === 'atkTier') currentIsFixed = true;
+
       // 确保提取出来的值是数字，再传入 calcRoll 进行计算
       if (typeof val === 'number') {
         const { min, max, isPositive } = calcRoll(val, false, currentIsFixed);
