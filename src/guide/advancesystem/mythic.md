@@ -273,6 +273,9 @@ major相比之前稍微难受了一点，要在技能树多点一个节点。~~�
 
 <MythicItem name="Alkatraz" />
 
+Ascend版本：
+
+<MythicItem name="Masterwork Alkatraz" />
 
 别名：锤子/alka
 
@@ -369,6 +372,10 @@ super idol 的笑容，都没你的甜
 ### Thrundacrack
 
 <MythicItem name="Thrundacrack" />
+
+Ascend版本：
+
+<MythicItem name="Masterwork Thrundacrack" />
 
 
 别名：电棍
@@ -738,7 +745,9 @@ ascend的消息出来的时候，大家还在期待能否重铸拉面荣光
 ### Gaia
 
 <MythicItem name="Gaia" />
+Ascend版本：
 
+<MythicItem name="Masterwork Gaia" />
 
 别名：盖亚
 
@@ -937,6 +946,8 @@ ascend版本：
 ### Warp
 
 <MythicItem name="Warp" />
+
+Ascend版本：
 
 <MythicItem name="Masterwork Warp" />
 
@@ -1330,6 +1341,10 @@ ascend也是偏向QOL性质的升级，加了惊天15agi，还有半血大概率
 
 <MythicItem name="Ignis" />
 
+Ascend版本：
+
+<MythicItem name="Masterwork Ignis" />
+
 别名：火神
 
 没见过人用过的武器
@@ -1344,7 +1359,7 @@ ascend也是偏向QOL性质的升级，加了惊天15agi，还有半血大概率
 
 目前版本还是有点区，缺少就业空间，玩bolt我为什么不去玩隔壁eschaton
 
-然后major还改版了，来你告诉我这是什么玩意。。
+
 
 :::details 评论区
 
@@ -1683,7 +1698,7 @@ ascend版本：
 
 作为当时beta服最后出场的武器，大家都对其有很高的期待。
 
-尽管当大家直到作为一把bolt神话有着电火气的神必属性之后就已经不抱什么希望了。
+尽管当大家知道作为一把bolt神话有着电火气的神必属性之后就已经不抱什么希望了。
 
 但当Eschaton大人的真实面貌展现在世人面前时，所有人还是被吓了一跳。
 
@@ -1849,6 +1864,9 @@ slider以1ws的劣势惜败archangel
 
 <MythicItem name="Grimtrap" />
 
+Ascend版本：
+
+<MythicItem name="Masterwork Grimtrap" />
 
 别名：绿拳
 
@@ -1995,6 +2013,10 @@ ascend版本：
 
 <MythicItem name="Inferno" />
 
+Ascend版本：
+
+<MythicItem name="Masterwork Inferno" />
+
 
 别名：地狱火
 
@@ -2037,6 +2059,9 @@ hm有发挥空间，但是真的有人玩hm吗
 
 <MythicItem name="Oblivion" />
 
+Ascend版本：
+
+<MythicItem name="Masterwork Oblivion" />
 
 别名：Obli/遗忘
 
@@ -2482,7 +2507,9 @@ Fantasia也可以玩Ritualist和Summoner，Ritualist的技能树和技能循环�
 
 <MythicItem name="Toxoplasmosis" />
 
+Ascend版本：
 
+<MythicItem name="Masterwork Toxoplasmosis" />
 别名：toxo
 
 真·版本弃子，上个时代留下的最后一滴眼泪
