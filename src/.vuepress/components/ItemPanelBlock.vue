@@ -1,7 +1,7 @@
 <template>
   <div class="item-window" :class="{ 'interactive-panel': interactive }">
     <RollControl v-if="canRoll" v-model="amp" :can-reset="!!rollResult" @roll="roll" @reset="resetRoll">
-      <button v-if="rollResult" type="button" class="share-button" aria-label="Copy Wynntils Item"
+      <button type="button" class="share-button" aria-label="Copy Wynntils Item" :disabled="!rollResult"
         title="Copy Wynntils Item · 模拟装备，分享时请注明" @click="copyWynntilsItem">
         <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true">
           <rect x="6" y="5" width="8" height="9" rx="1" />
@@ -244,6 +244,10 @@ function clearShareFeedback() {
 async function copyWynntilsItem() {
   if (!props.interactive || !rollResult.value) return;
   const attempt = clearShareFeedback();
+  const powders = powderEnabled.value ? [...applied.value] : [];
+  const powderNote = powders.length
+    ? ` · 粉末 ${powders.join(' ')}。在 Wynntils 聊天中点击装备名，翻到第 2 页查看。`
+    : powderEnabled.value ? ' · 当前未应用粉末。' : '';
   let chat;
   try {
     chat = encodeWynntilsGear({
@@ -255,7 +259,7 @@ async function copyWynntilsItem() {
       })),
       rolls: rollResult.value.rolls,
       rollCount: rollCount.value,
-      powders: powderEnabled.value ? applied.value : [],
+      powders,
       powderSpecial: powderSpecial.value,
     });
   } catch (error) {
@@ -264,10 +268,10 @@ async function copyWynntilsItem() {
   }
   try {
     await navigator.clipboard.writeText(chat);
-    if (attempt === shareAttempt) shareMessage.value = 'Copied · 模拟装备，分享时请注明。';
+    if (attempt === shareAttempt) shareMessage.value = 'Copied · 模拟装备，分享时请注明。' + powderNote;
   } catch {
     if (attempt !== shareAttempt) return;
-    shareMessage.value = '剪贴板不可用，请手动复制下方字符串。分享时请注明是模拟装备。';
+    shareMessage.value = '剪贴板不可用，请手动复制下方字符串。分享时请注明是模拟装备。' + powderNote;
     shareFallback.value = chat;
   }
 }
@@ -328,7 +332,8 @@ const formatMajorIdDesc = (desc) => {
   border: 1px solid #6d456f;
   cursor: pointer;
 }
-.share-button:hover, .share-button:focus-visible { color: #fff; border-color: #c495c8; }
+.share-button:disabled { opacity: .5; cursor: default; }
+.share-button:not(:disabled):hover, .share-button:focus-visible { color: #fff; border-color: #c495c8; }
 .share-feedback { margin-top: 5px; font-size: 12px; color: #ddd; text-align: right; overflow-wrap: anywhere; }
 .share-feedback textarea {
   box-sizing: border-box;
