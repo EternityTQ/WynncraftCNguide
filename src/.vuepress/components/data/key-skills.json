@@ -6,7 +6,8 @@
             "Bak'al's Grasp",
             "Enraged Blow",
             "Intoxicating Blood",
-            "Blood Pact"
+            "Blood Pact",
+            "Brink of Madness"
         ]
     },
     "Battle Monk": {
@@ -16,10 +17,10 @@
             "Air Shout",
             "Generalist",
             "Aerodynamics",
-            "Flying Kick",
             "Whirlwind Strike",
             "Thunderclap",
-            "Discombobulate"
+            "Discombobulate",
+            "Harmony"
         ]
     },
     "Paladin": {
@@ -31,19 +32,21 @@
             "Rejuvenating Skin",
             "Cleansing Breeze",
             "Sacred Surge",
-            "Mythril Skin",
-            "Radiance"
+            "Radiance",
+            "Buried Light"
         ]
     },
     "Riftwalker": {
         "baseClass": "Mage",
         "color": "#18c7f0",
         "skills": [
-            "Windsweeper",
-            "Blink",
-            "Transonic Warp",
-            "Gust",
-            "Timelock"
+            "Distortion",
+            "Frozen Tornado",
+            "Meteor Shower",
+            "Dimensional Tear",
+            "Riftbound",
+            "Time Vortex",
+            "Paradox"
         ]
     },
     "Light Bender": {
@@ -53,10 +56,10 @@
             "Ophanim",
             "Fortitude",
             "Orphion's Pulse",
-            "Fluid Healing",
             "Divination",
             "Lightweaver",
-            "Sunflare"
+            "Sunflare",
+            "Crystallize"
         ]
     },
     "Arcanist": {
@@ -67,7 +70,9 @@
             "Psychokinesis",
             "Chaos Explosion",
             "Arcane Overflow",
-            "Manastorm"
+            "Manastorm",
+            "Frost Dragon's Breath",
+            "Judrajim"
         ]
     },
     "Boltslinger": {
