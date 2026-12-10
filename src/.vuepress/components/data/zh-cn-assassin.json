@@ -39,7 +39,7 @@
 },
 "Cheaper Spin Attack I": {
 "name": "§f§lCheaper Spin Attack I",
-"description": "§7降低§n旋风斩§7的技能消耗。\n\n§b✺ §7技能消耗:§r -10点",
+"description": "§7降低§n旋风斩§7的技能消耗。\n\n§b✺ §7技能消耗: §f-10点",
 "customName": "旋风斩减耗 I",
 "note": "",
 "unlockingWillBlock": [],
@@ -91,7 +91,7 @@
 },
 "Cheaper Dash I": {
 "name": "§f§lCheaper Dash I",
-"description": "§7降低§n闪现§7的技能消耗。\n\n§b✺ §7技能消耗:§r -5点",
+"description": "§7降低§n突进§7的技能消耗。\n\n§b✺ §7技能消耗: §f-5点",
 "customName": "突进减耗 I",
 "note": "",
 "unlockingWillBlock": [],
@@ -137,7 +137,7 @@
 },
 "Earth Mastery": {
 "name": "§f§lEarth Mastery",
-"description": "§7增加所有地属性攻击的基础伤害。\n\n§2✤§7 地伤害: §r+2-4\n§2✤§7 地伤害: §r+20%",
+"description": "§7增加所有地属性攻击的基础伤害。\n\n§2✤§7 地伤害: §f+2-4\n§2✤§7 地伤害: §f+20%",
 "customName": "地元素精通",
 "note": "",
 "unlockingWillBlock": [],
@@ -157,7 +157,7 @@
 },
 "Thunder Mastery": {
 "name": "§f§lThunder Mastery",
-"description": "§7增加所有电属性攻击的基础伤害。\n\n§e✦§7 电伤害:§r +1-8\n§e✦§7 电伤害:§r +10%",
+"description": "§7增加所有电属性攻击的基础伤害。\n\n§e✦§7 电伤害: §f+1-8\n§e✦§7 电伤害: §f+10%",
 "customName": "电元素精通",
 "note": "",
 "unlockingWillBlock": [],
@@ -167,7 +167,7 @@
 },
 "Water Mastery": {
 "name": "§f§lWater Mastery",
-"description": "§7增加所有水属性攻击的基础伤害。\n\n§b❉§7 水伤害:§r +2-4\n§b❉§7 水伤害:§r +15%",
+"description": "§7增加所有水属性攻击的基础伤害。\n\n§b❉§7 水伤害: §f+2-4\n§b❉§7 水伤害: §f+15%",
 "customName": "水元素精通",
 "note": "",
 "unlockingWillBlock": [],
@@ -177,7 +177,7 @@
 },
 "Backstab": {
 "name": "§i§lBackstab",
-"description": "§7将§n多重打击§7变为单次毁灭性的打击。从背后攻击敌人时，造成§f双倍§7伤害。\n\n§b✺ §7技能消耗: §f-5点\n§c⚔ §7总伤害: §f300% §8(基于DPS)\n   §8(§6✣ §8伤害: 250%)\n   §8(§2✤ §8地: 50%)",
+"description": "§7将§n多重击§7变为单次毁灭性的打击。从背后攻击敌人时，造成§f双倍§7伤害。\n\n§b✺ §7技能消耗: §f-5点\n§c⚔ §7总伤害: §f300% §8(基于DPS)\n   §8(§6✣ §8伤害: 250%)\n   §8(§2✤ §8地: 50%)",
 "customName": "背刺",
 "note": "",
 "unlockingWillBlock": [
@@ -192,7 +192,7 @@
 },
 "Vanish": {
 "name": "§j§lVanish",
-"description": "§7§n突进§r§7会让你隐入阴影。隐身期间无法受到治疗或获得法力。（攻击或受击会解除隐身）\n\n§d✧ §7效果: §f自身隐身\n§d⌛ §7持续时间: §f5 秒\n§6⌚ §7冷却: §f4 秒",
+"description": "§7§n突进§r§7会让你隐入阴影。隐身期间无法受到治疗或获得法力。（攻击或受击会解除隐身）\n\n§d✧ §7效果: 自身§f隐身\n§d⌛ §7持续时间: §f5 秒\n§6⌚ §7冷却: §f4 秒",
 "customName": "隐身",
 "note": "",
 "unlockingWillBlock": [],
@@ -228,7 +228,7 @@
 },
 "Righting Reflex": {
 "name": "§h§lRighting Reflex",
-"description": "§7在空中按住Shift键时，缓慢滑翔并免疫坠落伤害。(最多10秒)",
+"description": "§7在空中按住Shift键时，缓慢滑翔并免疫坠落伤害。(最多§f10§7秒)",
 "customName": "平衡反射",
 "note": "",
 "unlockingWillBlock": [],
@@ -238,7 +238,7 @@
 },
 "Surprise Strike": {
 "name": "§k§lSurprise Strike",
-"description": "§7施放§n消失§7后的第一次攻击将造成§f+80%§7伤害。",
+"description": "§7施放§n隐身§7后的第一次攻击将造成§f+80%§7伤害。",
 "customName": "奇袭",
 "note": "",
 "unlockingWillBlock": [],
@@ -250,7 +250,7 @@
 },
 "Mirror Image": {
 "name": "§k§lMirror Image",
-"description": "§7从§n消失§7中现身后，召唤§b3个镜像分身§#c267f7§7跟随并保护自身。\n\n受到攻击时会失去一个§b镜像分身§#c267f7§7，减免§f-25%§7受到的伤害，并在§f3秒§7内获得伤害加成。(1秒冷却)\n\n§e✧ §7效果: §f30%§7伤害加成(§a⚔§7)对自己\n§3⌚ §7冷却: §f15秒",
+"description": "§7从§n隐身§7中现身后，召唤§b3个镜像分身§#c267f7§7跟随并保护自身。\n\n受到攻击时会失去一个§b镜像分身§#c267f7§7，减免§f-25%§7受到的伤害，并在§f3秒§7内获得伤害加成。(§f1§7秒冷却)\n\n§e✧ §7效果: 自身伤害加成§f30%§7(§a⚔§7)\n§3⌚ §7冷却: §f15秒",
 "customName": "镜影幻术",
 "note": "",
 "unlockingWillBlock": [],
@@ -274,7 +274,7 @@
 },
 "Last Laugh": {
 "name": "§h§lLast Laugh",
-"description": "§7失去任意§b分身§#c267f7§#f5cfff§#d84c4c§7时，它将在消失前施放一个技能。\n\n§b镜像分身§#c267f7§7将在消失前施放§n多重打击§7。",
+"description": "§7失去任意§b分身§#c267f7§#f5cfff§#d84c4c§7时，它将在消失前施放一个技能。\n\n§b镜像分身§#c267f7§7将在消失前施放§n多重击§7。",
 "customName": "谢幕一击",
 "note": "",
 "unlockingWillBlock": [],
@@ -284,7 +284,7 @@
 },
 "Silent Killer": {
 "name": "§h§lSilent Killer",
-"description": "§7击杀敌人后重置§n消失§7的冷却时间。",
+"description": "§7击杀敌人后重置§n隐身§7的冷却时间。",
 "customName": "冷面杀手",
 "note": "",
 "unlockingWillBlock": [],
@@ -310,7 +310,7 @@
 },
 "Doppleganger": {
 "name": "§f§lDoppleganger",
-"description": "§7使用§n镜像§7时额外召唤§f+1§7个§b镜像分身§#c267f7§7。",
+"description": "§7使用§n镜影幻术§7时额外召唤§f+1§7个§b镜像分身§#c267f7§7。",
 "customName": "分身术",
 "note": "",
 "unlockingWillBlock": [],
@@ -332,7 +332,7 @@
 },
 "Paranoia": {
 "name": "§h§lParanoia",
-"description": "§7失去一个镜像分身后，获得移动速度加成。\n\n§d✧ §7效果: §f自身移动速度+25%\n§d⌛ §7持续时间: §f4 秒",
+"description": "§7失去一个镜像分身后，获得移动速度加成。\n\n§d✧ §7效果: 自身移动速度§f+25%\n§d⌛ §7持续时间: §f4 秒",
 "customName": "疑心生暗",
 "note": "",
 "unlockingWillBlock": [],
@@ -344,7 +344,7 @@
 },
 "Cheaper Multihit I": {
 "name": "§f§lCheaper Multihit I",
-"description": "§7降低§n多重打击§7的技能消耗。\n\n§b✺ §7技能消耗:§r -5点",
+"description": "§7降低§n多重击§7的技能消耗。\n\n§b✺ §7技能消耗: §f-5点",
 "customName": "多重击减耗 I",
 "note": "",
 "unlockingWillBlock": [],
@@ -368,7 +368,7 @@
 },
 "Shadow Travel": {
 "name": "§i§lShadow Travel",
-"description": "§7在§n消失§7状态下获得§f+120%§7速度加成(§3➲§7)。",
+"description": "§7在§n隐身§7状态下获得§f+120%§7速度加成(§3➲§7)。",
 "customName": "暗影穿梭",
 "note": "",
 "unlockingWillBlock": [],
@@ -380,7 +380,7 @@
 },
 "Distraction": {
 "name": "§h§lDistraction",
-"description": "§7引爆§f15+§7个§b诡计 §#6afa65§7将暂时降低敌人的伤害。\n\n使用§b诡计 §#6afa65§7施加的减益效果，每超过要求引爆一个§b诡计 §#6afa65§7，持续时间额外延长§f+0.4秒§7。\n\n§e✧ §7效果: §f-15%§7伤害加成(§c⚔§7) 对敌人\n§d⌛ §7持续时间: §f10秒",
+"description": "§7引爆§f15+§7个§b诡计 §#6afa65§7将暂时降低敌人的伤害。\n\n使用§b诡计 §#6afa65§7施加的减益效果，每超过要求引爆一个§b诡计 §#6afa65§7，持续时间额外延长§f+0.4秒§7。\n\n§e✧ §7效果: 敌人伤害加成§f-15%§7(§c⚔§7)\n§d⌛ §7持续时间: §f10秒",
 "customName": "声东击西",
 "note": "",
 "unlockingWillBlock": [],
@@ -404,7 +404,7 @@
 },
 "Cheaper Smoke Bomb I": {
 "name": "§f§lCheaper Smoke Bomb I",
-"description": "§7降低§n烟雾弹§7的技能消耗。\n\n§b✺ §7技能消耗:§r -5点",
+"description": "§7降低§n烟雾弹§7的技能消耗。\n\n§b✺ §7技能消耗: §f-5点",
 "customName": "烟雾弹减耗 I",
 "note": "",
 "unlockingWillBlock": [],
@@ -504,7 +504,7 @@
 },
 "Marked": {
 "name": "§k§lMarked",
-"description": "§7§n烟雾弹§7会给它击中的敌人添加§b+1§7个§b标记 §c✜§7。(最多4个，0.1秒冷却)\n\n§b标记 §c✜§7的敌人每有一个标记，受到的攻击伤害增加§f+7%§7。\n\n§b标记 §c✜§7每§f10秒§7衰减一次。",
+"description": "§7§n烟雾弹§7会给它击中的敌人添加§b+1§7个§b标记 §c✜§7。(最多§f4§7个，§f0.1§7秒冷却)\n\n§b标记 §c✜§7的敌人每有一个标记，受到的攻击伤害增加§f+7%§7。\n\n§b标记 §c✜§7每§f10秒§7衰减一次。",
 "customName": "死亡标记",
 "note": "",
 "unlockingWillBlock": [
@@ -548,7 +548,7 @@
 },
 "Far Reach": {
 "name": "§f§lFar Reach",
-"description": "§7Increase the range of §nMultihit§7.\n\n§2➼ §7范围: §f+2 格s",
+"description": "§7提高§n多重击§7的范围。\n\n§2➼ §7范围: §f+2 格",
 "customName": "长斩",
 "note": "",
 "unlockingWillBlock": [],
@@ -560,7 +560,7 @@
 },
 "Dancing Blade": {
 "name": "§h§lDancing Blade",
-"description": "§7在拥有§f3+§7层§b动能 §f➲§7时使用§n天鹅俯冲§7，着陆后§f0.25秒§7会再次跃起。",
+"description": "§7在拥有§f3+§7层§b动能 §f➲§7时使用§n天鹅俯冲§7，落地后§f0.25秒§7会再次跃起。",
 "customName": "剑舞",
 "note": "",
 "unlockingWillBlock": [],
@@ -572,7 +572,7 @@
 },
 "Cheaper Dash II": {
 "name": "§f§lCheaper Dash II",
-"description": "§7Reduce the Mana cost of §nDash§7.\n\n§b✺ §7 技能消耗:§r -5",
+"description": "§7降低§n突进§7的技能消耗。\n\n§b✺ §7技能消耗: §f-5",
 "customName": "突进减耗 II",
 "note": "",
 "unlockingWillBlock": [],
@@ -584,7 +584,7 @@
 },
 "Cheaper Multihit II": {
 "name": "§f§lCheaper Multihit II",
-"description": "§7Reduce the Mana cost of §nMultihit§7.\n\n§b✺ §7 技能消耗:§r -5",
+"description": "§7降低§n多重击§7的技能消耗。\n\n§b✺ §7技能消耗: §f-5",
 "customName": "多重击减耗 II",
 "note": "",
 "unlockingWillBlock": [],
@@ -596,7 +596,7 @@
 },
 "Cheaper Smoke Bomb II": {
 "name": "§f§lCheaper Smoke Bomb II",
-"description": "§7降低§n烟雾弹§7的技能消耗。\n\n§b✺ §7技能消耗:§r -5点",
+"description": "§7降低§n烟雾弹§7的技能消耗。\n\n§b✺ §7技能消耗: §f-5点",
 "customName": "烟雾弹减耗 II",
 "note": "",
 "unlockingWillBlock": [],
@@ -608,7 +608,7 @@
 },
 "Cheaper Spin Attack II": {
 "name": "§f§lCheaper Spin Attack II",
-"description": "§7降低§n旋风斩§7的技能消耗。\n\n§b✺ §7技能消耗:§r -5点",
+"description": "§7降低§n旋风斩§7的技能消耗。\n\n§b✺ §7技能消耗: §f-5点",
 "customName": "旋风斩减耗 II",
 "note": "",
 "unlockingWillBlock": [],
@@ -668,7 +668,7 @@
 },
 "Hoodwink": {
 "name": "§h§lHoodwink",
-"description": "§7击杀敌人后，回收其§f50%§7的§b诡计 §#6afa65§7。(每个怪物最多10个，总共40个)\n\n\n潜行时施放§n旋风斩§7将把回收的§b诡计 §#6afa65§7转移到敌人身上并立即引爆。",
+"description": "§7击杀敌人后，回收其§f50%§7的§b诡计 §#6afa65§7。(每个怪物最多§f10§7个，总共§f40§7个)\n\n潜行时施放§n旋风斩§7将把回收的§b诡计 §#6afa65§7转移到敌人身上并立即引爆。",
 "customName": "偷天换日",
 "note": "",
 "unlockingWillBlock": [],
@@ -680,7 +680,7 @@
 },
 "Braced Impact": {
 "name": "§h§lBraced Impact",
-"description": "§7用§n天鹅俯冲§7着陆时短暂获得抗性。\n\n§e✧ §7效果: §f50%§7抗性加成(§a❁§7) 对自己\n§d⌛ §7持续时间: §f2秒",
+"description": "§7用§n天鹅俯冲§7落地时短暂获得抗性。\n\n§e✧ §7效果: 自身抗性加成§f50%§7(§a❁§7)\n§d⌛ §7持续时间: §f2秒",
 "customName": "稳固着陆",
 "note": "",
 "unlockingWillBlock": [],
@@ -692,7 +692,7 @@
 },
 "Wall Jump": {
 "name": "§i§lWall Jump",
-"description": "§7降低§n雀跃§7的冷却§f-1秒§7。使用§n雀跃§7撞到墙壁会将自身向后弹开。\n§8(按住Shift键取消)",
+"description": "§7§n雀跃§7的冷却§f-1秒§7。使用§n雀跃§7撞到墙壁会将自身向后弹开。\n§8(按住Shift键取消)",
 "customName": "蹬墙跳",
 "note": "",
 "unlockingWillBlock": [],
@@ -728,7 +728,7 @@
 },
 "Dissolution": {
 "name": "§h§lDissolution",
-"description": "§7进入和退出§n隐身§7时，短暂免疫击退并获得抗性。\n\n§e✧ §7效果: §f+60%§7抗性加成(§8✾§7) 对自己\n§d⌛ §7持续时间: §f0.5秒",
+"description": "§7进入和退出§n隐身§7时，短暂免疫击退并获得抗性。\n\n§e✧ §7效果: 自身抗性加成§f+60%§7(§8✾§7)\n§d⌛ §7持续时间: §f0.5秒",
 "customName": "消散无踪",
 "note": "",
 "unlockingWillBlock": [],
@@ -812,7 +812,7 @@
 },
 "Deflagate": {
 "name": "§i§lDeflagate",
-"description": "§7§n瞬身斩§7使被击中的敌人涂上易燃催化剂，每次攻击这些敌人时使其§f+1%§7§b点燃 §#ff8e8e§7。\n\n催化剂在达到§f100%§7或持续时间结束时爆发，根据目标被§b点燃§#ff8e8e§7的程度造成伤害。\n\n§b点燃§#ff8e8e§7的敌人额外受到§f+30%§7的§c✹ 火§7伤害。\n\n\n§c⚔ §7总伤害: §f15% §8(基于DPS，每1%点燃值)\n   §8(§6✣ §8伤害: 12%)\n   §8(§c✹ §8火: 3%)\n§d⌛ §7持续时间: §f8秒\n§3⌚ §7冷却: §f8秒",
+"description": "§7§n瞬身斩§7为命中的敌人附着易燃催化剂，每次攻击这些敌人时使其§f+1%§7§b点燃 §#ff8e8e§7。\n\n催化剂在达到§f100%§7或持续时间结束时爆发，根据目标被§b点燃§#ff8e8e§7的程度造成伤害。\n\n§b点燃§#ff8e8e§7的敌人额外受到§f+30%§7的§c✹ 火§7伤害。\n\n\n§c⚔ §7总伤害: §f15% §8(基于DPS，每1%点燃值)\n   §8(§6✣ §8伤害: 12%)\n   §8(§c✹ §8火: 3%)\n§d⌛ §7持续时间: §f8秒\n§3⌚ §7冷却: §f8秒",
 "customName": "燃尽之焰",
 "note": "",
 "unlockingWillBlock": [],
@@ -856,8 +856,8 @@
 },
 "Another Self": {
 "name": "§5§lAnother Self",
-"description": "§6连击顺序:§r §d§lF\n\n§7创造一个完美分身，与本体协同作战，并复制施放的每个技能。\n\n分身的生命值与有效生命值成正比，当它存活时，减益效果有效性§f翻倍§7。\n\n再次施放§r§d§lF§7交换自身与分身的位置，引爆附近敌人身上的§b诡计 §#6afa65§7，并使分身施放所有可用的§n伤害技能§7。\n\n如果没有敌人被引爆超过§f10§7个§b诡计 §#6afa65§7，分身将失去§c-2000§7生命值。但每超过阈值引爆一个§b诡计 §#6afa65§7，那些§n伤害技能§7造成§f3%§7额外伤害。\n\n§d⌛ §7持续时间: §f20秒\n\n§7激活技能或受到伤害来充能§b终极技能槽 ⌛§7至100%。",
-"customName": "另一个自我",
+"description": "§6连击顺序:§r §d§lF\n\n§7创造一个完美分身，与本体协同作战，并复制施放的每个技能。\n\n分身的生命值与有效生命值成正比，当它存活时，你施加的减益效果§f翻倍§7。\n\n再次按下§d§lF§7键交换自身与分身的位置，引爆附近敌人身上的§b诡计 §#6afa65§7，并使分身施放所有可用的§n伤害技能§7。\n\n若引爆的§b诡计 §#6afa65§7均未超过§f10§7个，分身生命值§c-2000§7；超出部分每多引爆一个§b诡计 §#6afa65§7，这些§n伤害技能§7便额外造成§f3%§7伤害。\n\n§d⌛ §7持续时间: §f20秒\n\n§7激活技能或受到伤害，将§b终极技能槽 ⌛§7充至§f100%§7。",
+"customName": "真影双生",
 "note": "",
 "unlockingWillBlock": [],
 "pointsRequired": 2,
@@ -866,7 +866,7 @@
 },
 "Serpent's Garden": {
 "name": "§5§lSerpent's Garden",
-"description": "§6连击顺序:§r §d§lF\n\n§7跃入空中后俯冲回地面，在脚下催生花园，每§f0.25秒§7对敌人造成伤害。\n\n在花园上方时，§b动能 §f➲§7充能速度§f翻倍§7且获得§f+5§7最大层数。\n\n§c⚔ §7总伤害: §f400% §8(基于DPS)\n   §8(§6✣ §8伤害: 200%)\n   §8(§2✤ §8地: 100%)\n   §8(§f❋ §8气: 100%)\n§3☀ §7伤害/作用范围: §f15格 §7(圆形)\n§d⌛ §7持续时间: §f20秒\n\n§7激活技能来充能§b终极技能槽 ⌛§7至100%。",
+"description": "§6连击顺序:§r §d§lF\n\n§7跃入空中后俯冲回地面，在脚下催生花园，每§f0.25秒§7对敌人造成伤害。\n\n在花园上方时，§b动能 §f➲§7充能速度§f翻倍§7且获得§f+5§7最大层数。\n\n§c⚔ §7总伤害: §f400% §8(基于DPS)\n   §8(§6✣ §8伤害: 200%)\n   §8(§2✤ §8地: 100%)\n   §8(§f❋ §8气: 100%)\n§3☀ §7伤害/作用范围: §f15格 §7(圆形)\n§d⌛ §7持续时间: §f20秒\n\n§7激活技能，将§b终极技能槽 ⌛§7充至§f100%§7。",
 "customName": "蛇影花园",
 "note": "",
 "unlockingWillBlock": [],
@@ -946,7 +946,7 @@
 },
 "Swan Dive": {
 "name": "§k§lSwan Dive",
-"description": "§7在空中对一名敌人累计命中§f15§7次，获得§f+1§7层动能。（上限§f10§7层）§n狂乱震荡§r§7消耗动能，引发造成巨量伤害和短暂致盲的爆炸。每层动能使爆炸伤害提高§f+10%§7。在空中按住潜行键可快速下落。\n\n§c⚔ §7总伤害: §f480% §8(主武器伤害倍率，合计5次命中)\n §8(§6✣ §8伤害: 400%)\n §8(§2✤ §8地: 40%)\n §8(§f❋ §8气: 40%)\n§3☀ §7作用范围: §f12 格 §8(圆形)\n§d✧ §7效果: §f敌人致盲\n§d⌛ §7持续时间: §f1 秒",
+"description": "§7在空中对一名敌人累计命中§f15§7次，获得§f+1§7层动能。（上限§f10§7层）§n狂乱震荡§r§7消耗动能，引发造成巨量伤害和短暂致盲的爆炸。每层动能使爆炸伤害提高§f+10%§7。在空中按住潜行键可快速下落。\n\n§c⚔ §7总伤害: §f480% §8(主武器伤害倍率，合计5次命中)\n §8(§6✣ §8伤害: 400%)\n §8(§2✤ §8地: 40%)\n §8(§f❋ §8气: 40%)\n§3☀ §7作用范围: §f12 格 §8(圆形)\n§d✧ §7效果: 敌人§f致盲\n§d⌛ §7持续时间: §f1 秒",
 "customName": "天鹅俯冲",
 "note": "",
 "unlockingWillBlock": [],
@@ -958,7 +958,7 @@
 },
 "Aerial Ace": {
 "name": "§j§lAerial Ace",
-"description": "§7用§n天鹅俯冲§7击中敌人时获得伤害加成。\n\n§e✧ §7效果: §f+35%§7伤害加成(§c⚔§7) 对自己\n§d⌛ §7持续时间: §f7.5秒",
+"description": "§7用§n天鹅俯冲§7击中敌人时获得伤害加成。\n\n§e✧ §7效果: 自身伤害加成§f+35%§7(§c⚔§7)\n§d⌛ §7持续时间: §f7.5秒",
 "customName": "燕返",
 "note": "",
 "unlockingWillBlock": [],
@@ -984,7 +984,7 @@
 },
 "Foul Play": {
 "name": "§h§lFoul Play",
-"description": "§7§n镜像幻术§7激活时，§n瞬身斩§7将杀死一个§b镜像分身 §#c267f7§7而不是进入冷却。\n\n降低§n多重击§7的技能消耗。\n\n§b✺ §7技能消耗: §f-5点",
+"description": "§7§n镜影幻术§7激活时，§n瞬身斩§7将消耗一个§b镜像分身 §#c267f7§7而不是进入冷却。\n\n降低§n多重击§7的技能消耗。\n\n§b✺ §7技能消耗: §f-5点",
 "customName": "恶意欺诈",
 "note": "",
 "unlockingWillBlock": [],
@@ -996,7 +996,7 @@
 },
 "Mirage": {
 "name": "§h§lMirage",
-"description": "§7使用§n瞬身斩§7或§n暗影投射§7传送后，留下一个§b幻影分身 §#f5cfff§7，将§f8格§7内的怪物吸引至它。\n\n§b幻影分身 §#f5cfff §7在敌人距离§f0.75格§7内或过期时消失，并通过§n谢幕一击§7施放§n烟雾弹§7。\n\n§d⌛ §7持续时间: §f5秒\n§3⌚ §7冷却: §f2秒",
+"description": "§7使用§n瞬身斩§7或§n暗影投射§7传送后，留下一个§b幻象分身 §#f5cfff§7，将§f8格§7内的怪物吸引至它。\n\n§b幻象分身 §#f5cfff §7在敌人距离§f0.75格§7内或过期时消失，并通过§n谢幕一击§7施放§n烟雾弹§7。\n\n§d⌛ §7持续时间: §f5秒\n§3⌚ §7冷却: §f2秒",
 "customName": "幻象分身",
 "note": "",
 "unlockingWillBlock": [],
@@ -1023,7 +1023,7 @@
 },
 "Malicious Mockery": {
 "name": "§k§lMalicious Mockery",
-"description": "§7§n谢幕一击§7根据§b分身 §#c267f7§#f5cfff§#d84c4c§7的类型在敌人身上存储一定数量的§b诡计 §#6afa65§7。(最多25)\n\n潜行时施放§n突进§7将引爆附近所有存储的§b诡计 §#6afa65§7，根据消耗的层数造成伤害。\n\n\n§b镜像分身 §#c267f7 §7每次攻击施加§f+1§7个§b诡计 §#6afa65§7。\n§b幻影分身 §#f5cfff §7每次攻击施加§f+2§7个§b诡计 §#6afa65§7。\n§b暗影分身 §#d84c4c §7每次攻击施加§f+8§7个§b诡计 §#6afa65§7。\n\n§c⚔ §7总伤害: §f10% §8(基于DPS，每个诡计)\n   §8(§6✣ §8伤害: 10%)\n§2➼ §7范围: §f32格\n§3☀ §7伤害/作用范围: §f2格 §7(圆形)",
+"description": "§7§n谢幕一击§7根据§b分身 §#c267f7§#f5cfff§#d84c4c§7的类型在敌人身上存储一定数量的§b诡计 §#6afa65§7。(最多§f25§7)\n\n潜行时施放§n突进§7将引爆附近所有存储的§b诡计 §#6afa65§7，根据消耗的层数造成伤害。\n\n\n§b镜像分身 §#c267f7 §7每次攻击施加§f+1§7个§b诡计 §#6afa65§7。\n§b幻象分身 §#f5cfff §7每次攻击施加§f+2§7个§b诡计 §#6afa65§7。\n§b暗影分身 §#d84c4c §7每次攻击施加§f+8§7个§b诡计 §#6afa65§7。\n\n§c⚔ §7总伤害: §f10% §8(基于DPS，每个诡计)\n   §8(§6✣ §8伤害: 10%)\n§2➼ §7范围: §f32格\n§3☀ §7伤害/作用范围: §f2格 §7(圆形)",
 "customName": "恶毒嘲讽",
 "note": "",
 "unlockingWillBlock": [],
