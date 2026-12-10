@@ -9,11 +9,12 @@
     </div>
 
     <Teleport to="body">
-      <div v-if="!isConnector && skill && (isHovering || isPinned)" class="wynn-tooltip"
-        :class="{ 'mobile-mode': isMobile, 'pinned-left': isPinned && pinnedAlign === 'left' }" :style="tooltipStyle"
+      <div v-if="!isConnector && skill && (isPinned || (!isMobile && isHovering))" ref="tooltip" class="wynn-tooltip"
+        :class="{ 'mobile-mode': isMobile, 'pinned-left': !isMobile && isPinned && pinnedAlign === 'left' }" :style="tooltipStyle"
         @click.stop>
 
         <div class="header">
+          <button v-if="isMobile" type="button" class="mobile-close" aria-label="关闭技能详情" @click="isPinned = false">&times;</button>
           <div class="title-cn" :class="titleColorClass">
             {{ transName }}
           </div>
@@ -75,6 +76,7 @@ export default {
       isHovering: false, isPinned: false,
       mouseX: 0, mouseY: 0, pinnedLeft: 0, pinnedTop: 0, pinnedAlign: 'right',
       windowWidth: typeof window !== 'undefined' ? window.innerWidth : 1920,
+      isTouchDevice: false,
       rafId: null
     };
   },
@@ -183,10 +185,15 @@ export default {
       // Minecraft 格式化
       return this.formatMinecraftText(rawText);
     },
-    isMobile() { return this.windowWidth < 768; },
+    isMobile() { return this.windowWidth < 768 || this.isTouchDevice; },
     hasNote() { return this.trans && this.trans.note; },
 
     tooltipStyle() {
+      // Mobile tooltips stay in the viewport instead of following the node.
+      if (this.isMobile) {
+        return { position: 'fixed', zIndex: 2000, pointerEvents: 'auto' };
+      }
+
       if (this.isPinned) {
         const style = {
           position: 'absolute',
@@ -202,10 +209,7 @@ export default {
         let finalLeft = this.mouseX + OFFSET;
         let finalTop = this.mouseY + OFFSET;
 
-        if (this.isMobile) {
-          finalLeft = 10;
-          finalTop = this.mouseY - 100;
-        } else if (isRightSide) {
+        if (isRightSide) {
           finalLeft = this.mouseX - MAIN_WIDTH - OFFSET;
           if (this.hasNote) finalLeft = finalLeft - SIDE_WIDTH - GAP;
         }
@@ -367,12 +371,18 @@ export default {
 
       return formatted;
     },
-    handleMouseEnter(e) { this.isHovering = true; this.updateMousePos(e); },
+    handleMouseEnter(e) {
+      this.handleResize();
+      if (this.isMobile) return;
+      this.isHovering = true;
+      this.updateMousePos(e);
+    },
     handleMouseMove(e) { this.updateMousePos(e); },
     handleMouseLeave() { this.isHovering = false; },
     updateMousePos(e) { this.mouseX = e.clientX; this.mouseY = e.clientY; },
 
     startTracking() {
+      this.stopTracking();
       const update = () => {
         if (!this.isPinned) return;
         this.updatePinnedPosition();
@@ -402,15 +412,15 @@ export default {
     },
 
     togglePin(e) {
-      if (this.isMobile && this.isPinned) {
-        this.isPinned = false;
-        return;
-      }
-
+      this.handleResize();
       if (this.isPinned) {
         this.isPinned = false;
       } else {
         this.isPinned = true;
+        if (this.isMobile) {
+          this.isHovering = false;
+          return;
+        }
         const rect = this.$el.getBoundingClientRect();
         const isRightSide = rect.left > (this.windowWidth * 0.58);
         this.pinnedAlign = isRightSide ? 'left' : 'right';
@@ -418,36 +428,57 @@ export default {
     },
 
     handleClickOutside(e) {
-      if (this.$el.contains(e.target)) return;
+      if (this.$el.contains(e.target) || this.$refs.tooltip?.contains(e.target)) return;
       this.isPinned = false;
       this.stopTracking();
     },
-    handleResize() { this.windowWidth = window.innerWidth; },
+    handleMobileClickOutside(e) {
+      // Capture mobile taps, including taps on other nodes that stop bubbling.
+      if (this.isMobile) this.handleClickOutside(e);
+    },
+    handleResize() {
+      this.windowWidth = window.innerWidth;
+      this.isTouchDevice = window.matchMedia('(hover: none) and (pointer: coarse)').matches;
+      if (this.isMobile) this.isHovering = false;
+    },
     cleanup() {
       this.stopTracking();
       if (typeof window !== 'undefined') {
         document.removeEventListener('click', this.handleClickOutside);
+        document.removeEventListener('click', this.handleMobileClickOutside, true);
         window.removeEventListener('resize', this.handleResize);
       }
     },
   },
   mounted() {
+    this.handleResize();
   },
-  beforeDestroy() {
+  beforeUnmount() {
     this.cleanup();
   },
   watch: {
     isPinned(val) {
       if (val) {
-        setTimeout(() => {
-          document.addEventListener('click', this.handleClickOutside);
-          window.addEventListener('resize', this.handleResize);
-        }, 0);
+        document.addEventListener('click', this.handleClickOutside);
+        document.addEventListener('click', this.handleMobileClickOutside, true);
+        window.addEventListener('resize', this.handleResize);
 
-        this.updatePinnedPosition();
-        this.startTracking();
+        if (!this.isMobile) {
+          this.updatePinnedPosition();
+          this.startTracking();
+        }
       } else {
         this.cleanup();
+      }
+    },
+    isMobile(val) {
+      if (!this.isPinned) return;
+      this.stopTracking();
+      if (!val) {
+        const rect = this.$el.getBoundingClientRect();
+        this.pinnedAlign = rect.left > (this.windowWidth * 0.58) ? 'left' : 'right';
+        this.updatePinnedPosition();
+        this.startTracking();
       }
     }
   },
@@ -605,7 +636,31 @@ export default {
 }
 
 .wynn-tooltip.mobile-mode {
-  max-width: 90vw;
+  left: 50%;
+  top: 50%;
+  top: 50dvh;
+  transform: translate(-50%, -50%);
+  box-sizing: border-box;
+  width: 328px;
+  max-width: calc(100vw - 24px);
+  max-height: calc(100vh - 24px);
+  max-height: calc(100dvh - 24px);
+  overflow-y: auto;
+  overflow-wrap: anywhere;
+  overscroll-behavior: contain;
+}
+
+.mobile-close {
+  float: right;
+  margin-left: 8px;
+  padding: 4px 10px;
+  border: 1px solid #777;
+  border-radius: 4px;
+  background: transparent;
+  color: #fff;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
 }
 
 .wynn-tooltip.mobile-mode .side-tooltip {
@@ -613,6 +668,7 @@ export default {
   margin-left: 0;
   margin-top: 10px;
   width: 100%;
+  box-sizing: border-box;
   border-color: #55FF55;
 }
 
