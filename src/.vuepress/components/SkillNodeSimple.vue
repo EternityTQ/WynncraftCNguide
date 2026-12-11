@@ -59,6 +59,7 @@ const MAIN_WIDTH = 300;
 const SIDE_WIDTH = 200;
 const GAP = 10;
 const OFFSET = 15;
+const MOBILE_MARGIN = 12;
 
 // 汉化数据映射
 const transDataMap = {
@@ -77,6 +78,10 @@ export default {
       mouseX: 0, mouseY: 0, pinnedLeft: 0, pinnedTop: 0, pinnedAlign: 'right',
       windowWidth: typeof window !== 'undefined' ? window.innerWidth : 1920,
       isTouchDevice: false,
+      mobileAbove: false,
+      mobileReady: false,
+      mobileViewportWidth: null,
+      mobileMaxHeight: null,
       rafId: null
     };
   },
@@ -189,9 +194,19 @@ export default {
     hasNote() { return this.trans && this.trans.note; },
 
     tooltipStyle() {
-      // Mobile tooltips stay in the viewport instead of following the node.
       if (this.isMobile) {
-        return { position: 'fixed', zIndex: 2000, pointerEvents: 'auto' };
+        return {
+          position: 'absolute',
+          top: this.pinnedTop + 'px',
+          left: this.pinnedLeft + 'px',
+          transform: this.mobileAbove ? 'translate(-50%, -100%)' : 'translateX(-50%)',
+          maxWidth: this.mobileViewportWidth === null
+            ? undefined : Math.max(0, this.mobileViewportWidth - MOBILE_MARGIN * 2) + 'px',
+          maxHeight: this.mobileMaxHeight === null ? undefined : this.mobileMaxHeight + 'px',
+          visibility: this.mobileReady ? 'visible' : 'hidden',
+          zIndex: 2000,
+          pointerEvents: 'auto'
+        };
       }
 
       if (this.isPinned) {
@@ -400,6 +415,10 @@ export default {
 
     updatePinnedPosition() {
       const rect = this.$el.getBoundingClientRect();
+      if (this.isMobile) {
+        this.updateMobilePosition(rect);
+        return;
+      }
       this.pinnedTop = rect.top + window.scrollY;
 
       if (this.pinnedAlign === 'left') {
@@ -409,6 +428,42 @@ export default {
       } else {
         this.pinnedLeft = rect.right + window.scrollX + GAP;
       }
+    },
+
+    updateMobilePosition(rect) {
+      // The visual viewport also describes the visible area when the page is zoomed.
+      const viewport = window.visualViewport;
+      const width = viewport?.width ?? window.innerWidth;
+      const height = viewport?.height ?? window.innerHeight;
+      const viewportTop = viewport?.offsetTop ?? 0;
+      const viewportLeft = viewport?.offsetLeft ?? 0;
+
+      this.pinnedLeft = window.scrollX + viewportLeft + width / 2;
+
+      // Let the new width render before measuring the height of wrapped content.
+      if (this.mobileViewportWidth !== width) {
+        this.mobileViewportWidth = width;
+        this.mobileMaxHeight = Math.max(0, height - MOBILE_MARGIN * 2);
+        this.mobileReady = false;
+        return;
+      }
+
+      if (!this.mobileReady) {
+        const tooltip = this.$refs.tooltip;
+        if (!tooltip) return;
+
+        const fullHeight = tooltip.scrollHeight + tooltip.offsetHeight - tooltip.clientHeight;
+        const above = Math.max(0, rect.top - viewportTop - MOBILE_MARGIN - GAP);
+        const below = Math.max(0, viewportTop + height - rect.bottom - MOBILE_MARGIN - GAP);
+
+        // Prefer above if it fits, otherwise below. If neither fits, use the larger side.
+        this.mobileAbove = fullHeight <= above || (fullHeight > below && above > below);
+        this.mobileMaxHeight = this.mobileAbove ? above : below;
+        this.mobileReady = true;
+      }
+
+      // Keep the chosen side while scrolling, just like a pinned desktop tooltip.
+      this.pinnedTop = window.scrollY + (this.mobileAbove ? rect.top - GAP : rect.bottom + GAP);
     },
 
     togglePin(e) {
@@ -463,23 +518,26 @@ export default {
         document.addEventListener('click', this.handleMobileClickOutside, true);
         window.addEventListener('resize', this.handleResize);
 
-        if (!this.isMobile) {
-          this.updatePinnedPosition();
-          this.startTracking();
-        }
+        this.mobileReady = false;
+        this.mobileViewportWidth = null;
+        this.mobileMaxHeight = null;
+        this.updatePinnedPosition();
+        this.startTracking();
       } else {
         this.cleanup();
       }
     },
     isMobile(val) {
       if (!this.isPinned) return;
-      this.stopTracking();
+      this.mobileReady = false;
+      this.mobileViewportWidth = null;
+      this.mobileMaxHeight = null;
       if (!val) {
         const rect = this.$el.getBoundingClientRect();
         this.pinnedAlign = rect.left > (this.windowWidth * 0.58) ? 'left' : 'right';
-        this.updatePinnedPosition();
-        this.startTracking();
       }
+      this.updatePinnedPosition();
+      this.startTracking();
     }
   },
 }
@@ -636,10 +694,6 @@ export default {
 }
 
 .wynn-tooltip.mobile-mode {
-  left: 50%;
-  top: 50%;
-  top: 50dvh;
-  transform: translate(-50%, -50%);
   box-sizing: border-box;
   width: 328px;
   max-width: calc(100vw - 24px);
@@ -647,7 +701,7 @@ export default {
   max-height: calc(100dvh - 24px);
   overflow-y: auto;
   overflow-wrap: anywhere;
-  overscroll-behavior: contain;
+  overscroll-behavior: auto;
 }
 
 .mobile-close {
