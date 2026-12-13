@@ -41,7 +41,7 @@ First Steps需要鉴定后使用，且需要完成cook assistant任务(Level 3)
 ![哎哟我滴妈](/assets/img/lv1-3_en.png)
 
 :::tip 接下来去哪？
-戒指留着。2 级可以去农场做 [Dearly Departed (level 2)](/quests/lvl1-10/level%202%20-%20dearly%20departed.html) 学加点，3 级完成 [Cook Assistant (level 3)](/quests/lvl1-10/level%203%20-%20cook%20assistant.html) 并鉴定戒指后就能戴。
+拿到的 First Steps 戒指先留好别扔！2 级可以顺路去农场做 [Dearly Departed (level 2)](/quests/lvl1-10/level%202%20-%20dearly%20departed.html) 学属性点加点，等 3 级搞定 [Cook Assistant (level 3)](/quests/lvl1-10/level%203%20-%20cook%20assistant.html) 后，拿去鉴定一下就能戴上啦。
 
 [查看前期路线](/guide/newbie/earlygame.html#开局路线)
 :::

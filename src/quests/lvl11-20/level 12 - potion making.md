@@ -61,7 +61,7 @@ icon: scroll
 回去找<NPC>The Assistant</NPC><CC>491 67 -1575</CC>对话。
 
 :::tip 接下来去哪？
-先在[交易市场](/guide/commonfunction/trademarket.html)查一下 Weakening Catalyst 的行情。13 级可以去 [Stable Story (level 13)](/quests/lvl11-20/level%2013%20-%20stable%20story.html) 拿马。
+拿到的 Weakening Catalyst 先别急着丢商店，可以去[交易市场](/guide/commonfunction/trademarket.html)看一眼现在值多少钱！等 13 级就可以去 [Stable Story (level 13)](/quests/lvl11-20/level%2013%20-%20stable%20story.html) 拿棕马啦。
 
 [查看前期路线](/guide/newbie/earlygame.html#开局路线)
 :::

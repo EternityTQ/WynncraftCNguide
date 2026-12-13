@@ -59,7 +59,7 @@ icon: scroll
 :::
 
 :::tip 接下来去哪？
-拿到过 First Steps 的话，现在可以鉴定并戴上了。4 级到 Nivla Woods 入口接 [Infested Plants (level 4)](/quests/lvl1-10/level%204%20-%20infested%20plants.html)。
+如果之前做完 Enzan's Brother 拿了 First Steps 戒指，现在鉴定一下就能戴上咯！到 4 级后可以往 Nivla Woods 入口走，顺便把 [Infested Plants (level 4)](/quests/lvl1-10/level%204%20-%20infested%20plants.html) 接了。
 
 [查看前期路线](/guide/newbie/earlygame.html#开局路线)
 :::

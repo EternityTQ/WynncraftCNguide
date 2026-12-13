@@ -81,7 +81,7 @@ icon: handshake-angle
 ![](/assets/img/lv6-7.png)
 
 :::tip 接下来去哪？
-现在就在 Detlas。想解锁回 Ragni 的捷径就去西门接 [Tunnel Trouble (level 6)](/quests/lvl1-10/level%206%20-%20tunnel%20trouble.html)，8 级回兵营接 [Taking the tower (level 8)](/quests/lvl1-10/level%208%20-%20taking%20the%20tower.html)。
+现在人已经到 Detlas 啦！想解锁回 Ragni 的捷径就去西门接 [Tunnel Trouble (level 6)](/quests/lvl1-10/level%206%20-%20tunnel%20trouble.html)，升到 8 级还可以回兵营做 [Taking the tower (level 8)](/quests/lvl1-10/level%208%20-%20taking%20the%20tower.html) 学打粉末哦。
 
 [查看前期路线](/guide/newbie/earlygame.html#开局路线)
 :::

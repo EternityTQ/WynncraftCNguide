@@ -48,7 +48,7 @@ icon: scroll
 任务完成后，可以在农场旁的房子里找到他的妻子<NPC>Farmer Kelri</NPC><CC>-736 68 -1697</CC>，有额外对话
 
 :::tip 接下来去哪？
-这次学的是属性点，城镇里可以免费重置。3 级回 Ragni 做 [Cook Assistant (level 3)](/quests/lvl1-10/level%203%20-%20cook%20assistant.html)。
+刚刚学的是属性点系统，别忘了在城镇里随时都能免费洗点哦！升到 3 级就可以回 Ragni 城里做 [Cook Assistant (level 3)](/quests/lvl1-10/level%203%20-%20cook%20assistant.html) 啦。
 
 [查看前期路线](/guide/newbie/earlygame.html#开局路线)
 :::

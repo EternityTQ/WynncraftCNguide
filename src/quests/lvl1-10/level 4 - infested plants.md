@@ -32,7 +32,7 @@ icon: bookmark
 ---
 \> Locate the medicine in the spider cave behind Ope at [-322, 75, -1565].
 
-从 Ope 身后的洞口 <CC>-322 75 -1565</CC> 进入，往下走到 <CC>-343 41 -1522</CC>，击败蜘蛛女王，然后从出口离开
+从 Ope 身后的洞口 <CC>-322 75 -1565</CC> 钻进去，一路往下走到 <CC>-343 41 -1522</CC> 干掉蜘蛛女王，接着从出口出去就行
 
 ![](/assets/img/lv4-1.png)
 
@@ -60,7 +60,7 @@ icon: bookmark
 ![](/assets/img/lv16-4.png)
 
 :::tip 接下来去哪？
-想拿第一把地牢钥匙就回 Ragni 做 [Sewers of Ragni (level 5)](/quests/lvl1-10/level%205%20-%20sewers%20of%20ragni.html)。想顺着剧情去 Detlas，6 级接 [Mushroom Man (level 6)](/quests/lvl1-10/level%206%20-%20mushroom%20man.html)。
+想先拿第一把地牢钥匙的话，可以回 Ragni 接 [Sewers of Ragni (level 5)](/quests/lvl1-10/level%205%20-%20sewers%20of%20ragni.html)；要是想顺着剧情去 Detlas 大城，等 6 级就能接 [Mushroom Man (level 6)](/quests/lvl1-10/level%206%20-%20mushroom%20man.html) 啦！
 
 [查看前期路线](/guide/newbie/earlygame.html#开局路线)
 :::

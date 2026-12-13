@@ -31,7 +31,7 @@ icon: handshake-angle
 ---
 \> Go through the cave at [-509 31 -2017] to find Sayrr on his boat on the other side
 
-从 <CC>-509 31 -2017</CC> 进入洞穴，穿到另一侧后找到<NPC>Sayrr</NPC><CC>-419 41 -2157</CC>的船只，与其对话
+从 <CC>-509 31 -2017</CC> 钻进洞穴，穿到另一头就能看到 <NPC>Sayrr</NPC><CC>-419 41 -2157</CC> 的船了，过去跟他对话
 
 ![](/assets/img/lv9-1.png)
 
@@ -85,7 +85,7 @@ icon: handshake-angle
 :::
 
 :::tip 接下来去哪？
-保留潜水头盔。想继续做任务可以去 [Maltic's Well (level 10)](/quests/lvl1-10/level%2010%20-%20maltic's%20well.html)，也可以带钥匙回 Ragni 挑战[第一个地牢](/guide/dungeon.html#decrepit-sewers)。
+拿到的潜水头盔千万别弄丢，后面还用得上！接下来想继续清任务就去 [Maltic's Well (level 10)](/quests/lvl1-10/level%2010%20-%20maltic's%20well.html)，或者带上钥匙回 Ragni 挑战[第一个地牢](/guide/dungeon.html#decrepit-sewers)也行！
 
 [查看前期路线](/guide/newbie/earlygame.html#开局路线)
 :::
