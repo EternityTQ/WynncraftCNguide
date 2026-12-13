@@ -23,7 +23,7 @@ icon: triangle-exclamation
 :::
 
 ## 任务流程
-<span class="stage-index">1.</span> 前往The Hive找到<font color=00AA00>**Yansur**</font>`[372 64 -5500]`
+<span class="stage-index">1.</span> 前往The Hive找到<font color=00AA00>**Yansur**</font><CC>372 64 -5500</CC>
 
 <span class="stage-index">2.</span> 接受挑战，按照顺序依次前往电、气、地、水、火，五个大关卡进行挑战
 
@@ -317,7 +317,7 @@ Qira在这阶段将会转向近战攻击
 + Master Voucher
 
 :::tip
-所有的Voucher(凭证)可以在Hive进门左侧下方的商店`[338 32 -5470]`兑换物品
+所有的Voucher(凭证)可以在Hive进门左侧下方的商店<CC>338 32 -5470</CC>兑换物品
 
 每种属性的凭证可以兑换任一饰品以及装备
 

@@ -39,7 +39,13 @@ First Steps需要鉴定后使用，且需要完成cook assistant任务(Level 3)
 在<NPC>Therck</NPC>右侧的洞穴深处，击杀最深处的小boss，带回一个`Energy Mushroom`，回去找<NPC>Therck</NPC><CC>-535 69 -1588</CC>对话
 
 ![哎哟我滴妈](/assets/img/lv1-3_en.png)
- 
+
+:::tip 接下来去哪？
+戒指留着。2 级可以去农场做 [Dearly Departed (level 2)](/quests/lvl1-10/level%202%20-%20dearly%20departed.html) 学加点，3 级完成 [Cook Assistant (level 3)](/quests/lvl1-10/level%203%20-%20cook%20assistant.html) 并鉴定戒指后就能戴。
+
+[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+:::
+
 ## 剧情省流 / Summary
 在Ragni Province，退役骑士Enzan请求玩家寻找他的兄弟Therck，希望对方能提供一件有用的物品。
 

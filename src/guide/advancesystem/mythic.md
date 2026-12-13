@@ -2406,7 +2406,7 @@ Ascend版本：
 
 没救了，最大cjb
 
-唯三不给技能点的神话
+唯三不给属性点的神话
 
 ascend之后爆加数值，外加ritualist rework抬了melee/hybrid一手，反正是终于有人开始科研sunstar了
 

@@ -26,6 +26,8 @@ icon: handshake-angle
 ### Step 0 开始游戏前
 ----
 
+每个角色的职业在创建后就固定了，但你起初有 5 个角色槽位，想试其他职业可以再建一个角色。第一次玩，挑战模式都留空就好。
+
 当你第一次进入游戏时，你会看到如下的职业选择界面：
 
 ![=400x](/assets/img/lv1-1_new.png)
@@ -93,7 +95,7 @@ icon: handshake-angle
 > 但实际上五颜六色的图标只会显得职业选择界面很丑...(个人观点)
 
 
-职业创建后，该角色的职业无法修改，但不必担心，每名玩家初始拥有5个槽位，足够你体验一遍所有职业。
+
 
 当一切就绪之后，你就可以开始游戏了！
 
@@ -156,7 +158,7 @@ icon: handshake-angle
 
 疾跑并不会消耗你的“饥饿值”，取而代之的是消耗该计量条，即疾跑条
 
-当该计量条归零后，你将无法疾跑，直至计量条恢复一定值
+看到疾跑条闪烁就先松开疾跑键，改为走路，等它恢复后再跑。继续冲刺会消耗魔力，魔力过低时就跑不动了。
 
 请注意控制疾跑条。
 
@@ -242,7 +244,7 @@ icon: handshake-angle
 ---
 \> Talk to the Guard at [-1298, 53, -1584].
 
-回去找守卫<CC>-1301 52 -1560</CC>交差，他会叫你去旁边鉴定装备。
+回去找守卫<CC>-1298 53 -1584</CC>交差，他会叫你去旁边鉴定装备。
 
 ### Step 12 鉴定装备
 
@@ -268,7 +270,7 @@ icon: handshake-angle
 
 \>  Enter the underpass at [-1288, 52, -1584].
 
-鉴定完毕后，回去找守卫<CC>-1301 52 -1560</CC>，他会开启山洞的大门，此时可以进入了。
+鉴定完毕后，回去找守卫<CC>-1298 53 -1584</CC>，他会开启山洞的大门，此时可以进入了。
 
 ### Step 14 穿过山洞
 
@@ -290,7 +292,7 @@ icon: handshake-angle
 ---
 \> Talk to the Lieutenant at [-1001, 67, -21554].
 
-与<NPC>Lieutenant</NPC><CC>-1001, 67, -21554</CC>对话，然后你们会被击飞。
+与<NPC>Lieutenant</NPC><CC>-1001 67 -21554</CC>对话，然后你们会被击飞。
 
 ### Step 17 学习加点
 
@@ -308,7 +310,7 @@ icon: handshake-angle
 
 ![=400x](/assets/img/lv1-12_new.png)
 
-再点亮上面的第一个能力点即可，需要特别注意红框为该技能的触发方式。
+再点亮上面的第一个技能节点即可，需要特别注意红框为该技能的触发方式。
 
 ![=400x](/assets/img/lv1-13_new.png)
 
@@ -354,8 +356,14 @@ icon: handshake-angle
 ---
 \> Talk to Ragni's King at [-939, 70, -1567].
 
-与<NPC>Ragni's King</NPC><CC>-939, 70, -1567</CC>对话。
+与<NPC>Ragni's King</NPC><CC>-939 70 -1567</CC>对话。
 
 如果这里人不见了可以使用`/class`然后切回来。
 
 任务到这里就结束啦。在你出城堡之后，<NPC>Tasim</NPC>还会教你如何接取你的第一个任务。
+
+:::tip 接下来去哪？
+出城堡后先认一下[银行和药水店](/guide/newbie/earlygame.html#lv-1)，再到城门口接 [Enzan's Brother (level 1)](/quests/lvl1-10/level%201%20-%20zenzan's%20brother.html)。
+
+[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+:::

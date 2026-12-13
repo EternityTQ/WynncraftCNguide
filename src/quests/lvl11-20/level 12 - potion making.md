@@ -44,7 +44,7 @@ icon: scroll
 ---
 \> Enter the hut at [616, 67, -1616] and slay Essren
 
-进入位于<CC>616, 67, -1616</CC>的房子，击杀<mob>Essran</mob>
+进入位于<CC>616 67 -1616</CC>的房子，击杀<mob>Essran</mob>
 
 ![](/assets/img/lv12-3.png)
 
@@ -59,6 +59,12 @@ icon: scroll
 \> Bring back Essren's Dusty Coat to The Assistant in Detlas
 
 回去找<NPC>The Assistant</NPC><CC>491 67 -1575</CC>对话。
+
+:::tip 接下来去哪？
+先在[交易市场](/guide/commonfunction/trademarket.html)查一下 Weakening Catalyst 的行情。13 级可以去 [Stable Story (level 13)](/quests/lvl11-20/level%2013%20-%20stable%20story.html) 拿马。
+
+[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+:::
 
 ## 剧情省流 / Summary
 

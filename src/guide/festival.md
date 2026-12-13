@@ -87,31 +87,31 @@ icon: ice-cream
 
 | 序号 | 坐标 | 地点名称 |
 | --- | --- | --- |
-| 1 | `[36 62 -1577]` | Wynn平原河流上的木桥 |
-| 2 | `[-17 74 -1164]` | Elkurn |
-| 3 | `[1194 74 -1929]` | 沙漠的最终秘密发现 |
-| 4 | `[104 37 -2270]` | Nemract的码头 |
-| 5 | `[904 86 -1301]` | 废弃矿脉旁边的山洞 |
-| 6 | `[1296 31 -1331]` | Rymek |
-| 7 | `[-111 71 -812]` | Nesaak西边的废墟 |
-| 8 | `[-456 72 -1224]` | Time Valley |
-| 9 | `[-522 39 -2746]` | Zhight Island |
-| 10 | `[-821 76 -920]` | Troms |
-| 11 | `[-566 36 -3393]` | GG副本门口 |
-| 12 | `[-101 98 -419]` | Lusuco附近 |
-| 13 | `[-1739 57 -4500]` | Karoc Quarry附近 |
-| 14 | `[-838 33 -472]` | Dernel Jungle内的祭坛 |
-| 15 | `[-1472 42 -4726]` | Bucie西边 |
-| 16 | `[-1184 46 -5200]` | Caritat Mansion前方 |
-| 17 | `[-1060 42 -5012]` | Efilim的荷叶上 |
-| 18 | `[-1338 110 -2881]` | Corkus附近的一座雕像 |
-| 19 | `[-446 47 -4940]` | Cinfras的正中央 |
-| 20 | `[-193 30 -5327]` | Lake Gylia的西北边 |
-| 21 | `[857, 149, -5000]` | Thesead的天文台 |
-| 22 | `[1486 148 -5129]` | dnd4的终幕祭坛 |
-| 23 | `[1505 104 -4805]` | The hero of Gavel中的任务地点 |
-| 24 | `[1310 35 -4093]` | Jofash Docks |
-| 25 | `[-296 57 -4047]` | Isles of Fiction的正中央 |
+| 1 | <CC>36 62 -1577</CC> | Wynn平原河流上的木桥 |
+| 2 | <CC>-17 74 -1164</CC> | Elkurn |
+| 3 | <CC>1194 74 -1929</CC> | 沙漠的最终秘密发现 |
+| 4 | <CC>104 37 -2270</CC> | Nemract的码头 |
+| 5 | <CC>904 86 -1301</CC> | 废弃矿脉旁边的山洞 |
+| 6 | <CC>1296 31 -1331</CC> | Rymek |
+| 7 | <CC>-111 71 -812</CC> | Nesaak西边的废墟 |
+| 8 | <CC>-456 72 -1224</CC> | Time Valley |
+| 9 | <CC>-522 39 -2746</CC> | Zhight Island |
+| 10 | <CC>-821 76 -920</CC> | Troms |
+| 11 | <CC>-566 36 -3393</CC> | GG副本门口 |
+| 12 | <CC>-101 98 -419</CC> | Lusuco附近 |
+| 13 | <CC>-1739 57 -4500</CC> | Karoc Quarry附近 |
+| 14 | <CC>-838 33 -472</CC> | Dernel Jungle内的祭坛 |
+| 15 | <CC>-1472 42 -4726</CC> | Bucie西边 |
+| 16 | <CC>-1184 46 -5200</CC> | Caritat Mansion前方 |
+| 17 | <CC>-1060 42 -5012</CC> | Efilim的荷叶上 |
+| 18 | <CC>-1338 110 -2881</CC> | Corkus附近的一座雕像 |
+| 19 | <CC>-446 47 -4940</CC> | Cinfras的正中央 |
+| 20 | <CC>-193 30 -5327</CC> | Lake Gylia的西北边 |
+| 21 | <CC>857 149 -5000</CC> | Thesead的天文台 |
+| 22 | <CC>1486 148 -5129</CC> | dnd4的终幕祭坛 |
+| 23 | <CC>1505 104 -4805</CC> | The hero of Gavel中的任务地点 |
+| 24 | <CC>1310 35 -4093</CC> | Jofash Docks |
+| 25 | <CC>-296 57 -4047</CC> | Isles of Fiction的正中央 |
 
 
 ### 活动任务 - 邀请NPC来Detlas参与盛典！
@@ -140,25 +140,25 @@ icon: ice-cream
 
 | 序号 | NPC名称 | 坐标  | 小任务 |
 | --- | --- | ---  | --- |
-| 1 | [<font color=00AA00>**Therck**</font> ](/quests/lvl1-10/level%201%20-%20zenzan's%20brother.html)| `[-535 69 -1588]` | 对话完后，回**Ragni**<br>找<font color=00AA00>**Enzan**</font>`[-771 67 -1573]`对话<br> 然后再回去  |
-| 2 | [<font color=00AA00>**Drucksh**</font>](/quests/lvl11-20/level%2020%20-%20brothers%20return.html) | `[71 40 -2178]` | 对话完后，先回**Detlas**<br>找到<font color=00AA00>**Sayleros**</font>`[476, 69, -1624]`对话<br>再回去找他 |
-| 3 | <font color=CCCCCC>**Seaskipper Captain**</font>  | `[182 35 -2274]` | 去药店买瓶`Potion of Drunkness`给他 |
-| 4 | [<font color=00AA00>**Dr. Picard**</font>](/quests/lvl21-30/level%2025%20-%20recover%20the%20past.html) | `[103 90 -1200]` | 无 |
-| 5 | [<font color=00AA00>**Asher**</font>](/quests/lvl21-30/level%2027%20-%20déjà%20vu.html) | `[-449 72 -1153]` | 去`[-499 83 -1154]`<br> 击杀一只Time Trouble |
-| 6 | [<font color=00AA00>**General Graken**</font>](/quests/lvl21-30/level%2021%20-%20the%20dark%20descent.html) | `[227 45 -1958]` | 通关一次Underworld Crypt |
-| 7 | <font color=00AA00>**Junes**</font> | `[876 67 -1932]` | 去`[1100 67 -1906]`的洞口击杀小怪，拿到8个`Terracotta Chunk`给他(0星材料，概率蛮低) |
-| 8 | [<font color=00AA00>**Honip**</font>](/quests/lvl21-30/level%2028%20-%20misadventure%20on%20the%20sea.html) | `[119 40 -2175]` | 无 |
-| 9 | [<font color=00AA00>**Ope**</font>](/quests/lvl11-20/level%2016%20-%20supply%20and%20delivery.html) | `[-315 72 -1476]` | 无 |
-| 10 | [<font color=00AA00>**Nohno**</font>](/quests/lvl21-30/level%2023%20-%20cluck%20cluck.html) | `[-83 45 -2497]` | 在周围的鸡打4个鸡蛋给他  |
-| 11 | [<font color=00AA00>**Caissop**</font>](/quests/lvl51-60/level%2053%20-%20master%20piece.html) | `[-1802, 55, -5190]` | 无 |
-| 12 | [<font color=00AA00>**Doan**</font>](/quests/lvl71-80/level%2074%20-%20aquiring%20of%20credentials.html) | `[-213 105 -4941]` | 去`[-252 58 -4955]`的商店买个`Letvus Delight`给他 |
-| 13 | [<font color=00AA00>**Kelight**</font>](/quests/lvl61-70/level%2068%20-%20temple%20of%20the%20legends.html) | `[-693 63 -976]` | 注：此条为猜测 |
-| 14 | [<font color=00AA00>**Alem**</font>](/quests/lvl41-50/level%2050%20-%20a%20grave%20mistake.html) | `[158 79 -373]` | 注：此条为猜测 |
-| 15 | [<font color=00AA00>**worid**</font>](/quests/lvl51-60/level%2052%20-%20jungle%20fever.html) | `[-740 80 -662]` | 注：此条为猜测 |
-| 16 | [<font color=00AA00>**Yansur**</font>](/quests/lvl71-80/level%2080%20-%20the%20qira%20hive.html) | `[372 64 -5500]` | 注：此条为猜测 |
-| 17 | [<font color=00AA00>**Chef Hamsey**</font>](/quests/lvl91-100/level%2096%20-%20recipe%20for%20disaster.html) | `[949 129 -4475]` |  无 |
-| 18 | [<font color=00AA00>**Pislo**</font>](/quests/lvl71-80/level%2076%20-%20the%20bigger%20picture.html) | `[-205,42,-4308]` | 去找<font color=00AA00>**Airbase Attendant**</font>`[260 57 -4976]`，然后再回来对话 |
-| 19 | [<font color=00AA00>**Ragni King**</font>](/quests/lvl61-70/level%2070%20-%20wynnexcavation%20site%20d.html) | `[-2950 7 -1969]` | 无 |
+| 1 | [<font color=00AA00>**Therck**</font> ](/quests/lvl1-10/level%201%20-%20zenzan's%20brother.html)| <CC>-535 69 -1588</CC> | 对话完后，回**Ragni**<br>找<font color=00AA00>**Enzan**</font><CC>-771 67 -1573</CC>对话<br> 然后再回去  |
+| 2 | [<font color=00AA00>**Drucksh**</font>](/quests/lvl11-20/level%2020%20-%20brothers%20return.html) | <CC>71 40 -2178</CC> | 对话完后，先回**Detlas**<br>找到<font color=00AA00>**Sayleros**</font><CC>476 69 -1624</CC>对话<br>再回去找他 |
+| 3 | <font color=CCCCCC>**Seaskipper Captain**</font>  | <CC>182 35 -2274</CC> | 去药店买瓶`Potion of Drunkness`给他 |
+| 4 | [<font color=00AA00>**Dr. Picard**</font>](/quests/lvl21-30/level%2025%20-%20recover%20the%20past.html) | <CC>103 90 -1200</CC> | 无 |
+| 5 | [<font color=00AA00>**Asher**</font>](/quests/lvl21-30/level%2027%20-%20déjà%20vu.html) | <CC>-449 72 -1153</CC> | 去<CC>-499 83 -1154</CC><br> 击杀一只Time Trouble |
+| 6 | [<font color=00AA00>**General Graken**</font>](/quests/lvl21-30/level%2021%20-%20the%20dark%20descent.html) | <CC>227 45 -1958</CC> | 通关一次Underworld Crypt |
+| 7 | <font color=00AA00>**Junes**</font> | <CC>876 67 -1932</CC> | 去<CC>1100 67 -1906</CC>的洞口击杀小怪，拿到8个`Terracotta Chunk`给他(0星材料，概率蛮低) |
+| 8 | [<font color=00AA00>**Honip**</font>](/quests/lvl21-30/level%2028%20-%20misadventure%20on%20the%20sea.html) | <CC>119 40 -2175</CC> | 无 |
+| 9 | [<font color=00AA00>**Ope**</font>](/quests/lvl11-20/level%2016%20-%20supply%20and%20delivery.html) | <CC>-315 72 -1476</CC> | 无 |
+| 10 | [<font color=00AA00>**Nohno**</font>](/quests/lvl21-30/level%2023%20-%20cluck%20cluck.html) | <CC>-83 45 -2497</CC> | 在周围的鸡打4个鸡蛋给他  |
+| 11 | [<font color=00AA00>**Caissop**</font>](/quests/lvl51-60/level%2053%20-%20master%20piece.html) | <CC>-1802 55 -5190</CC> | 无 |
+| 12 | [<font color=00AA00>**Doan**</font>](/quests/lvl71-80/level%2074%20-%20aquiring%20of%20credentials.html) | <CC>-213 105 -4941</CC> | 去<CC>-252 58 -4955</CC>的商店买个`Letvus Delight`给他 |
+| 13 | [<font color=00AA00>**Kelight**</font>](/quests/lvl61-70/level%2068%20-%20temple%20of%20the%20legends.html) | <CC>-693 63 -976</CC> | 注：此条为猜测 |
+| 14 | [<font color=00AA00>**Alem**</font>](/quests/lvl41-50/level%2050%20-%20a%20grave%20mistake.html) | <CC>158 79 -373</CC> | 注：此条为猜测 |
+| 15 | [<font color=00AA00>**worid**</font>](/quests/lvl51-60/level%2052%20-%20jungle%20fever.html) | <CC>-740 80 -662</CC> | 注：此条为猜测 |
+| 16 | [<font color=00AA00>**Yansur**</font>](/quests/lvl71-80/level%2080%20-%20the%20qira%20hive.html) | <CC>372 64 -5500</CC> | 注：此条为猜测 |
+| 17 | [<font color=00AA00>**Chef Hamsey**</font>](/quests/lvl91-100/level%2096%20-%20recipe%20for%20disaster.html) | <CC>949 129 -4475</CC> |  无 |
+| 18 | [<font color=00AA00>**Pislo**</font>](/quests/lvl71-80/level%2076%20-%20the%20bigger%20picture.html) | <CC>-205 42 -4308</CC> | 去找<font color=00AA00>**Airbase Attendant**</font><CC>260 57 -4976</CC>，然后再回来对话 |
+| 19 | [<font color=00AA00>**Ragni King**</font>](/quests/lvl61-70/level%2070%20-%20wynnexcavation%20site%20d.html) | <CC>-2950 7 -1969</CC> | 无 |
 | 20 | [<font color=00AA00>**Maxie**</font>](/quests/lvl81-90/level%2089%20-%20the%20envoy%20part%20ii.html) |  |  |
 | 21 |  |  |  |
 

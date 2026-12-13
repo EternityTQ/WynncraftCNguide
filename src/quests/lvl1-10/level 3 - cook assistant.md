@@ -58,6 +58,12 @@ icon: scroll
 现在终于解决了，撒花
 :::
 
+:::tip 接下来去哪？
+拿到过 First Steps 的话，现在可以鉴定并戴上了。4 级到 Nivla Woods 入口接 [Infested Plants (level 4)](/quests/lvl1-10/level%204%20-%20infested%20plants.html)。
+
+[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+:::
+
 ## 剧情省流 / Summary
 
 Ragni的厨师The Cook因国王下令为新人举办宴会而陷入危机：他最后的蛋糕被一只顽皮的Grook偷走。

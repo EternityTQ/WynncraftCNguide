@@ -1,4 +1,7 @@
 ---
+redirectFrom:
+  - /newbie/midgame/discovery.html
+  - /newbie/midgame/thingstodo.html
 title: 中期(lv40~lv80)
 icon: map
 ---

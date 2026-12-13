@@ -1,49 +1,31 @@
 ---
+redirectFrom:
+  - /newbie/beforegame.html
+  - /guide/beforegame.html
 title: 开始游戏前
 icon: gamepad
 ---
 
 
 
-:::warning 观前提醒
-这篇文章会把读者当做在大陆范围内有一些Minecraft游戏基础的玩家来看待
+## 先把游戏跑起来
 
-如果你在此之前没有任何Minecraft游戏经验，甚至是专门为了这个服务器购买的Minecraft
+1. 用正版 **Minecraft Java 版** 登录。原版就能进服，想用本站的导航指令，推荐安装 **1.21.11 Fabric**，搭配同版本的 **Wynntils 和 Fabric API**。
+2. 打开多人游戏，添加服务器 <Copy>play.wynncraft.com</Copy>，把服务器资源包设为**启用**。如果任务书全是红叉，先检查这一项，再重连。
+3. 进服后跟着[选职业和新手教程](/quests/lvl1-10/level%201%20-%20king's%20recruit.html)走。第一次先别开挑战模式。出了城堡就看[前期指南](/guide/newbie/earlygame.html)。
 
-那么你可能会对这篇文章里面的专有名词存在一些不解
-
-欢迎向群友提问，但是还是得注意一下：这个服务器并不怎么适合对Minecraft零经验的玩家
-
-建议先从生存模式开始入手`:)`
-:::
-
-首先，先介绍一下Wynncraft服务器
-
-Wynncraft是一个运营了十余年的老牌MMORPG服务器，其最大的特色就是能够在Minecraft这一游戏的范围下，不借助MOD，让玩家可以在原版游戏下体验到非常酷炫的RPG系统
-
-其游戏版本为1.20.5+
-
-何谓MMORPG？
->~~Many Man Online Role Play as Girl~~
-
-MMORPG即大型多人在线角色扮演游戏
-
-不过你也可以简单理解为打打打杀杀杀。
-
-当然，这么大型的服务器，如果你能做一些进入前的准备是最好的，能大幅提升你的游玩体验。
-
-以下应该是新手玩家入坑时会问的常见问题：
+汉化和光影都可以之后再装。第一次玩 Minecraft 的话，先熟悉移动、跳跃、潜行和左右键交互会轻松很多。
 
 ## 服务器IP是什么？
 
-服务器的IP地址为<copy>play.wynncraft.com</copy> (你可以直接点击复制)
+服务器的IP地址为<Copy>play.wynncraft.com</Copy> (你可以直接点击复制)
 
 当然，作为一个全球服，你也可以使用以下IP：
 
-+ <copy>as.wynncraft.com</copy> (亚洲服务器)
-+ <copy>na.wynncraft.com</copy> (北美服务器)
-+ <copy>eu.wynncraft.com</copy> (欧洲服务器)
-+ <copy>lobby.wynncraft.com</copy> (进入大厅，而非直接进入游戏)
++ <Copy>as.wynncraft.com</Copy> (亚洲服务器)
++ <Copy>na.wynncraft.com</Copy> (北美服务器)
++ <Copy>eu.wynncraft.com</Copy> (欧洲服务器)
++ <Copy>lobby.wynncraft.com</Copy> (进入大厅，而非直接进入游戏)
 
 不同的IP仅有自动连接的线路之差，进入服务器后你仍然可以自由切换线路，而不用重新选择不同的IP！
 
@@ -57,7 +39,7 @@ MMORPG即大型多人在线角色扮演游戏
 
 启动器推荐使用 **`PCL2`** 或 **`HMCL`** 启动器来下载并管理游戏。
 
-模组方面，**仅需安装 `Wynntils` 这一个 MOD 即可，同时下载必要的 `Fabric API`**：
+如果选择 Fabric 方案，在启动器里搜索下面两个模组，确认版本和加载器与客户端一致。
 
 ### Wynntils & Fabric API
 
@@ -72,7 +54,7 @@ MMORPG即大型多人在线角色扮演游戏
 
 ## 需要加速器吗？
 
-**需要**
+国内玩家可以先试亚服，频繁卡顿或丢包再考虑加速。
 
 大陆范围内尝试裸连游玩一般会出现非常严重的丢包现象。
 
@@ -103,18 +85,18 @@ MMORPG即大型多人在线角色扮演游戏
 
 也可以使用Wynntils的机翻功能，不过纯机翻容易曲解原意；另一个选择是去英文wiki页面配合网页翻译查看，效果稍好。
 
-## 服务器支持RMT吗？
+## 可以用人民币购买游戏币或装备吗？
 
-==绝对不要RMT==
+不要参与玩家间的现实货币交易（RMT）。
 
 RMT严重违反服务器规定，同时可能会导致你被连锁ban。
 
 ## 任务卡关了怎么办？
 
-网页上方点进任务攻略，解君愁。
+按等级打开[任务攻略](/quests/)，用任务书里的英文目标定位到对应步骤。
 
 ## 材质包在哪里整？
 
-进服务器就会自动下载，如果你勾选了的话。
+在多人游戏列表选中服务器，点击编辑，启用服务器资源包后重新进入。
 
 如果出现材质包下载失败，可以尝试裸连进服务器，等下载完成后再退出来开加速器

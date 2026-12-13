@@ -101,7 +101,7 @@ pageview: true
 建议等级: lvl 9
 入场等级: lvl 5
 前置任务:[Sewers of Ragni (level 5)](/quests/lvl1-10/level%205%20-%20sewers%20of%20ragni.html)
-坐标：`[-909 62 -1885]`
+坐标：<CC>-909 62 -1885</CC>
 简称：DS
 
 DS一般都是玩家第一个会遇到的地牢
@@ -115,7 +115,7 @@ DS一般都是玩家第一个会遇到的地牢
 建议等级：lvl 18
 入场等级：lvl 14
 前置任务：[Arachnids' Ascent ( level 14 )](/quests/lvl11-20/level%2014%20-%20arachnids'%20ascent.html)
-坐标：`[-189 46 -1819]`
+坐标：<CC>-189 46 -1819</CC>
 简称：IP
 
 在2.0.3更新中，IP的前置任务加了一堆前置的前置，导致不做任务的新手大概率会错过这个地牢`:(`
@@ -127,7 +127,7 @@ DS一般都是玩家第一个会遇到的地牢
 建议等级：lvl 24
 入场等级：lvl 21
 前置任务：[The Dark Descent (level 21)](/quests/lvl21-30/level%2021%20-%20the%20dark%20descent.html)
-坐标：`[230 44 -1953]`
+坐标：<CC>230 44 -1953</CC>
 简称：UC
 
 应该是比较不会错过的地牢，基本算是必刷？
@@ -144,7 +144,7 @@ DS一般都是玩家第一个会遇到的地牢
 建议等级：lvl 27
 入场等级：lvl 22
 前置任务：无
-坐标：`[-260 81 -1047]`
+坐标：<CC>-260 81 -1047</CC>
 简称：TS
 
 大概是目前存在感最低的常规地牢...
@@ -163,7 +163,7 @@ BOSS注意不要掉下去了，会拆地板
 建议等级：lvl 36
 入场等级：lvl 33
 前置任务：[Kingdom of Sand (level 33)](/quests/lvl31-40/level%2033%20-%20kingdom%20of%20sand.html)
-坐标：`[1412 95 -1931]`
+坐标：<CC>1412 95 -1931</CC>
 简称：SST
 
 难度比较适中的副本
@@ -181,7 +181,7 @@ BOSS内含多阶段
 建议等级：lvl 45
 入场等级：lvl 43
 前置任务：[Fate of the Fallen (level 43)](/quests/lvl41-50/level%2043%20-%20fate%20of%20the%20fallen.html)
-坐标：`[131 86 -664]`
+坐标：<CC>131 86 -664</CC>
 简称：IB
 
 第一次打非常浪费时间的副本
@@ -200,7 +200,7 @@ BOSS内含多阶段
 建议等级：lvl 54
 入场等级：lvl 52
 前置任务：[Corrupted Betrayal (level 52)](/quests/lvl51-60/level%2052%20-%20corrupted%20betrayal.html)
-坐标：`[-638 59 -869]`
+坐标：<CC>-638 59 -869</CC>
 简称：UR
 
 与IB相同，战斗方面没什么需要注意的，但是跑酷比较蛋疼
@@ -218,7 +218,7 @@ UR的跑酷部分全部由史莱姆踏板组成，当你贴到墙面的史莱姆
 建议等级：lvl 63
 入场等级：lvl 61
 前置任务：[Redbeard's Booty (level 61)](/quests/lvl61-70/level%2061%20-%20redbeard's%20booty.html)
-坐标：`[-587 39 -3535]`
+坐标：<CC>-587 39 -3535</CC>
 简称：GG
 
 现在可能和IP一样是存在感极低的地牢...
@@ -239,7 +239,7 @@ UR的跑酷部分全部由史莱姆踏板组成，当你贴到墙面的史莱姆
 建议等级：lvl 90
 入场等级：lvl 89
 前置任务：[The Envoy Part II (Level 89)](/quests/lvl81-90/level%2089%20-%20the%20envoy%20part%20ii.html)
-坐标：`[-1676 80 -2604]`
+坐标：<CC>-1676 80 -2604</CC>
 简称：FF
 
 Corkus岛上唯一的地牢
@@ -259,7 +259,7 @@ FF的时长非常长，法师、弓手可能会比较舒服(因为可以靠位�
 建议等级：lvl 101
 入场等级：lvl 101
 前置任务：[A Journey Further (level 101)](/quests/lvl101-110/level%20101%20-%20a%20journey%20further.html)
-坐标：`[1291 87 -758]`
+坐标：<CC>1291 87 -758</CC>
 简称：EO
 
 目前全游戏难度最高的地牢
@@ -286,7 +286,7 @@ EO非常特殊
 
 ![The forgery](/assets/img/forgery.png)
 
-想进行腐化地牢，你首先需要前往**The Forgery**`[-845 122 -4913]`
+想进行腐化地牢，你首先需要前往**The Forgery**<CC>-845 122 -4913</CC>
 
 腐化地牢相当于原版地牢的困难版本，怪物拥有更高的属性，同时关卡的部分内容会有所改动
 

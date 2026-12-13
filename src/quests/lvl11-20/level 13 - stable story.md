@@ -52,9 +52,11 @@ BOSS的技能分为两个：[撼地]和[冲锋]
 关于马匹，可以看看[这一章](/guide/commonfunction/horse.html)
 :::
 
+:::tip 接下来去哪？
+先试试[怎么骑马](/guide/commonfunction/horse.html)。想进第二个地牢，14 级去看 [Arachnids' Ascent (level 14)](/quests/lvl11-20/level%2014%20-%20arachnids'%20ascent.html) 的前置要求。
 
-
-
+[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+:::
 
 ## 剧情省流 / Summary
 

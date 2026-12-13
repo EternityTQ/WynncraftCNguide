@@ -52,7 +52,7 @@ icon: skull
 
 路上你会遇到一堆自爆蜘蛛。不用管，抓紧跑路即可，实在被缠上了就清理掉。
 
-小跑酷得在时限内完成，推荐直接使用位移技能skip
+这段跑酷有时间限制。进场前先从指南针打开技能树，确认本职业位移技能的按键顺序，赶路时可以用它跨过部分平台。
 
 到达山峰后，击败<mob>Ignis Arachnid</mob>。
 
@@ -65,6 +65,13 @@ icon: skull
 \> Return to Captain Enduyn with the flame at [-192, 44, -1822].
 
 与<NPC>Captain Enduyn</NPC><CC>-192 44 -1822</CC>对话
+
+:::tip 接下来去哪？
+现在已经能进 [Infested Pit](/guide/dungeon.html#infested-pit)，第一次建议 18 级再打。16 级可先做 [Supply and Delivery (level 16)](/quests/lvl11-20/level%2016%20-%20supply%20and%20delivery.html) 开通捷径。
+
+[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+:::
+
 ## 剧情省流 / Summary
 
 

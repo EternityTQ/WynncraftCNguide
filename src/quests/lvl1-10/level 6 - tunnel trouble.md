@@ -127,6 +127,12 @@ title: Tunnel Trouble (level 6)
 
 :::
 
+:::tip 接下来去哪？
+在 Ragni 交完任务可以穿隧道回 Detlas。8 级想学粉末就接 [Taking the tower (level 8)](/quests/lvl1-10/level%208%20-%20taking%20the%20tower.html)，先确认已经完成 [Mushroom Man (level 6)](/quests/lvl1-10/level%206%20-%20mushroom%20man.html)。
+
+[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+:::
+
 ## 剧情省流 / Summary
 
 Captain Fenor委托玩家清理Detlas与Ragni之间的废弃隧道以恢复快速通行。玩家在隧道内遇见懒散的矿工Miner Linton，协助清除碎石与击退Long-dead Soldier、Dirt Crawler等腐化生物。

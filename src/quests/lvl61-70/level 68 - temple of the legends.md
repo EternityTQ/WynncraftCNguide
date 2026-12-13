@@ -15,7 +15,7 @@ icon: star
 该任务需要途径的且有传送卷轴的地点有：
 Deltas, Ragni, **Troms**, Nessak, Selchar, Rymek
 建议提前准备好传送卷轴（其中Troms需要多次往返）
-建议提前阅读该攻略，第九步中的材料可以提前去拿好
+建议提前阅读该攻略，第八步中的材料可以提前去拿好
 :::
 
 ## 奖励清单 / Rewards

@@ -5,6 +5,8 @@ import theme from "./theme.js";
 
 export default defineUserConfig({
   base: "/",
+  // 旧版新手草稿与废弃任务保留在仓库，不进入站内搜索。旧指南 URL 由新版 redirectFrom 接管。
+  pagePatterns: ["**/*.md", "!.vuepress/**", "!node_modules/**", "!quests/废弃/**", "!newbie/**", "!guide/beforegame.md"],
 
   lang: "zh-CN",
   title: "Wynncraft中文攻略",

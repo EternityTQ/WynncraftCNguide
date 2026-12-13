@@ -10,6 +10,8 @@ icon: hat-wizard
 
 ## 技能树介绍
 
+技能树消耗的是**技能点（Ability Points）**。装备要求里的力量、灵巧等五项用的是[属性点（Skill Points）](/guide/basesystem/powder.html)，两种点数分开分配。
+
 在指南针界面的左侧，你可以打开技能树
 
 ![](/assets/img/tree1.jpg)

@@ -48,16 +48,16 @@ icon: exclamation
 
 **教程非常重要，第一次请认真过**
 
-<span class=stage-index>1.</span> 进入游戏后，你出生在一辆马车上，在行驶过一段时间后，马车撞到了石头上，下车查看情况，和<font color=00AA00>**Caravan Driver**</font><CC>[-1573 51 -1626]</CC>
+<span class=stage-index>1.</span> 进入游戏后，你出生在一辆马车上，在行驶过一段时间后，马车撞到了石头上，下车查看情况，和<font color=00AA00>**Caravan Driver**</font><CC>-1573 51 -1626</CC>
 
 :::tip 关于如何使用本篇教程
-如上述的坐标<CC>[-1573 51 -1626]</CC>，首先你可以把这个坐标直接打到公屏上
+如上述的坐标<CC>-1573 51 -1626</CC>，点击即可复制导航指令
 
 ![=400x](/assets/img/lv1-2.jpg)
 
 如果你看不到的话，==强烈建议==安装[这个MOD](https://modrinth.com/mod/wynntils/)，目前版本是1.20.2，装上就能看到了
 
-在公屏点击该坐标，即可出现指南针，导向目标NPC
+装有 Wynntils 时，在游戏聊天框粘贴并发送指令即可导航
 
 ![=400x](/assets/img/lv1-3.jpg)
 

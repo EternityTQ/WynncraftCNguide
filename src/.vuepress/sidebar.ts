@@ -158,43 +158,4 @@ export default sidebar({
       }, "grindspot", "earnle", "vip", "festival", "mod", "slang", "community", "qa", "support","rules"],
     },
   ],
-  "/newbie/": [
-    {
-      text: "目录",
-      icon: "laptop-code",
-      link: "README",
-      prefix: "",
-      children: [
-        "beforegame",
-        {
-          text: "游戏前期(lv1~lv39)",
-          icon: "gamepad",
-          prefix: "earlygame/",
-          children: "structure",
-          collapsible: true,
-        },
-        {
-          text: "游戏中期(lv40~lv79)",
-          icon: "gamepad",
-          prefix: "midgame/",
-          children: "structure",
-          collapsible: true,
-        },
-        {
-          text: "游戏后期(lv80~lv105)",
-          icon: "gamepad",
-          prefix: "lategame/",
-          children: "structure",
-          collapsible: true,
-        },
-        {
-          text: "终局玩法(lv105+)",
-          icon: "gamepad",
-          prefix: "endgame/",
-          children: "structure",
-          collapsible: true,
-        },
-      ],
-    },
-  ],
 });

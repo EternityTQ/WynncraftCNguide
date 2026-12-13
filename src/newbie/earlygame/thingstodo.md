@@ -101,9 +101,7 @@ Ragni城里面就只有这些需要注意的NPC了！
 
 当然，采集副职可以用于前期解决货币不足的问题，这些是后话
 
-等你做到[Cook Assistant (level 3)](/quests/lvl1-10/level%203%20-%20cook%20assistant.html)任务后，你将会第一次体验到采集系统
-
-稍微知道怎么采集就行了，不需要过多涉足！
+想体验采集，可以跟着 [Underwater (level 9)](/quests/lvl1-10/level%209%20%20-%20underwater.html) 学钓鱼。
 
 ### 秘密发现
 
@@ -378,9 +376,9 @@ Ragni城里面就只有这些需要注意的NPC了！
 
 一个算是比较重要的任务
 
-如果你希望慢慢游玩的话，那么可以去完成这个任务，解锁Time trouble收菜功能(?)
+完成任务后，可以击杀每隔现实时间 8 小时刷新的怪物 **Time Trouble**，收集它掉落的 `Time Fragment`（时间碎片）。
 
-收集到的Time trouble可以兑换一套不错的装备，但是每天只能收集5个Time trouble，比较慢
+攒够碎片就到 <CC>-290 43 -1146</CC> 兑换装备。路过时顺手打就好，不必停下来等刷新。
 
 也可以给小号用！
 

@@ -81,6 +81,12 @@ icon: handshake-angle
 
 回去找<NPC>Lieutenant Van</NPC><CC>231 69 -1620</CC>交差。
 
+:::tip 接下来去哪？
+想学采集可以做 [Underwater (level 9)](/quests/lvl1-10/level%209%20%20-%20underwater.html)。准备解锁第二个地牢的话，记得补上 [Elemental Exercise (level 11)](/quests/lvl11-20/level%2011%20-%20elemental%20exercise.html)。
+
+[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+:::
+
 ## 剧情省流 / Summary
 
 Aledar在Detlas军营邀请玩家参与Lieutenant Van的作战计划：夺回被腐化势力占据的塔楼。他提及塔顶的首领弱水元素，并引导玩家前往Powder Master处为武器附加水粉以增强战力。

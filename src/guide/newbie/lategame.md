@@ -1,4 +1,7 @@
 ---
+redirectFrom:
+  - /newbie/lategame/discovery.html
+  - /newbie/lategame/thingstodo.html
 title: 后期(lv80~lv100)
 icon: marker
 ---
