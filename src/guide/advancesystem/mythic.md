@@ -3328,7 +3328,7 @@ Idol其实也算不错，奈何操作量实在是有点高
 "Thrundacrack1010" "Ascendancy1111" "Monster1011" "Fatal1000"
 "Riptide1111" "Epoch1000"  "Divzer1000" "Revolution1111" "Cataclysm1000"
 "Vengeance1000" "Olympic1010" "Hadal1010" "Immolation1000"
-"Resonance1000" "Apocalypse1100" "Ignis0000" "Alkatraz1000"
+"Resonance1000" "Apocalypse1100" "Ignis1000" "Alkatraz1000"
 </rank>
 
 这一栏就没什么好说的了，跟标题一样，你能在raid里见到很多这些武器的身影。
