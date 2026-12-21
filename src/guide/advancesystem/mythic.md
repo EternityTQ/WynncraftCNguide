@@ -3289,9 +3289,7 @@ revenant的属性也不错，有移速有减cost伤害也客观，qol不错
 
 ### T0 - 版本轮椅
 
-+ Halcyon ::skull:: ::earth-americas:: ::sun::
-+ Singularity ::skull:: ::wheelchair-move:: ::earth-americas:: ::sun::
-+ Warp ::wheelchair-move:: ::earth-americas:: ::sun::
+<rank> "Halcyon1011" "Singularity1111" "Warp0111" </rank>
 
 为什么T0全是你们法师武器卧槽？
 
@@ -3301,14 +3299,10 @@ revenant的属性也不错，有移速有减cost伤害也客观，qol不错
 
 ### T0.5 - 轮椅，但没这么轮椅
 
-
-+ Guardian ::skull:: 
-+ Idol ::skull:: ::wheelchair-move:: ::earth-americas:: ::sun::
-+ Grandmother ::skull:: ::sun::
-+ Divzer ::skull::
-+ Architect ::skull:: ::earth-americas:: ::sun::
-+ Hanafubuki ::skull:: ::wheelchair-move:: ::earth-americas:: ::sun::
-+ Stratiformis ::skull:: ::wheelchair-move:: ::sun::
+<rank>
+"Guardian1000" "Idol1111" "Grandmother1001" "Divzer1000"
+"Architect1011" "Hanafubuki1111" "Stratiformis1101"
+</rank>
 
 各有千秋，非常强力，但比起T0那仨位还是稍显火候。
 
@@ -3326,21 +3320,12 @@ Idol其实也算不错，奈何操作量实在是有点高
 
 ### T1 - 能见到很多出场机会
 
-
-+ Thrundacrack ::skull:: ::earth-americas::
-+ Ascendancy ::skull:: ::wheelchair-move:: ::earth-americas:: ::sun::
-+ Monster ::skull:: ::earth-americas:: ::sun::
-+ Fatal ::skull::
-+ Riptide ::skull:: ::wheelchair-move:: ::earth-americas:: ::sun::
-+ Epoch ::skull:: 
-+ Revolution ::skull:: ::wheelchair-move:: ::earth-americas:: ::sun::
-+ Cataclysm ::skull::
-+ Vengeance ::skull::
-+ Olympic ::skull:: ::earth-americas::
-+ Hadal ::skull:: ::earth-americas::
-+ Immolation ::skull::
-+ Resonance ::skull::
-+ Apocalypse ::skull:: ::wheelchair-move::
+<rank>
+"Thrundacrack1010" "Ascendancy1111" "Monster1011" "Fatal1000"
+"Riptide1111" "Epoch1000" "Revolution1111" "Cataclysm1000"
+"Vengeance1000" "Olympic1010" "Hadal1010" "Immolation1000"
+"Resonance1000" "Apocalypse1100"
+</rank>
 
 这一栏就没什么好说的了，跟标题一样，你能在raid里见到很多这些武器的身影。
 
@@ -3352,19 +3337,12 @@ ascendancy本来还是T0的，唉。
 
 ### T2 - 有出场空间，但不多
 
-+ Alkatraz ::skull::
-+ Nirvana ::skull:: ::wheelchair-move:: ::earth-americas:: ::sun::
-+ Bloodbath ::skull::
-+ Gaia ::skull::
-+ Quetzalcoatl ::sun::
-+ Trance ::skull::
-+ Spring ::sun::
-+ Labyrinth ::skull:: ::earth-americas:: ::sun::
-+ Eschaton ::skull::
-+ Weathered ::skull::
-+ Oblivion ::earth-americas::
-+ Sunstar ::skull::
-+ Transfiguration ::skull::
+<rank>
+"Alkatraz1000" "Nirvana1111" "Bloodbath1000" "Gaia1000"
+"Quetzalcoatl0001" "Trance1000" "Spring0001" "Labyrinth1011"
+"Eschaton1000" "Weathered1000" "Oblivion0010" "Sunstar1000"
+"Transfiguration1000"
+</rank>
 
 其实这一档就已经算是偏小众变态的了，raid打好几把才会遇上一次，而且遇上了直接就截图丢群里属于是。
 
@@ -3373,19 +3351,12 @@ ascendancy本来还是T0的，唉。
 
 ### T3 - 小众变态武器
 
-+ Hero ::skull::
-+ Restitution ::skull::
-+ Pure ::earth-americas::
-+ Lament ::sun::
-+ Freedom ::sun::
-+ Nullification
-+ Grimtrap
-+ Fantasia ::sun::
-+ Inferno
-+ Toxoplasmosis ::sun::
-+ Absolution ::sun::
-+ Az
-+ Fate ::earth-americas::
+<rank>
+"Hero1000" "Restitution1000" "Pure0010" "Lament0001"
+"Freedom0001" "Nullification0000" "Grimtrap0000" "Fantasia0001"
+"Inferno0000" "Toxoplasmosis0001" "Absolution0001" "Az0000"
+"Fate0010"
+</rank>
 
 这一档属于是在raid里八竿子见不着一次的，真正的小众变态，不知道什么人会玩。
 
@@ -3393,10 +3364,6 @@ ascendancy本来还是T0的，唉。
 
 ### T4 - 你谁？
 
-+ Collapse
-+ Convergence
-+ Archangel
-+ Ignis
-+ Aftershock
+<rank> "Collapse0000" "Convergence0000" "Archangel0000" "Ignis0000" "Aftershock0000" </rank>
 
 毫无存在感的武器，几乎任何模式似乎都没有上场空间，非常诡异。

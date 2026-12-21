@@ -14,6 +14,7 @@ import ks from "./components/KeySkills.vue"
 import pc from "./components/ProfessionCard.vue"
 import rb from "./components/rb.vue"
 import MythicItem from "./components/MythicItem.vue"
+import MythicRank from "./components/MythicRank.vue"
 import ipb from "./components/ItemPanelBlock.vue"
 import SkillNodeSimple from "./components/SkillNodeSimple.vue"
 export default defineClientConfig({
@@ -34,6 +35,7 @@ export default defineClientConfig({
     app.component("pc", pc);
     app.component("rb",rb);
     app.component("MythicItem", MythicItem);
+    app.component("rank", MythicRank);
     app.component("ipb",ipb);
 
   },
