@@ -3289,18 +3289,24 @@ revenant的属性也不错，有移速有减cost伤害也客观，qol不错
 
 ### T0 - 版本轮椅
 
-<rank> "Halcyon1011" "Singularity1111" "Warp0111" </rank>
+<rank> "Halcyon1011" "Singularity1111" "Warp0111" "Toxoplasmosis1011"</rank>
 
-为什么T0全是你们法师武器卧槽？
+终于在三位法师爹的独占下，出现了一位新的轮椅挑战者。
 
-但很遗憾，这一档符合能打能抗能摇轮椅的真的就是这仨位了...至于warp，raid的表现其实不是很好，但奈何是最优秀的LR农具，只能说这个位置是为它设计的。
+这四位真的非常符合版本轮椅的定义。
 
-~~致敬没落轮椅ascendancy~~
+Halcyon的日常舒适度拉满，raid也不错，尽管治疗挨了一刀后还是很坚挺。
+
+Singularity同理，9999%数值正是为王的理由。
+
+Warp其实输出不是很亮眼，奈何人家是唯一指定LR农具
+
+至于Toxo——伟大无需多言，致敬传奇翻身农具
 
 ### T0.5 - 轮椅，但没这么轮椅
 
 <rank>
-"Guardian1000" "Idol1111" "Grandmother1001" "Divzer1000"
+"Guardian1000" "Idol1111" "Grandmother1001" 
 "Architect1011" "Hanafubuki1111" "Stratiformis1101"
 </rank>
 
@@ -3312,8 +3318,6 @@ Idol其实也算不错，奈何操作量实在是有点高
 
 奶奶我其实觉得值得一个T0.5，输出非常亮眼的同时QOL也算不错，彩虹肉的一批
 
-至于Dz...原本其实是想挪到T1的，因为太脆了不是很轮椅，但毕竟人家是archer dps #1，还是尊重一下吧！
-
 至于建筑师和操钱刀...刺客里面唯二qol比较好的，那也尊重一下吧！
 
 对strati...我承认是内部爱了，但人家确实是archer里面QOL最好的一位，机动性和EHP几乎暴杀完了，个人认为也值得一个T0.5
@@ -3322,9 +3326,9 @@ Idol其实也算不错，奈何操作量实在是有点高
 
 <rank>
 "Thrundacrack1010" "Ascendancy1111" "Monster1011" "Fatal1000"
-"Riptide1111" "Epoch1000" "Revolution1111" "Cataclysm1000"
+"Riptide1111" "Epoch1000"  "Divzer1000" "Revolution1111" "Cataclysm1000"
 "Vengeance1000" "Olympic1010" "Hadal1010" "Immolation1000"
-"Resonance1000" "Apocalypse1100"
+"Resonance1000" "Apocalypse1100" "Ignis0000" "Alkatraz1000"
 </rank>
 
 这一栏就没什么好说的了，跟标题一样，你能在raid里见到很多这些武器的身影。
@@ -3338,7 +3342,7 @@ ascendancy本来还是T0的，唉。
 ### T2 - 有出场空间，但不多
 
 <rank>
-"Alkatraz1000" "Nirvana1111" "Bloodbath1000" "Gaia1000"
+ "Nirvana1111" "Bloodbath1000" "Gaia1000"
 "Quetzalcoatl0001" "Trance1000" "Spring0001" "Labyrinth1011"
 "Eschaton1000" "Weathered1000" "Oblivion0010" "Sunstar1000"
 "Transfiguration1000"
@@ -3354,7 +3358,7 @@ ascendancy本来还是T0的，唉。
 <rank>
 "Hero1000" "Restitution1000" "Pure0010" "Lament0001"
 "Freedom0001" "Nullification0000" "Grimtrap0000" "Fantasia0001"
-"Inferno0000" "Toxoplasmosis0001" "Absolution0001" "Az0000"
+"Inferno0000"  "Absolution0001" "Az0000"
 "Fate0010"
 </rank>
 
@@ -3364,6 +3368,6 @@ ascendancy本来还是T0的，唉。
 
 ### T4 - 你谁？
 
-<rank> "Collapse0000" "Convergence0000" "Archangel0000" "Ignis0000" "Aftershock0000" </rank>
+<rank> "Collapse0000" "Convergence0000" "Archangel0000"  "Aftershock0000" </rank>
 
 毫无存在感的武器，几乎任何模式似乎都没有上场空间，非常诡异。
