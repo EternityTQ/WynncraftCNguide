@@ -53,7 +53,7 @@ icon: scroll
 \> Enter the Bremminglar well and talk to the healer at [720, 70, -2098]
 
 
-和<NPC>Nami The Healer</NPC><CC>652 6 -2075</CC>对话，拿到耐热药水后离开
+从井口 <CC>720 70 -2098</CC> 跳下去，和井底的 <NPC>Nami The Healer</NPC><CC>652 6 -2075</CC> 对话，拿到耐热药水后就可以出来啦
 
 ![](/assets/img/lv18-4.png)
 
@@ -100,6 +100,13 @@ icon: scroll
 
 不喝药水直接进洞会被烫到起飞
 :::
+
+:::tip 接下来去哪？
+现在 18 级，装备凑合的话已经可以去挑战 [Infested Pit](/guide/dungeon.html#infested-pit) 啦！升到 20 级想去 Nemract 发展，跟着 [Brothers Return (level 20)](/quests/lvl11-20/level%2020%20-%20brothers%20return.html) 走就行。
+
+[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+:::
+
 ## 剧情省流 / Summary
 
 

@@ -1,4 +1,7 @@
 ---
+redirectFrom:
+  - /newbie/endgame/discovery.html
+  - /newbie/endgame/thingstodo(100-105_old).html
 title: 终期(lv100~lv120)
 icon: marker
 ---

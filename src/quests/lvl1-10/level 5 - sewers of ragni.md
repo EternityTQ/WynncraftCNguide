@@ -10,6 +10,10 @@ icon: skull
 任务时长：短 / 任务难度： 简单
 中文译名：Ragni的下水道
 
+:::tip 5 级先做任务拿钥匙，地牢可以晚点再打！
+本页写的是拿钥匙的前置任务流程。正式地牢 Decrepit Sewers 虽然 5 级就能进，但第一次去还是建议练到 9 级、装备换好再来打会轻松很多。
+:::
+
 ## 奖励清单 / Rewards
 
 + 450 经验值![=20x](/assets/icon/Experience_Orb.gif)
@@ -72,6 +76,12 @@ icon: skull
 \> Talk to Jenprest at [-920, 65, -1882]
 
 离开下水道后，与<NPC>Jenprest</NPC><CC>-920 65 -1882</CC>对话
+
+:::tip 接下来去哪？
+钥匙先收好！等练到 9 级左右再来 <CC>-909 62 -1885</CC> 挑战正式地牢也不迟。6 级之后可以先跟着 [Mushroom Man (level 6)](/quests/lvl1-10/level%206%20-%20mushroom%20man.html) 去 Detlas 逛逛～
+
+[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+:::
 
 ## 剧情省流 / Summary
 

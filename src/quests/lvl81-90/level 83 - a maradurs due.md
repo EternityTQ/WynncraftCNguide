@@ -20,7 +20,7 @@ icon: scroll
 \> Talk to Norsten.
 
 
-跟<NPC>Norsten</NPC>对话<CC>437,77,-5056</CC>
+跟<NPC>Norsten</NPC>对话<CC>437 77 -5056</CC>
 
 ![](/assets/img/lv83-1.png)
 
@@ -108,5 +108,5 @@ icon: scroll
 \> Talk to Norsten.
 
 
-跟<NPC>Norsten</NPC>对话<CC>437,77,-5056</CC>
+跟<NPC>Norsten</NPC>对话<CC>437 77 -5056</CC>
 

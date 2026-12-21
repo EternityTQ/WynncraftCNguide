@@ -72,13 +72,19 @@ icon: handshake-angle
 ---
 \> Travel to Detlas to request the help of their military at [513, 68, -1629].
 
-前往**Detlas**的兵营<CC>513,68,-1629</CC>请求援助
+前往**Detlas**的兵营<CC>513 68 -1629</CC>请求援助
 
 在路上，你会遇到一只怪物，你可以选择打，Tasim会帮忙奶你
 
 当然...你也可以直接跑路...
 
 ![](/assets/img/lv6-7.png)
+
+:::tip 接下来去哪？
+现在人已经到 Detlas 啦！想解锁回 Ragni 的捷径就去西门接 [Tunnel Trouble (level 6)](/quests/lvl1-10/level%206%20-%20tunnel%20trouble.html)，升到 8 级还可以回兵营做 [Taking the tower (level 8)](/quests/lvl1-10/level%208%20-%20taking%20the%20tower.html) 学打粉末哦。
+
+[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+:::
 
 ## 剧情省流 / Summary
 

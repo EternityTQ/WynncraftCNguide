@@ -1,68 +1,65 @@
 <template>
-  <span 
-    class="copy-coord" 
+  <button type="button"
+    class="copy-coord"
     @click="copyText"
+    :data-feedback="currentLabel !== label || undefined"
     :data-current-label="currentLabel"
-    :aria-label="currentLabel"
-    :style="{
-      backgroundColor: $isDarkmode ? 'rgb(39, 42, 47)' : '#f3f4f6',
-      color: $isDarkmode ? 'rgb(208, 208, 217)' : '#374151',
-      borderColor: $isDarkmode ? 'rgba(255,255,255,0.1)' : '#e5e7eb'
-    }"
+    title="点击复制 Wynntils 导航指令"
   >
     <slot />
-  </span>
+  </button>
 </template>
 
-<script>
-export default {
-  data() {
-    return {
-      currentLabel: "点击复制坐标",
-      hoverTip: "点击复制坐标",
-      feedbackDuration: 1000
-    };
-  },
-  methods: {
-    async copyText() {
-      try {
-        // 更精准获取坐标文本（处理可能存在的子元素）
-        const text = this.$el.textContent.trim();
-      const temp = document.createElement('textarea');
-      let str = text;
-      str='/compass at '+str;
-      temp.value = str;
-      
-      temp.value = str;
-      document.body.appendChild(temp);
-      temp.select();
-      document.execCommand('copy');
-      document.body.removeChild(temp);
-        this.currentLabel = "已复制 ✅";
-        setTimeout(() => this.currentLabel = this.hoverTip, 1500);
-        
-      } catch (err) {
-        const text = this.$el.textContent.trim();
-      const temp = document.createElement('textarea');
-      let str = text;
-      str='/compass at '+str;
-      temp.value = str;
-      
-      temp.value = str;
-      document.body.appendChild(temp);
-      temp.select();
-      document.execCommand('copy');
-      document.body.removeChild(temp);
-        this.currentLabel = "已复制 ✅";
-        setTimeout(() => this.currentLabel = this.hoverTip, 1500);
-      }
+<script setup>
+import { onBeforeUnmount, ref } from "vue";
+
+const label = "点击复制 Wynntils 导航指令";
+const currentLabel = ref(label);
+let timer;
+
+function feedback(message) {
+  currentLabel.value = message;
+  clearTimeout(timer);
+  timer = setTimeout(() => { currentLabel.value = label; }, 2200);
+}
+
+onBeforeUnmount(() => clearTimeout(timer));
+
+async function copyText(event) {
+  const text = event.currentTarget.textContent.trim();
+  // 兼容旧攻略的方括号和逗号，缺少高度或混入文字时禁止生成指令。
+  const coords = text.replace(/^\[(.*)\]$/, "$1").trim().replace(/\s*[,，]\s*|\s+/g, " ");
+  if (!/^-?\d+ -?\d+ -?\d+$/.test(coords)) {
+    feedback("坐标格式有误，无法导航");
+    return;
+  }
+
+  const command = "/compass at " + coords;
+  try {
+    await navigator.clipboard.writeText(command);
+  } catch {
+    const input = document.createElement("textarea");
+    input.value = command;
+    input.style.position = "fixed";
+    input.style.opacity = "0";
+    document.body.appendChild(input);
+    try {
+      input.select();
+      if (!document.execCommand("copy")) throw new Error();
+    } catch {
+      feedback("复制失败，请手动输入导航指令");
+      return;
+    } finally {
+      input.remove();
     }
   }
+  feedback("已复制，粘贴到游戏聊天框发送");
 }
 </script>
 
 <style scoped>
 .copy-coord {
+  font: inherit;
   cursor: copy;
   position: relative;
   display: inline-block;
@@ -70,7 +67,9 @@ export default {
   border-radius: 4px;
   font-size: 0.85em;
   transition: all 0.2s ease;
-  border: 2px solid #e5e7eb;
+  background-color: var(--vp-c-bg-alt, #f3f4f6);
+  color: inherit;
+  border: 2px solid var(--vp-c-border, #e5e7eb);
 
   /* 动态气泡样式 */
   &::after {
@@ -91,12 +90,12 @@ export default {
     box-shadow: 0 2px 4px rgba(0,0,0,0.1);
   }
 
-  &:hover::after {
+  &:hover::after, &:focus-visible::after, &[data-feedback]::after {
     opacity: 1;
   }
 
   /* 深色模式适配 */
-  .dark-mode &::after {
+  [data-theme="dark"] &::after {
     background: rgba(255,255,255,0.9);
     color: #1a1a1a;
   }

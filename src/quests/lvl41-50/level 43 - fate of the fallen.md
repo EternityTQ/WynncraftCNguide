@@ -29,7 +29,7 @@ icon: skull
 
 ### Step 2 获取法杖
 ---
-在**Nesaak**的银行内拿到<NPC>Theorick</NPC>的权杖，带回去交给<NPC>Telvu</NPC><CC>136 73 -686wq</CC>
+在**Nesaak**的银行内拿到<NPC>Theorick</NPC>的权杖，带回去交给<NPC>Telvu</NPC><CC>136 73 -686</CC>
 
 ![](/assets/img/lv43-2.png)
 

@@ -64,6 +64,12 @@ icon: scroll
 这次可别忘记捡掉落物了。
 :::
 
+:::tip 接下来去哪？
+升到 11 级就可以去做 [Elemental Exercise (level 11)](/quests/lvl11-20/level%2011%20-%20elemental%20exercise.html) 啦，它也是后面解锁第二个地牢的前置任务之一！
+
+[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+:::
+
 ## 剧情省流 / Summary
 
 村民Rynend请求玩家调查Maltic村庄的古井，因其孩子被自称“井中女巫”（The Well Witch）的神秘人物掳走。玩家进入井底，沿途遭遇Rat（老鼠）、Makeshift Totem（临时图腾）等敌人阻挠，并需穿过布满陷阱的通道。

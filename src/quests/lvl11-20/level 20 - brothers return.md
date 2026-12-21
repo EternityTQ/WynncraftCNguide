@@ -107,6 +107,12 @@ Sayleros随后赶来，与Drucksh一同离开，并把墓地的访问权作为�
 完成[A Journey Home (level 104)](/quests/lvl101-110/level%20104%20-%20a%20journey%20home.html)后，在Saint's Row南侧走廊的梯子上方<CC>324 75 -2172</CC>会出现新NPC Apprentice Alfe，有额外对话
 :::
 
+:::tip 接下来去哪？
+任务做完就能去[大教堂附近的刷怪点](/guide/newbie/earlygame.html#lv-20)狂刷经验啦，或者顺手把同等级的 [Pit of the Dead (level 20)](/quests/lvl11-20/level%2020%20-%20pit%20of%20the%20dead.html) 一起清掉！
+
+[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+:::
+
 ## 剧情省流 / Summary
 
 Detlas北门的Sayleros声称家族在迁移途中遭劫，哥哥遇害且遗嘱遗失，委托玩家前往Nemract调查。其弟弟Drucksh在醉酒后透露遗体被Bovemist信徒接走，安葬在Saint's Row的大教堂，但暗示“他并未真正死去”。

@@ -30,7 +30,7 @@ export default hopeTheme({
 
 
   // 页脚
-  footer: "Wynncraft中文攻略",
+  footer: 'Wynncraft中文攻略<br><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">京ICP备2024044839号-21</a>',
   displayFooter: true,
   contributors: false,
   // 加密配置

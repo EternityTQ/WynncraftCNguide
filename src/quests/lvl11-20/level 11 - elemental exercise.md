@@ -79,6 +79,12 @@ icon: handshake-angle
 
 返回军营，与<NPC>Captain Ragon</NPC><CC>518 67 -1631</CC>对话。
 
+:::tip 接下来去哪？
+练到 13 级记得优先去把 [Stable Story (level 13)](/quests/lvl11-20/level%2013%20-%20stable%20story.html) 做了领匹马！如果之前 Taking the Tower 也做完了，14 级就能顺势去接 [Arachnids' Ascent (level 14)](/quests/lvl11-20/level%2014%20-%20arachnids'%20ascent.html) 啦。
+
+[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+:::
+
 ## 剧情省流 / Summary
 
 

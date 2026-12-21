@@ -37,7 +37,7 @@ icon: route
 \> Purchase the supply crate from the Trade Market at [502, 68, -1570].
 
 
-在<NPC>Ope</NPC>对面的玩家市场上购买第一格的物资
+在<NPC>Ope</NPC>对面的交易市场 <CC>502 68 -1570</CC> 购买第一格的物资
 
 ![](/assets/img/lv16-2.png)
 
@@ -60,6 +60,12 @@ icon: route
 回**Alekin**村和<NPC>Mayor Alvin</NPC><CC>-181 71 -1615</CC>对话(选高亮选项)
 
 ![](/assets/img/lv16-4.png)
+
+:::tip 接下来去哪？
+捷径通了，以后在 Alekin 和 Detlas 之间跑腿就方便多啦！等 18 级想去打第二个地牢的话，记得先确认自己已经做完了 [Arachnids' Ascent (level 14)](/quests/lvl11-20/level%2014%20-%20arachnids'%20ascent.html) 哦。
+
+[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+:::
 
 ## 剧情省流 / Summary
 

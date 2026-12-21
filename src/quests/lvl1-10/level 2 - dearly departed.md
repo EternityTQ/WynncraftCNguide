@@ -11,10 +11,10 @@ icon: scroll
 
 + 145 经验值![=20x](/assets/icon/Experience_Orb.gif)
 + 25 绿宝石![=20x](/assets/icon/Emerald.png)
-+ 了解技能点(Skill Points)系统
++ 了解属性点(Skill Points)系统
 
 :::tip
-2.2.5更新后，如果该账号已经完成过此任务，可以跳过技能点教学和挖坟过场动画
+2.2.5更新后，如果该账号已经完成过此任务，可以跳过属性点教学和挖坟过场动画
 :::
 
 ### Step 1 接取任务
@@ -29,7 +29,7 @@ icon: scroll
 
 在<NPC>Farmer Cevalus</NPC>东北侧右键捡起`Muddy Shovel`，然后回去找他
 
-对话中他会介绍技能点系统（力量、灵巧、智力、防御、敏捷），选择`I got it.`继续任务
+对话中他会介绍属性点系统（力量、灵巧、智力、防御、敏捷），选择`I got it.`继续任务
 
 ### Step 3 挖开坟墓
 ---
@@ -46,6 +46,12 @@ icon: scroll
 击杀后取得`Golden Ring`，返回<NPC>Farmer Cevalus</NPC><CC>-751 70 -1666</CC>处交任务
 
 任务完成后，可以在农场旁的房子里找到他的妻子<NPC>Farmer Kelri</NPC><CC>-736 68 -1697</CC>，有额外对话
+
+:::tip 接下来去哪？
+刚刚学的是属性点系统，别忘了在城镇里随时都能免费洗点哦！升到 3 级就可以回 Ragni 城里做 [Cook Assistant (level 3)](/quests/lvl1-10/level%203%20-%20cook%20assistant.html) 啦。
+
+[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+:::
 
 ## 剧情省流 / Summary
 Farmer Cevalus在安葬岳父时不慎把自己的结婚戒指一起埋进了坟里。

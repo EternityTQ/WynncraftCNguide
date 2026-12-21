@@ -1,15 +1,57 @@
 ---
+redirectFrom:
+  - /newbie/earlygame/discovery.html
+  - /newbie/earlygame/thingstodo.html
 title: 前期(lv1~lv40)
 icon: clock
 ---
 
-关于新手教程，可以[看看这里](/quests/lvl1-10/level%201%20-%20king's%20recruit.html)，这里将不会再过多赘述其中的步骤
+## 开局路线
 
-当你完成新手教程后，你就来到了**Ragni**，这里是第一座城市，但是这里平常玩家并不多
+第一次玩？先去看看[进服准备](/guide/newbie/beforegame.html)把客户端弄好！已经进服了的话，直接从你当前的等级往下看就行——**前期完全不用强迫自己清光所有任务**，下面按顺路程度和解锁的功能帮你排好了推荐路线，只有明确标了“前置”的才需要补做哦。
 
-等到过几个任务之后，你就可以去到这部分大陆人员最多的城市——**Detlas**了
+:::tip 怎么找人？
+打开[任务书](/guide/basesystem/questbook.html)，切到 **Quest** 那一栏，点一下你想做的任务图标就能跟着绿色信标走了！要是图标显示米色点不动，把鼠标悬停上去就能看到还差几级或者缺啥前置。装了 Wynntils 的话，也可以直接点攻略里的坐标，复制到游戏聊天框发出去就能导航啦。
+:::
 
-由于前期要讲的内容实在是太多了，所以这一篇稍微细分一下！
+### 先在 Ragni 站稳脚跟
+
+1. [King's Recruit (level 1)](/quests/lvl1-10/level%201%20-%20king's%20recruit.html)：新手教程第一遍建议别跳过，认真过一遍！靠近 NPC 右键对话，按潜行键继续下一句，技能怎么按记得看自己技能树上的按键提示。
+2. 出城堡之后，先顺路认一下[银行和药水店](/guide/newbie/earlygame.html#lv-1)，再去城门口找老头接 [Enzan's Brother (level 1)](/quests/lvl1-10/level%201%20-%20zenzan's%20brother.html)。给的 First Steps 戒指先收好别丢，很快就能派上用场。
+3. [Dearly Departed (level 2)](/quests/lvl1-10/level%202%20-%20dearly%20departed.html) 会顺便带你学怎么分配属性点。做完回城找厨师搞定 [Cook Assistant (level 3)](/quests/lvl1-10/level%203%20-%20cook%20assistant.html)，把刚刚那枚 First Steps 拿去鉴定一下就能戴上啦！
+4. 想去下一座大城的话，先把 [Infested Plants (level 4)](/quests/lvl1-10/level%204%20-%20infested%20plants.html) 清了，它是 6 级任务 Mushroom Man 的前置。
+5. [Sewers of Ragni (level 5)](/quests/lvl1-10/level%205%20-%20sewers%20of%20ragni.html) 做完拿到钥匙就可以先走人啦，正式地牢建议等到 9 级左右、装备凑齐了再回来打！
+
+:::tip 点错了怎么办？
+**属性点（Skill Points）** 管的是力量、灵巧、智力、防御和敏捷这五维，平时优先满足装备穿戴要求就行，在城镇里随时都能免费洗点，完全不用怕点错！
+
+**技能点（Ability Points）** 才是用来点亮技能树的。只要账号里任一角色完成过 [Recover The Past (level 25)](/quests/lvl21-30/level%2025%20-%20recover%20the%20past.html)，以后每次重置技能树只需要 3 个 Ability Shard。[查看洗点方法](/guide/class.html#重置技能树)
+:::
+
+### 第一次去 Detlas
+
+**还在 Ragni 附近晃悠？** 跟着 [Mushroom Man (level 6)](/quests/lvl1-10/level%206%20-%20mushroom%20man.html) 体验一下世界事件，最后一路跑到 Detlas 兵营 <CC>513 68 -1629</CC> 求援就行！路上要是有个头很大的怪拦路，打不过别硬刚，直接溜过去！
+
+**已经跑到 Detlas 城里了？** 去西门 <CC>379 67 -1569</CC> 接 [Tunnel Trouble (level 6)](/quests/lvl1-10/level%206%20-%20tunnel%20trouble.html)。穿过隧道在 Ragni 那一头交完任务，以后就能走这条隧道快速往返两座城啦，超级省事！
+
+- **8 级顺便学一下粉末：** 做完 Mushroom Man 之后，回 Detlas 兵营接 [Taking the tower (level 8)](/quests/lvl1-10/level%208%20-%20taking%20the%20tower.html)，跟着指引给武器打上粉末，输出立马能涨一截！
+- **9 级可以去打本了：** 带上前面拿到的钥匙，在 Ragni 补满药水、尽量换上一套 6～7 级以上的装备，就可以去挑战[第一个地牢 Decrepit Sewers](/guide/dungeon.html#decrepit-sewers) 啦。
+- **想体验一下采集系统：** 做 [Underwater (level 9)](/quests/lvl1-10/level%209%20%20-%20underwater.html) 会带你钓鱼玩。任务给的潜水头盔可是重要的任务物品，记得留好别弄丢咯！
+- **顺手清个短任务：** 去 [Maltic's Well (level 10)](/quests/lvl1-10/level%2010%20-%20maltic's%20well.html) 教训一下井底女巫，出井前可别忘了捡地上的瓶子。
+
+### 拿马，解锁第二个地牢
+
+| 等级 | 推荐做什么 |
+| --- | --- |
+| 11 | [Elemental Exercise (level 11)](/quests/lvl11-20/level%2011%20-%20elemental%20exercise.html) 会带你认识一下元素克制，顺便也是第二个地牢的前置之一！ |
+| 12 | 手头紧想赚点绿宝石的话，可以做 [Potion Making (level 12)](/quests/lvl11-20/level%2012%20-%20potion%20making.html)，拿到 Weakening Catalyst 先去市场看一眼行情再决定卖不卖。 |
+| 13 | 到 13 级优先去把 [Stable Story (level 13)](/quests/lvl11-20/level%2013%20-%20stable%20story.html) 做了！去 Detlas 城外领完任务直接白嫖一匹棕马，赶路瞬间舒服很多。[马匹怎么用](/guide/commonfunction/horse.html) |
+| 14 | 接着做 [Arachnids' Ascent (level 14)](/quests/lvl11-20/level%2014%20-%20arachnids'%20ascent.html)。要是发现接不了，检查一下 **Taking the Tower 和 Elemental Exercise** 是不是都做完了。 |
+| 16 | 经常在 Alekin 和 Detlas 之间跑来跑去的话，顺手做掉 [Supply and Delivery (level 16)](/quests/lvl11-20/level%2016%20-%20supply%20and%20delivery.html) 解锁捷径吧，前提是已经做了 Mushroom Man。 |
+| 18 | 做完 Arachnids' Ascent 就能进第二个地牢 **Infested Pit** 啦！想继续做任务也可以看看 [Lava Spring (level 18)](/quests/lvl11-20/level%2018%20-%20lava%20spring.html)。 |
+| 20 | 跟着 [Brothers Return (level 20)](/quests/lvl11-20/level%2020%20-%20brothers%20return.html) 一路向北去 Nemract，旁边还有个 [Pit of the Dead (level 20)](/quests/lvl11-20/level%2020%20-%20pit%20of%20the%20dead.html) 可以顺便一起清了。 |
+
+如果发现等级暂时差一点，就去清一下附近顺路的支线、洞穴，或者参考[刷怪点](/guide/grindspot.html)练几级！到 20 级可以直接跳到 [Nemract 和周边任务](#lv-20)，30 级左右看[沙漠和峡谷](#lv-30)。下面就是沿途各个系统的详细介绍了，遇到不懂的随时翻下来查就好～
 
 :::tip Wynntils是什么？
 
@@ -115,9 +157,7 @@ Ragni城里面就只有这些需要注意的NPC了！
 
 当然，采集副职可以用于前期解决货币不足的问题，这些是后话
 
-等你做到[Cook Assistant (level 3)](/quests/lvl1-10/level%203%20-%20cook%20assistant.html)任务后，你将会第一次体验到采集系统
-
-稍微知道怎么采集就行了，不需要过多涉足！
+想顺便体验一下采集的话，可以等到 9 级做 [Underwater (level 9)](/quests/lvl1-10/level%209%20%20-%20underwater.html) 跟着任务去钓钓鱼！至于 3 级的 Cook Assistant 只是让你帮厨师追回蛋糕，完全不需要准备采集工具哦。
 
 ### 秘密发现
 
@@ -222,7 +262,7 @@ Ragni城里面就只有这些需要注意的NPC了！
 
 然后，你可以开始考虑加点的问题了
 
-这里**暂时**建议将你的属性点全部均摊到力量(Strength)和防御(Defence)上，可以保证既拥有足够攻击的同时又拥有足够防御
+先满足身上装备的属性要求！剩下的点数如果还没想好怎么加，可以暂时均摊给力量（Strength）和防御（Defence），反正回城镇随时都能免费重置～
 
 同时，请务必要在Ragni内的药水商店补齐药水，在地牢门口的药水商店是奸商，**千万别买**
 
@@ -246,7 +286,7 @@ Ragni城里面就只有这些需要注意的NPC了！
 
 换言之，你其实应该先考虑自己用什么武器走什么流派，然后再进行属性点的添加
 
-技能点，大前期差距不大，但20级后就会有分支的出现，可以看看[常见问题](/guide/qa.html)中列出的推荐分支。
+至于技能点，则是用来点亮[技能树](/guide/class.html)的！遇到分支路线时，记得先看看各个节点的效果和互斥条件，再决定优先强化哪些常用技能。
 
 
 ### 和朋友组队！
@@ -277,7 +317,9 @@ Ragni城里面就只有这些需要注意的NPC了！
 
 想要重新开启，只需要输入`/toggle ghosts all/high/medium/low`即可
 
-### 使用快速旅行！
+### 第一次去 Detlas 和解锁快速旅行
+
+记得先做完 [Infested Plants (level 4)](/quests/lvl1-10/level%204%20-%20infested%20plants.html)，再跟着 [Mushroom Man (level 6)](/quests/lvl1-10/level%206%20-%20mushroom%20man.html) 一路跑到 Detlas 兵营！进了城再去西门接隧道任务就好。
 
 在完成[Tunnel Trouble ( level 6 )](/quests/lvl1-10/level%206%20-%20tunnel%20trouble.html)后，会提示你解锁了一个快速旅行
 
@@ -285,7 +327,7 @@ Ragni城里面就只有这些需要注意的NPC了！
 
 后面还有很多任务会解锁类似的快速旅行！
 
-如果你能做到这个任务，想必你也一定到了**Detlas**了！恭喜你来到Wynn省最大的城市
+在 Ragni 那一侧交完任务之后，原路穿回隧道就能直接回 **Detlas** 啦！
 
 ## lv 10
 
@@ -379,7 +421,7 @@ Ragni城里面就只有这些需要注意的NPC了！
 
 这能为你的冒险带来很大的便利！
 
-**Detlas**的卷轴商店位于`[468 68 -1536]`，并且其传送卷轴价格便宜，强烈推荐购买一个到你的包里！
+**Detlas**的卷轴商店位于<CC>468 68 -1536</CC>，并且其传送卷轴价格便宜，强烈推荐购买一个到你的包里！
 
 >之后到任意一个城镇都应如此：先购买当地的传送卷轴。（但部分城镇无卷轴，如Ternaves）
 
@@ -415,7 +457,7 @@ Ragni城里面就只有这些需要注意的NPC了！
 
 ### 在安全地点挂机
 
-这里要提一嘴，以前版本中挂机会被洗号，现在完全取消了死亡掉落机制。
+顺便一提，现在普通模式下死亡已经不会掉落背包里的物品啦！不过要是你开了 Hardcore 之类的高难挑战模式，还是先看清楚对应的惩罚规则比较稳妥。
 
 但最好还是避免被怪打死吧！想挂机的话最好在城镇内进行挂机。
 
@@ -443,7 +485,7 @@ Ragni城里面就只有这些需要注意的NPC了！
 拥有一只马匹能大幅提高你的跑图效率！
 
 ### 学会使用/class
-众所周知，`/class`指令的作用是更改你的职业
+输入 `/class` 会让你回到角色选择界面——别误会，选回原来的角色就能继续玩，它可不会改掉你这个号的职业哦！
 
 但是其作用不止于此！
 
@@ -465,25 +507,15 @@ Ragni城里面就只有这些需要注意的NPC了！
 
 你就可以通过使用`/class`来慢慢提升自己的y轴来~~出人头地~~
 
-### 继续升到18级吧！
+### 第二个地牢接不到前置任务？
 
-为了进入下一个地牢，不要忘记升级哦！
-
-- [ ] [Infested Plants (level 4)](/quests/lvl1-10/level%204%20-%20infested%20plants.html)
-- [ ] [Mushroom Man (level 6)](/quests/lvl1-10/level%206%20-%20mushroom%20man.html)
-- [ ] [Taking the tower (level 8)](/quests/lvl1-10/level%208%20-%20taking%20the%20tower.html)
-- [ ] [Elemental Exercise ( level 11)](/quests/lvl11-20/level%2011%20-%20elemental%20exercise.html)
-- [ ] [Arachnids' Ascent ( level 14 )](/quests/lvl11-20/level%2014%20-%20arachnids'%20ascent.html)
-
-以上任务线你有在完成了吗？在做完最后一个任务后，你将解锁你旅途上的第二个地牢！当然这个时候大概是没有做完的...
-
-这里只是催促一下你完成任务<3
+接不到的话多半是漏了前置！你可以回上面的[开局路线](#拿马-解锁第二个地牢)对一下 14 级那段：Taking the Tower 需要先做完 Mushroom Man，而 Mushroom Man 又要求先完成 Infested Plants。
 
 ### 进入第二个地牢！
 
 ![](/assets/img/earlygame.md-02-27-21-50-20.png)
 
-当你达到18级并且已经完成Arachnids' Ascent ( level 14 )后，你就可以进入第二个地牢了！
+只要做完 14 级的 Arachnids' Ascent 就能进门了，不过第一次打还是建议练到 18 级再来挑战！地牢入口在 <CC>-189 46 -1819</CC>。
 
 **Infested Pit**(IP)，这个地牢里目前添加了一点前置任务的后续剧情
 
@@ -567,9 +599,9 @@ Nemract同样是一个非常重要的城镇，只不过缺少了交易市场，�
 
 一个算是比较重要的任务
 
-如果你希望慢慢游玩的话，那么可以去完成这个任务，解锁Time trouble收菜功能(?)
+做完这个任务后，就能去打每隔现实时间 8 小时才会刷新的怪物 **Time Trouble**，攒它掉落的 `Time Fragment`（时间碎片）了。
 
-收集到的Time trouble可以兑换一套不错的装备，但是每天最多只能收集40个Time trouble，比较慢，而且要求你8小时来收菜一次
+攒够数量就可以去 <CC>-290 43 -1146</CC> 兑换一套还不错的装备！平时路过顺手打一只就好，完全没必要干等刷新。
 
 也可以给小号用！
 
@@ -581,7 +613,7 @@ Nemract同样是一个非常重要的城镇，只不过缺少了交易市场，�
 
 ![](/assets/img/earlygame.md-02-27-21-53-48.png)
 
-位置在`[-260 81 -1047]`
+位置在<CC>-260 81 -1047</CC>
 
 存在感非常低，但是可以去试一下，算是比较新颖的地牢
 
@@ -597,6 +629,12 @@ Nemract同样是一个非常重要的城镇，只不过缺少了交易市场，�
 
 
 
+### 路过海底和交易市场时
+
+如果你顺路去 Seavale Reef [捞宝赚钱](/guide/earnle.html)，记得戴上之前的潜水头盔，顺便去 <CC>294 34 -3208</CC> 捡一下蓝色回旋镖形状的 `Coral of Nelfors`——先留好，后面 68 级的 [Temple of the Legends](/quests/lvl61-70/level%2068%20-%20temple%20of%20the%20legends.html) 会用到，省得以后再跑一趟！
+
+想换身过渡装备的话，也可以去交易市场搜一下 `Adventure` 看看冒险者套装。记得先比对一下穿戴要求和当前价格，能顺手买就买，没必要为了凑齐一整套而硬卡在原地耽误升级哦。
+
 ## lv 30
 
 ### 前往沙漠之城——Almuj
@@ -607,7 +645,7 @@ Nemract同样是一个非常重要的城镇，只不过缺少了交易市场，�
 
 >但是说实话，沙漠的内容真的很少
 
-当然，沙漠区域被一堵高墙围了起来，你要么从两侧绕过去，要么从中间通过Almuj`[852 100 -1962]`进入
+当然，沙漠区域被一堵高墙围了起来，你要么从两侧绕过去，要么从中间通过Almuj<CC>852 100 -1962</CC>进入
 
 Almuj是你正常流程中能遇到的第4个城市，其结构与先前的城市非常不同，呈分层结构，如果你不熟悉这里的话，很有可能会在里面找不到你想要找的商店
 
@@ -619,7 +657,7 @@ Almuj的不同商店位于不同的层数，因此请务必善用Wynntils的地�
 
 ### 进入地牢Sand-swept Tomb
 
-位于沙漠的最东边`[1409 -1830]`
+入口就在沙漠东侧 <CC>1412 95 -1931</CC>～
 
 这座地牢难度不高，战利品也不是特别强力，但是闯关部分比较麻烦。第一次玩还是可以体验一下的。
 
@@ -642,9 +680,9 @@ Almuj的不同商店位于不同的层数，因此请务必善用Wynntils的地�
 ~~否则你可能会被找垂直路径找的折磨死~~
 
 :::tip
-在这里做任务得到的Gold Bars可以留着，后面会有任务要来Rymek用Gold Bars买东西
+攒够 32 个 `Gold Bar` 之后，就可以去找布料商人 <CC>1288 34 -1251</CC> 换材料啦！
 
 最好留到68级的Temple of Legends，或者你现在就可以就地买一件`Old Touroto Hide`，后面不用再来跑一趟(等你省了这一趟你会回来谢谢我的)
 :::
 
-
+升到 40 级左右就可以接着去看[中期指南](/guide/newbie/midgame.html)啦，挑一条自己喜欢的路线继续逛吧！

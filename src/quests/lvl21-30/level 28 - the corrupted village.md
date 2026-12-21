@@ -56,7 +56,7 @@ icon: scroll
 ### Step 6 搜集原料
 --- 
 
-到营地里去拿东西<CC>435, 81, -1106</CC>
+到营地里去拿东西<CC>435 81 -1106</CC>
 
 + `Unstable Corrupted Ore` 是要从右边的洞穴走进去，去最里面拿到矿，在倒计时之内将矿放进外面的<NPC>Explosive-Cloaker Machine</NPC>里
 + `Switch Fuse` 去按下吊锤机的按钮，就会砸开一个洞穴，进入洞穴打掉Incendiary Fluid获得

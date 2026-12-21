@@ -17,7 +17,7 @@ icon: scroll
 
 ### Step 1 接取任务
 ---
-\> Find Dejol at [452, 28, 4456]
+\> Find Dejol at [452, 28, -4456]
 
 跟<NPC>Dejol</NPC>说话<CC>452 28 -4456</CC>  
 

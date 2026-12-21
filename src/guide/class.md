@@ -10,6 +10,8 @@ icon: hat-wizard
 
 ## 技能树介绍
 
+点技能树花的是**技能点（Ability Points）**，而装备穿戴要求里的力量、灵巧这五维用的是[属性点（Skill Points）](/guide/basesystem/powder.html)——两套点数是分开算的，互不影响，千万别搞混啦！
+
 在指南针界面的左侧，你可以打开技能树
 
 ![](/assets/img/tree1.jpg)
