@@ -127,7 +127,7 @@ https://wynncraft.wiki.gg/wiki/Wyverns
 除此之外，还会较稀有地刷新**增益道具（Boost Powerup）**，其效果可以随加速强化（Boost）属性提升：
 
 + **速度强化（Speed Boost）**：短时间内大幅提高坐骑最高速度，最多可连续叠加3次
-+ **能量强化（Energy Boost）**：恢复25点能量（平均属性等级达到50以上才会刷新）
++ **能量强化（Energy Boost）**：恢复10点能量（平均属性等级达到5以上才会刷新）
 + **Fortune**：30秒内增益道具刷新率提高
 + **Growth Spurt**：8秒内强化道具有50%几率提升等级上限而非当前等级
 + **Stampede**：短时间内坐骑无敌，并获得速度、加速、操控提升，同时强化道具刷新更频繁
@@ -200,6 +200,8 @@ https://wynncraft.wiki.gg/wiki/Wyverns
 | 19 | 5小时 |
 | 20+ | 6小时 |
 
+喂食 Hearty Kibble 所需时间为同档采集材料的 4/3 倍（例如平均上限 20+ 时为 8 小时）。
+
 另外，采集材料的等级不能高于坐骑当前最高的一项属性等级：只要至少有一项属性达到该材料等级，就可以喂食。
 
 ### 计时赛（Time Trials）
@@ -232,17 +234,19 @@ https://wynncraft.wiki.gg/wiki/Wyverns
 | --- | --- | --- | --- | --- |
 | South Canyon Competition | 86 | [The Canyon Guides](/quests/lvl81-90/level%2084%20-%20the%20canyon%20guides.html) | Bantisu Air Temple | +4 训练上限、+4 加速强化上限 |
 | Bremmyn Bustle | 88 | 无 | Bremmyn-Hierra | +4 操控上限、+4 加速上限 |
+| Passing Past Pirates | 90 | [Beneath the Depths](/quests/lvl51-60/level%2060%20-%20beneath%20the%20depths.html)、[Zhight Island](/quests/lvl51-60/level%2055%20-%20zhight%20island.html) | Pirate Cove | +5 加速强化上限、+4 加速上限 |
 | Volcanic Venture | 92 | 无 | Maex | +9 耐久上限 |
 | Sky-High Soar | 95 | 无 | Ahmsord | +5 高度上限、+4 速度上限 |
 | Abyssal Aerobatics | 97 | [One Thousand Meters Under](/quests/lvl91-100/level%2095%20-%20one%20thousand%20meters%20under.html) | Void Village | +5 操控上限、+4 能量上限 |
+| Citadel Sweep | 120 | [Apotheosis](/quests/lvl111-120/level%20119%20-%20apotheosis.html) | Aelumia Citadel | +4 速度上限、+3 高度上限、+4 能量上限 |
 
 **陆行鸟**
 
 | 名称 | 推荐等级 | 前置任务 | 地点 | 每日奖励 |
 | --- | --- | --- | --- | --- |
-| Mistwood March | 114 | 无 | Mistwoods | +5 操控上限、+5 速度上限 |
+| Mistwood March | 114 | [Burning Bonds](/quests/lvl111-120/level%20114%20-%20burning%20bonds.html) | Mistwoods | +5 操控上限、+5 速度上限 |
 | Lexdale Lumber | 115 | 无 | Lexdale | +5 加速强化上限、+5 训练上限 |
-| Hyloch Hustle | 116 | 无 | Hyloch | +10 跳跃高度上限 |
+| Hyloch Hustle | 116 | 2.2.7 新增前置任务 | Hyloch | +10 跳跃高度上限 |
 | Stygian Sprint | 120 | [A Journey Further](/quests/lvl101-110/level%20101%20-%20a%20journey%20further.html) | Portal to Dern | +5 速度上限、+5 加速上限 |
 
 ### 提升坐骑最大等级（繁殖）

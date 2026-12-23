@@ -149,6 +149,16 @@ Agility，提升你的闪避概率，同时提升你所有的气属性伤害。�
 
 ### 如何删除粉末
 
+删除和合成粉末有两个地方可以操作：城镇里的 Item Upgrader，或者[家园（Housing）](/guide/commonfunction/house.html)里的 Powder Master。
+
+**Item Upgrader**
+
+![](/assets/img/item_upgrader_menu.png)
+
+打开 Item Upgrader 的菜单，点击右下角带红色减号的粉末袋，即可打开剔除粉末界面。
+
+**家园里的 Powder Master**
+
 ![](/assets/img/powder2.png)
 
 点击粉末菜单左侧第二栏，即可打开剔除粉末界面。
@@ -160,6 +170,12 @@ Agility，提升你的闪避概率，同时提升你所有的气属性伤害。�
 
 
 ### 如何合成粉末
+
+**Item Upgrader**
+
+打开 Item Upgrader 的菜单，点击右上角带蓝色箭头的粉末袋，即可打开合成粉末界面。
+
+**家园里的 Powder Master**
 
 ![](/assets/img/powder3.png)
 
