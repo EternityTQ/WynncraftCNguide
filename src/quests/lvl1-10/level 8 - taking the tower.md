@@ -32,9 +32,9 @@ icon: handshake-angle
 
 ### Step 2 前往粉末商店
 ---
-\> Follow Aledar to the Powder Master at [485, 67, -1624].
+\> Follow Aledar to the Item Upgrader at [485, 67, -1624].
 
-前往军营门口的粉末大师门口<CC>485 67 -1624</CC>，与<NPC>Aledar</NPC>对话
+前往军营门口的Item Upgrader门口<CC>485 67 -1624</CC>，与<NPC>Aledar</NPC>对话
 
 ### Step 3 学习武器打粉
 ---
@@ -89,7 +89,7 @@ icon: handshake-angle
 
 ## 剧情省流 / Summary
 
-Aledar在Detlas军营邀请玩家参与Lieutenant Van的作战计划：夺回被腐化势力占据的塔楼。他提及塔顶的首领弱水元素，并引导玩家前往Powder Master处为武器附加水粉以增强战力。
+Aledar在Detlas军营邀请玩家参与Lieutenant Van的作战计划：夺回被腐化势力占据的塔楼。他提及塔顶的首领弱水元素，并在Item Upgrader旁引导玩家为武器附加水粉以增强战力。
 
 抵达Detlas郊区后，Lieutenant Van部署作战策略：地面部队吸引火力，玩家与Aledar则需攀至塔顶击杀腐化首领。战斗过程中，Detlas士兵协助清理敌人，玩家最终击败Fire Flak等高级腐化生物，成功夺回塔楼。
 

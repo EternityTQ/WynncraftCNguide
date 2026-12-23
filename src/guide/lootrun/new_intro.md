@@ -470,7 +470,7 @@ vibrant效果和普通青信标会给信标+1级，vibrant青信标会给信标+
 | <font color='5555FF'> **Orphion's Grace** </font>     | 每个祝福额外增加一半的最终效果^1^| |
 | <font color='5555FF'> **Opal Offering** </font>     | 每获得1个诅咒，消耗1个100%效能的祝福并+1 pull；该祝福每有额外50%效能，则额外+2 pull。| |
 | <font color='5555FF'> **Ostinato** </font>     | 每当获得一个祝福，该祝福所属种类下每持有一个祝福，+2 Pulls；每存在一种不同的存在重复持有的祝福种类，所有的祝福效能-50%| <font color='FFCC00'> **REBALANCE** </font> |
-| <font color='AA00AA'> **Porphyrophobia** </font>     | 每次出现紫罗兰信标(Violet)会获得7个诅咒；紫色信标提供的Pull翻倍^3^| <font color = "orange"> **REWORK** </font> |
+| <font color='AA00AA'> **Porphyrophobia** </font>     | 每次出现紫罗兰信标(Violet)会获得6个诅咒；紫色信标提供的Pull翻倍^3^| <font color = "orange"> **REWORK** </font> |
 | <font color='AA00AA'> **Radiant Hunter** </font>    | 处于挑战期间时,每次击杀辉光怪物时，获得1 pull (每轮上限 5 pull);你每通过此途径获得15 Pulls，就清除一个辉光概率的诅咒。^4^  | |
 | <font color='AA00AA'> **Equilibrium** </font>         | 每获得1个诅咒，会使下次获取的祝福效能+100% (上限+600%)| |
 | <font color='AA00AA'> **Inner Peace** </font>         | 诅咒效果降低33%^10^| <font color='FFCC00'> **REBALANCE** </font> |
@@ -494,7 +494,7 @@ vibrant效果和普通青信标会给信标+1级，vibrant青信标会给信标+
 | <font color='DDDDDD'> **High Roller** </font>         | 获得1次结算重掷机会| <font color='FFCC00'> **REBALANCE** </font>　|
 | <font color='DDDDDD'> **Redemption** </font>          | 获得1次奖励献祭机会| |
 | <font color='DDDDDD'> **Complete Chaos** </font>         | 每次完成挑战后，随机获得一个信标效果^11^| |
-| <font color='DDDDDD'> **Sacrificial Ritual** </font>    | 每次完成挑战后，消费1 pull，并增加3个挑战轮数^12^  | |
+| <font color='DDDDDD'> **Sacrificial Ritual** </font>    | 每次完成挑战后，消费1 pull，并增加2个挑战轮数^12^  | |
 
 :::tip 标记含义
 　<rb>**NEW**</rb> 在本次更新后，新加入的任务。
@@ -552,7 +552,7 @@ vibrant效果和普通青信标会给信标+1级，vibrant青信标会给信标+
 | ![](/assets/img/lootrun.md-06-12-02-23-24.png)|  <mob>Treasury Bill </mob> |直到你获得20 Pulls之前，每40秒扣除1 pull |额外获得完成试炼时的pulls的60% |
 |![](/assets/img/lootrun.md-06-12-02-23-30.png) |  <mob>Ultimate Sacrifice</mob> | 接下来12轮中，所有祝福失效| 获得2次奖励献祭|
 |![](/assets/img/lootrun.md-06-12-02-23-30.png) |  <mob>Imperitia</mob> | 直到你获得25 Pulls之前，每完成一轮挑战，技能最终消耗+5 Mana| 获得2次奖励献祭|
-|![](/assets/img/lootrun.md-06-12-02-23-30.png) |  <mob>Sprezzatura</mob> | 直到你获得10个诅咒之前,所受的伤害都至少为总血量的5%,每轮+1%;至多每0.1秒触发1次| 试炼持续期间,每成功完成5轮,获得1次奖励重掷;每死亡一次,扣除1次奖励重掷|
+|![](/assets/img/lootrun.md-06-12-02-23-30.png) |  <mob>Sprezzatura</mob> | 直到你获得10个诅咒之前,所受的伤害都至少为总血量的5%,每轮+1%;至多每0.1秒触发1次| 试炼持续期间,每成功完成6轮,获得1次奖励重掷;每死亡一次,扣除1次奖励重掷|
 
 
 

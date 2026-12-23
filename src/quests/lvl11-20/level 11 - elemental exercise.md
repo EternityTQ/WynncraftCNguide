@@ -57,9 +57,9 @@ icon: handshake-angle
 
 ### Step 4 对战训练
 --- 
-\> Return to Tasim at [528, 52, -1669] for a duel.
+\> Fight Tasim in a friendly duel.
 
-与<NPC>Tasim</NPC>进行实战演练。
+与<NPC>Tasim</NPC>进行一场友谊对决。
 
 其实没必要打赢，无论输赢都会继续剧情。
 
@@ -73,7 +73,13 @@ icon: handshake-angle
 接下来要面对的头目弱水属性，你可以提前准备好水属性武器，或者提前给武器打上水粉，来降低战斗难度。
 :::
 
-### Step 6 完成任务
+### Step 6 战后对话
+---
+\> Speak to Captain Ragon outside Detlas' north gate at [485, 70, -1658]
+
+击败头目后，在北门外与<NPC>Captain Ragon</NPC><CC>485 70 -1658</CC>对话，对话结束后他会先一步返回军营。
+
+### Step 7 完成任务
 --- 
 \> Return to the Detlas Barracks and talk to Captain Ragon at [516, 67, -1629].
 
