@@ -5,7 +5,7 @@ pageview: true
 ---
 在游戏中，地牢(dungeon)是一种获取经验值以及装备、材料的重要途径。
 
-你可以在旅途上解锁各类地牢
+想看剧情、顺手拿钥匙，可以点各地牢下的**背景任务**。已经有钥匙了？等级够就可以直接进。只有明确写着**强制前置**的地牢需要先做任务。
 
 地牢可容纳的玩家无上限，但是每把钥匙只能给4名玩家进入权限
 
@@ -74,8 +74,8 @@ pageview: true
 
 地牢关底经验值能够受到任何经验加成的增幅
 
-对于每个地牢，入场等级是建议等级的-5级
-例如89级的地牢在84级就可以进入了
+**标注等级**可以用来估计怪物强度。大部分普通地牢可以提前 5 级进，实际门槛看下面每个地牢的**最低入场等级**。
+例如 Sand-Swept Tomb 标的是 36 级，31 级拿着钥匙就能进。第一次去也不用卡着最低等级硬打嘛。
 
 :::warning
 玩家等级若高于推荐等级过多，则会大幅降低关底经验奖励！
@@ -98,9 +98,9 @@ pageview: true
 只会对每个地牢的特点、注意点进行介绍
 :::
 ### Decrepit Sewers
-建议等级: lvl 9
-入场等级: lvl 5
-前置任务:[Sewers of Ragni (level 5)](/quests/lvl1-10/level%205%20-%20sewers%20of%20ragni.html)
+标注等级：Lv.8<br>
+最低入场等级：Lv.3<br>
+背景任务：[Sewers of Ragni (level 5)](/quests/lvl1-10/level%205%20-%20sewers%20of%20ragni.html)
 坐标：<CC>-909 62 -1885</CC>
 简称：DS
 
@@ -112,21 +112,21 @@ DS一般都是玩家第一个会遇到的地牢
 
 
 ### Infested Pit
-建议等级：lvl 18
-入场等级：lvl 14
-前置任务：[Arachnids' Ascent ( level 14 )](/quests/lvl11-20/level%2014%20-%20arachnids'%20ascent.html)
+标注等级：Lv.17<br>
+最低入场等级：Lv.12<br>
+背景任务：[Arachnids' Ascent ( level 14 )](/quests/lvl11-20/level%2014%20-%20arachnids'%20ascent.html)
 坐标：<CC>-189 46 -1819</CC>
 简称：IP
 
-在2.0.3更新中，IP的前置任务加了一堆前置的前置，导致不做任务的新手大概率会错过这个地牢`:(`
+想看蜘蛛事件的后续，可以先做上面的背景任务。任务接不了也别慌，手头有钥匙、等级够就能进 IP。
 
 副本依旧没有什么难度，最终BOSS血量厚，攻击低，慢慢磨就行了
 
 
 ### Underworld Crypt
-建议等级：lvl 24
-入场等级：lvl 21
-前置任务：[The Dark Descent (level 21)](/quests/lvl21-30/level%2021%20-%20the%20dark%20descent.html)
+标注等级：Lv.24<br>
+最低入场等级：Lv.18<br>
+背景任务：[The Dark Descent (level 21)](/quests/lvl21-30/level%2021%20-%20the%20dark%20descent.html)
 坐标：<CC>230 44 -1953</CC>
 简称：UC
 
@@ -141,9 +141,9 @@ DS一般都是玩家第一个会遇到的地牢
 其他的机制基本都是范围攻击，开粒子效果看着躲就行了
 
 ### Timelost Sanctum
-建议等级：lvl 27
-入场等级：lvl 22
-前置任务：无
+标注等级：Lv.27<br>
+最低入场等级：Lv.22<br>
+背景任务：无
 坐标：<CC>-260 81 -1047</CC>
 简称：TS
 
@@ -160,9 +160,9 @@ BOSS注意不要掉下去了，会拆地板
 
 
 ### Sand-Swept Tomb
-建议等级：lvl 36
-入场等级：lvl 33
-前置任务：[Kingdom of Sand (level 33)](/quests/lvl31-40/level%2033%20-%20kingdom%20of%20sand.html)
+标注等级：Lv.36<br>
+最低入场等级：Lv.31<br>
+背景任务：[Kingdom of Sand (level 33)](/quests/lvl31-40/level%2033%20-%20kingdom%20of%20sand.html)
 坐标：<CC>1412 95 -1931</CC>
 简称：SST
 
@@ -178,9 +178,9 @@ BOSS内含多阶段
 
 
 ### Ice Barrows
-建议等级：lvl 45
-入场等级：lvl 43
-前置任务：[Fate of the Fallen (level 43)](/quests/lvl41-50/level%2043%20-%20fate%20of%20the%20fallen.html)
+标注等级：Lv.45<br>
+最低入场等级：Lv.40<br>
+背景任务：[Fate of the Fallen (level 43)](/quests/lvl41-50/level%2043%20-%20fate%20of%20the%20fallen.html)
 坐标：<CC>131 86 -664</CC>
 简称：IB
 
@@ -197,9 +197,9 @@ BOSS内含多阶段
 ![](/assets/img/ib.jpg)
 
 ### Undergrowth Ruins
-建议等级：lvl 54
-入场等级：lvl 52
-前置任务：[Corrupted Betrayal (level 52)](/quests/lvl51-60/level%2052%20-%20corrupted%20betrayal.html)
+标注等级：Lv.54<br>
+最低入场等级：Lv.49<br>
+背景任务：[Corrupted Betrayal (level 52)](/quests/lvl51-60/level%2052%20-%20corrupted%20betrayal.html)
 坐标：<CC>-638 59 -869</CC>
 简称：UR
 
@@ -215,9 +215,9 @@ UR的跑酷部分全部由史莱姆踏板组成，当你贴到墙面的史莱姆
 
 
 ### Galleon's Graveyard
-建议等级：lvl 63
-入场等级：lvl 61
-前置任务：[Redbeard's Booty (level 61)](/quests/lvl61-70/level%2061%20-%20redbeard's%20booty.html)
+标注等级：Lv.63<br>
+最低入场等级：Lv.58<br>
+背景任务：[Redbeard's Booty (level 61)](/quests/lvl61-70/level%2061%20-%20redbeard's%20booty.html)
 坐标：<CC>-587 39 -3535</CC>
 简称：GG
 
@@ -236,9 +236,9 @@ UR的跑酷部分全部由史莱姆踏板组成，当你贴到墙面的史莱姆
 其他没什么好说的了，比较简单
 
 ### Fallen Factory
-建议等级：lvl 90
-入场等级：lvl 89
-前置任务：[The Envoy Part II (Level 89)](/quests/lvl81-90/level%2089%20-%20the%20envoy%20part%20ii.html)
+标注等级：Lv.90<br>
+最低入场等级：Lv.89<br>
+强制前置：[The Envoy Part II (Level 89)](/quests/lvl81-90/level%2089%20-%20the%20envoy%20part%20ii.html)
 坐标：<CC>-1676 80 -2604</CC>
 简称：FF
 
@@ -256,9 +256,9 @@ FF的时长非常长，法师、弓手可能会比较舒服(因为可以靠位�
 
 
 ### Eldritch Outlook
-建议等级：lvl 101
-入场等级：lvl 101
-前置任务：[A Journey Further (level 101)](/quests/lvl101-110/level%20101%20-%20a%20journey%20further.html)
+标注等级：Lv.101<br>
+最低入场等级：Lv.101<br>
+强制前置：[A Journey Further (level 101)](/quests/lvl101-110/level%20101%20-%20a%20journey%20further.html)
 坐标：<CC>1291 87 -758</CC>
 简称：EO
 

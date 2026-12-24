@@ -18,7 +18,7 @@ icon: scroll
 ---
 \> Talk to Merloni in Nemract at [210, 37, -2150]
 
-和**Namract**的<NPC>Merloni</NPC><CC>210 37 -2150</CC>对话
+和**Nemract**的<NPC>Merloni</NPC><CC>210 37 -2150</CC>对话
 
 ![](/assets/img/lv20-1.png)
 
@@ -49,9 +49,9 @@ icon: scroll
 回去找<NPC>Merloni</NPC><CC>210 37 -2150</CC>交差即可
 
 :::tip 接下来去哪？
-如果还没好好逛过 Nemract，可以接着做 [Brothers Return (level 20)](/quests/lvl11-20/level%2020%20-%20brothers%20return.html)！升到 21 级就能去接第三个地牢的前置 [The Dark Descent (level 21)](/quests/lvl21-30/level%2021%20-%20the%20dark%20descent.html) 啦。
+回到 Detlas 的话，别忘了在北门接 [Brothers Return (level 20)](/quests/lvl11-20/level%2020%20-%20brothers%20return.html)！升到 21 级就能去接第三个地牢的背景任务 [The Dark Descent (level 21)](/quests/lvl21-30/level%2021%20-%20the%20dark%20descent.html) 啦。
 
-[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+[查看前期路线](/guide/newbie/earlygame.html#lv-20)
 :::
 
 ## 剧情省流 / Summary

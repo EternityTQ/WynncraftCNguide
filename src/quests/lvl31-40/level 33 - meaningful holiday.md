@@ -114,6 +114,12 @@ icon: scroll
 ![](/assets/img/lv33-2.png)
 
 
+:::tip 接下来去哪？
+想换个地方跑图，34 级可以去 Rymek 接 [Canyon Condor](/quests/lvl31-40/level%2034%20-%20canyon%20condor.html)。那只鸡可不太好惹，打不过就晚几级再来。
+
+[查看前期路线](/guide/newbie/earlygame.html#lv-30)
+:::
+
 ## 剧情省流 / Summary
 冒险者在Almuj的慈善中心遇到了Haily，她提到负责人Nick正在贫民区忙碌，并建议冒险者前去帮忙。
 

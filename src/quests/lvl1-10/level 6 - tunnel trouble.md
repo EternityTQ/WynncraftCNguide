@@ -130,7 +130,7 @@ title: Tunnel Trouble (level 6)
 :::tip 接下来去哪？
 在 Ragni 这边交完任务后，就能直接穿隧道回 Detlas 啦！等 8 级想学粉末的话，可以去接 [Taking the tower (level 8)](/quests/lvl1-10/level%208%20-%20taking%20the%20tower.html)——不过接之前记得先确认自己已经做完了 [Mushroom Man (level 6)](/quests/lvl1-10/level%206%20-%20mushroom%20man.html) 哦。
 
-[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+[查看前期路线](/guide/newbie/earlygame.html#detlas-route)
 :::
 
 ## 剧情省流 / Summary

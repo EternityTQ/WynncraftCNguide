@@ -43,6 +43,12 @@ icon: scroll
 
 和<NPC>Leucsaa</NPC><CC>201 38 -2173</CC>对话
 
+:::tip 接下来去哪？
+还想解谜的话先缓缓，下一站换换口味。到了 23 级，可以出海去找一只鸡。[Cluck Cluck 在哪接？](/quests/lvl21-30/level%2023%20-%20cluck%20cluck.html)
+
+[查看前期路线](/guide/newbie/earlygame.html#lv-20)
+:::
+
 ## 剧情省流 / Summary
 
 Leucsaa在搬离宅邸时发现祖传日记遗落在内部，委托玩家取回。这座由Corkian建筑师设计的宅邸以“可移动房间”闻名，Leucsaa斥其为一桩欺诈性房产交易，称其内部结构混乱如迷宫。

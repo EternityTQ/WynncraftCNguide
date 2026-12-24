@@ -81,6 +81,12 @@ icon: scroll
 
 和<NPC>Asher</NPC><CC>-449 72 -1153</CC>对话
 
+:::tip 接下来去哪？
+想接着在时间谷逛？旁边的 [Timelost Sanctum](/guide/dungeon.html#timelost-sanctum) 就是这个等级的地牢，带把钥匙去试试吧。
+
+[查看前期路线](/guide/newbie/earlygame.html#lv-20)
+:::
+
 ## 剧情省流 / Summary
 
 玩家初次遇到Asher时，他态度恶劣地指责玩家弄丢铲子，要求立即找回。根据指引在西南方向找到生锈铲子后，归还时Asher却突然像初次见面般友好，对铲子的锈迹感到困惑。

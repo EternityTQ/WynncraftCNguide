@@ -59,6 +59,12 @@ icon: bookmark
 
 ![](/assets/img/lv40-3.png)
 
+:::tip 接下来去哪？
+既然已经出海了，可以继续逛逛海岛。想换到另一块大陆玩，就看看下面的中期路线。
+
+[查看中期路线](/guide/newbie/midgame.html#lv-40)
+:::
+
 ## 剧情省流 / Summary
 
 流亡首领Adigard在冰岛上向冒险者求助，称多年前海难导致部族分裂成Dujgon与敌对阵营。他渴望签署和平协议，但担心遭暗杀，委托冒险者前往邻近岛屿与对方领袖Hallfred交涉。

@@ -38,6 +38,12 @@ icon: bookmark
 
 杀完后回去找<NPC>Nohno</NPC><CC>-83 45 -2497</CC>对话
 
+:::tip 接下来去哪？
+羽毛存好再走！回 Nemract 的话，24 级可以接 [Lost Tower](/quests/lvl21-30/level%2024%20-%20lost%20tower.html)。
+
+[查看前期路线](/guide/newbie/earlygame.html#lv-20)
+:::
+
 ## 剧情省流 / Summary
 
 Nohno在公鸡岛（Rooster Island）请求玩家处理其宠物鸡Cluckles，称这只由传奇战士Bob赠予的生物因主人未归而变得暴躁，危及岛屿安全。玩家进入地下室，发现Cluckles实为鸡蛇兽（Cockatrice），被迫将其击败并带回[Cluckles' Favourite Feather]。

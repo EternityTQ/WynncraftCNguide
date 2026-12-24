@@ -9,7 +9,7 @@ icon: skull
 中文译名：堕落之叛
 
 :::tip 重要任务
-Undergrowth Ruins 副本前置任务
+Undergrowth Ruins 地牢背景任务
 :::
 
 :::tip Troms要怎么过去？

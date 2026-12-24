@@ -15,7 +15,7 @@ icon: skull
 ## 奖励清单 / Rewards
 
 + 2400 经验值![=20x](/assets/icon/Experience_Orb.gif)
-+ Dark Diadem(项链)
++ Dark Diadem（24 级项链）
 + 1 Underworld Crypt 钥匙
 + Charon's Brain
 
@@ -69,6 +69,12 @@ icon: skull
 \> Return the ruby to Graken at [242, 50, -1931]
 
 和<NPC>General Graken</NPC><CC>242 50 -1931</CC>对话
+
+:::tip 接下来去哪？
+收好钥匙，第一次打 [Underworld Crypt](/guide/dungeon.html#underworld-crypt) 可以等到 24 级。还差几级？回 Nemract 逛逛，或去教堂后面的墓地练练手。
+
+[查看前期路线](/guide/newbie/earlygame.html#lv-20)
+:::
 
 ## 剧情省流 / Summary
 

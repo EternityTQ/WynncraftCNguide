@@ -1,5 +1,5 @@
 ---
-title: Lava Spring (level 18)
+title: Lava Springs (level 18)
 icon: scroll
 ---
 
@@ -79,7 +79,7 @@ icon: scroll
 
 ![](/assets/img/lvl18-1.jpg)
 
-下去后，**一直贴着你左手侧的墙**即可抵达终点。
+下去后，**一直贴着左手边的墙走**。到了尽头找 <Mob>Heart of Lava</Mob> <CC>545 7 -1760</CC>，把它打掉！等任务目标变成回去汇报，再离开熔泉。
 
 
 ### Step 8 汇报成果
@@ -104,7 +104,7 @@ icon: scroll
 :::tip 接下来去哪？
 现在 18 级，装备凑合的话已经可以去挑战 [Infested Pit](/guide/dungeon.html#infested-pit) 啦！升到 20 级想去 Nemract 发展，跟着 [Brothers Return (level 20)](/quests/lvl11-20/level%2020%20-%20brothers%20return.html) 走就行。
 
-[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+[查看前期路线](/guide/newbie/earlygame.html#horse-route)
 :::
 
 ## 剧情省流 / Summary

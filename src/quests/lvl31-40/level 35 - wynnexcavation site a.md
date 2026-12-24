@@ -76,6 +76,12 @@ icon: bookmark
 
 
 
+:::tip 接下来去哪？
+把 Yellow Crystal Shards 存好，后面去 Site B 还要用。接下来可以去 Almuj 附近找 [Wrath of the Mummy](/quests/lvl31-40/level%2036%20-%20wrath%20of%20the%20mummy.html)。
+
+[查看前期路线](/guide/newbie/earlygame.html#lv-30)
+:::
+
 ## 剧情省流 / Summary
 
 矿工Vade在挖掘现场叫住冒险者，提出有偿委托——将一块古代碑文送去给实验室助手Tesha翻译。他傲慢地表示自己“身份重要”不屑跑腿，催促对方尽快完成。

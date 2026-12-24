@@ -41,6 +41,12 @@ icon: scroll
 ![](/assets/img/lv39-6.png)
 
 
+:::tip 接下来去哪？
+快到 40 级啦！想继续在陆地上玩可以往雪原走，想出海就去 Nemract 码头。
+
+[查看前期路线](/guide/newbie/earlygame.html#lv-30)
+:::
+
 ## 剧情省流 / Summary
 Llevigar守军队长Kymer在城外迎接冒险者，透露村民正遭受兽人部族威胁。他要求冒险者剿灭三位酋长——盘踞西北崖地营地的Elisu、藏身东部洞穴的Ceifko，以及潜伏在北部泥屋下的Veltu，强调“斩首行动”能避免全面战争。
 

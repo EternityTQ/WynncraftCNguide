@@ -112,6 +112,12 @@ icon: skull
 
 ![](/assets/img/lv33-21.png)
 
+:::tip 接下来去哪？
+拿上钥匙就能去 [Sand-Swept Tomb](/guide/dungeon.html#sand-swept-tomb)。不喜欢跑酷的话，先去峡谷转转也行。
+
+[查看前期路线](/guide/newbie/earlygame.html#lv-30)
+:::
+
 ## 剧情省流 / Summary
 
 冒险者在Almuj附近遇见考古学家Junes，她请求帮忙找回传说中的“帝王权杖”。据传这件神器曾属于沙漠皇帝，在其子Hashr弑父后遗失，现被当地强盗团伙持有。

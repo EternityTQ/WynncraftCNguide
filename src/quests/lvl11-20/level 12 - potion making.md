@@ -12,7 +12,7 @@ icon: scroll
 ## 奖励清单 / Rewards
 
 + 1600经验值![=20x](/assets/icon/Experience_Orb.gif) 
-+ Essren's Coat
++ Essren's Coat（15 级胸甲）
 + 1 Weakening Catalyst
 
 ### Step 1 接取任务
@@ -44,26 +44,26 @@ icon: scroll
 ---
 \> Enter the hut at [616, 67, -1616] and slay Essren
 
-进入位于<CC>616 67 -1616</CC>的房子，击杀<mob>Essran</mob>
+进入位于<CC>616 67 -1616</CC>的房子，击杀<mob>Essren</mob>
 
 ![](/assets/img/lv12-3.png)
 
 :::tip 打法教程
-<mob>Essran</mob>与[Maltic's Well (level 10)](/quests/lvl1-10/level%2010%20-%20maltic's%20well.html)中的女巫很类似，但是多了一招：
+<mob>Essren</mob>与[Maltic's Well (level 10)](/quests/lvl1-10/level%2010%20-%20maltic's%20well.html)中的女巫很类似，但是多了一招：
 
-当<mob>Essran</mob>头上冒出多只红蘑菇时，请停止攻击，并绕着<mob>Essran</mob>跑。红蘑菇会追踪你的位置并进行制导打击，保持横向位移可避免伤害，否则会吃到绝大部分伤害导致死亡。
+当<mob>Essren</mob>头上冒出多只红蘑菇时，请停止攻击，并绕着<mob>Essren</mob>跑。红蘑菇会追踪你的位置并进行制导打击，保持横向位移可避免伤害，否则会吃到绝大部分伤害导致死亡。
 :::
 
 ### Step 4 交付任务
 --- 
 \> Bring back Essren's Dusty Coat to The Assistant in Detlas
 
-回去找<NPC>The Assistant</NPC><CC>491 67 -1575</CC>对话。
+确认拿到 `Essren's Dusty Coat` 再回去找 <NPC>The Assistant</NPC><CC>491 67 -1575</CC> 交差。
 
 :::tip 接下来去哪？
 拿到的 Weakening Catalyst 先别急着丢商店，可以去[交易市场](/guide/commonfunction/trademarket.html)看一眼现在值多少钱！等 13 级就可以去 [Stable Story (level 13)](/quests/lvl11-20/level%2013%20-%20stable%20story.html) 拿棕马啦。
 
-[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+[查看前期路线](/guide/newbie/earlygame.html#horse-route)
 :::
 
 ## 剧情省流 / Summary

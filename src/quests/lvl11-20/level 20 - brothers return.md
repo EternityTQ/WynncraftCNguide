@@ -17,7 +17,7 @@ icon: scroll
 
 ![](/assets/img/lv20-13.png)
 
-### Step 1 接取任务
+### Step 1 在 Detlas 北门接任务
 ---
 
 和**Detlas**城北门的<NPC>Sayleros</NPC><CC>477 70 -1623</CC>对话。
@@ -110,7 +110,7 @@ Sayleros随后赶来，与Drucksh一同离开，并把墓地的访问权作为�
 :::tip 接下来去哪？
 任务做完就能去[大教堂附近的刷怪点](/guide/newbie/earlygame.html#lv-20)狂刷经验啦，或者顺手把同等级的 [Pit of the Dead (level 20)](/quests/lvl11-20/level%2020%20-%20pit%20of%20the%20dead.html) 一起清掉！
 
-[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+[查看前期路线](/guide/newbie/earlygame.html#lv-20)
 :::
 
 ## 剧情省流 / Summary

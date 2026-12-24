@@ -82,6 +82,12 @@ icon: route
 
 ![](/assets/img/lv34-1.png)
 
+:::tip 接下来去哪？
+峡谷大电梯能用了！准备往沙漠走的话，可以顺路做 [Tribal Aggression（Lv.35）](/quests/lvl31-40/level%2035%20-%20tribal%20aggression.html)，拿些当地用的金条。
+
+[查看前期路线](/guide/newbie/earlygame.html#lv-30)
+:::
+
 ## 剧情省流 / Summary
 
 冒险者在Rymek遇到传说神殿的守护者Svin，他委托调查峡谷中传说的凶猛生物“鸡蛇兽”，并请求带回一枚兽蛋作为证据。

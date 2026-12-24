@@ -14,8 +14,8 @@ icon: scroll
 
 + 250 经验值![=20x](/assets/icon/Experience_Orb.gif)
 + 28 绿宝石![=20x](/assets/icon/Emerald.png)
-+ 1 Waist Apron(裤子)
-+ 可以使用First steps戒指了(Enzan's brother任务搞到的)
++ 1 Waist Apron（裤子，7 级且完成 Infested Plants 后可穿）
++ 满足 First Steps 的任务要求（仍需战斗等级 5）
 
 
 
@@ -59,7 +59,7 @@ icon: scroll
 :::
 
 :::tip 接下来去哪？
-如果之前做完 Enzan's Brother 拿了 First Steps 戒指，现在鉴定一下就能戴上咯！到 4 级后可以往 Nivla Woods 入口走，顺便把 [Infested Plants (level 4)](/quests/lvl1-10/level%204%20-%20infested%20plants.html) 接了。
+戒指要等 5 级，裤子要等 7 级，先收好。到 4 级就往 Nivla Woods 入口走，接 [Infested Plants](/quests/lvl1-10/level%204%20-%20infested%20plants.html)，顺便把裤子的任务要求也搞定。
 
 [查看前期路线](/guide/newbie/earlygame.html#开局路线)
 :::

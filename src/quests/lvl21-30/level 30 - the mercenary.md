@@ -83,6 +83,12 @@ icon: scroll
 和<NPC>Admiral Amerigo</NPC><CC>979 85 -1971</CC>对话
 
 
+:::tip 接下来去哪？
+先看看刚拿到的 Vindicator 用不用得上。到了 Almuj，想逛饰品店可以去做 [Green Gloop（Lv.31）](/quests/lvl31-40/level%2031%20-%20green%20gloop.html)。
+
+[查看前期路线](/guide/newbie/earlygame.html#lv-30)
+:::
+
 ## 剧情省流 / Summary
 
 阿尔姆吉军的阿梅里戈上将（Admiral Amerigo）通过各地侦察兵发出求援，称他们的沙漠军营被叛变的指挥官塔坎（Takan）率领的暗矛（Shadow Spears）土匪占领，士兵们被俘虏。

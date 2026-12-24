@@ -12,7 +12,7 @@ icon: skull
 >+ [Elemental Exercise](/quests/lvl11-20/level%2011%20-%20elemental%20exercise.html)
 
 :::tip 地牢任务
-这个任务会引导你进入Infested Pit副本
+这是 Infested Pit 的背景任务。上面的两个前置只影响接任务，已经有钥匙的话，12 级就能进地牢。
 :::
 
 ## 奖励清单 / Rewards
@@ -67,9 +67,9 @@ icon: skull
 与<NPC>Captain Enduyn</NPC><CC>-192 44 -1822</CC>对话
 
 :::tip 接下来去哪？
-搞定这步就已经能进 [Infested Pit](/guide/dungeon.html#infested-pit) 啦，不过第一次打建议等到 18 级再去会稳很多！16 级可以先做 [Supply and Delivery (level 16)](/quests/lvl11-20/level%2016%20-%20supply%20and%20delivery.html) 把快捷通道开出来。
+收好任务送的钥匙，可以去打 [Infested Pit](/guide/dungeon.html#infested-pit) 啦，不过第一次打建议等到 18 级再去会稳很多！16 级可以先做 [Supply and Delivery (level 16)](/quests/lvl11-20/level%2016%20-%20supply%20and%20delivery.html) 把快捷通道开出来。
 
-[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+[查看前期路线](/guide/newbie/earlygame.html#horse-route)
 :::
 
 ## 剧情省流 / Summary

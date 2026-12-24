@@ -152,6 +152,12 @@ Tasim的记忆揭示了他在Fruma的遭遇。记忆结束后，Picard博士会�
 
 ![](/assets/img/lv25-26.png)
 
+:::tip 接下来去哪？
+这次给的 6 个 Ability Shard 够洗两次了。回城后手持碎片右键，[具体点这里看](/guide/class.html#重置技能树)。
+
+[查看前期路线](/guide/newbie/earlygame.html#lv-20)
+:::
+
 ## 剧情省流 / Summary
 
 Dr. Picard在遗忘之塔发明记忆恢复装置，邀请玩家协助寻找来自Fruma的测试对象。水手Caid为了完成自己的船，请玩家从Elkurn铁匠铺偷来包裹（里面是船铃），随后同意前往塔楼。其记忆揭露他曾在Fruma盗窃帝国物资被捕。

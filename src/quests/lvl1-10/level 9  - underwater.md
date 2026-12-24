@@ -74,7 +74,7 @@ icon: handshake-angle
 ---
 \> Break the crate and bring [4 Old Treasure] to Omango at [-540, 34, -2020]
 
-到达沉船深处，击破Damaged Crate，拿掉落物回去找<NPC>Omango</NPC><CC>-540 34 -2020</CC>交差。
+到达沉船深处，击破Damaged Crate，捡够 **4 个 `Old Treasure`** 再回去找<NPC>Omango</NPC><CC>-540 34 -2020</CC>交差。
 
 ![](/assets/img/lv9-4.png)
 
@@ -87,7 +87,7 @@ icon: handshake-angle
 :::tip 接下来去哪？
 拿到的潜水头盔千万别弄丢，后面还用得上！接下来想继续清任务就去 [Maltic's Well (level 10)](/quests/lvl1-10/level%2010%20-%20maltic's%20well.html)，或者带上钥匙回 Ragni 挑战[第一个地牢](/guide/dungeon.html#decrepit-sewers)也行！
 
-[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+[查看前期路线](/guide/newbie/earlygame.html#detlas-route)
 :::
 
 ## 剧情省流 / Summary

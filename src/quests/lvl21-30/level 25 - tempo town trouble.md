@@ -77,6 +77,12 @@ icon: route
 再次和<NPC>Homeless Major</NPC><CC>-298 43 -1147</CC>对话
 
 
+:::tip 接下来去哪？
+先认一下镇上的传送石柱，下次就不用从 Nemract 跑过来了。到了 27 级可以在时间谷接 [Déjà Vu](/quests/lvl21-30/level%2027%20-%20d%C3%A9j%C3%A0%20vu.html)。
+
+[查看前期路线](/guide/newbie/earlygame.html#lv-20)
+:::
+
 ## 剧情省流 / Summary
 
 Nemract的Tyko请求玩家前往Tempo Town，协助解决每晚袭击村庄的怪物“时之灾灵（Time Trouble）”。该村庄由市长建立，旨在收容腐化袭击的难民，但选址于时间之谷（Time Valley）后遭神秘生物侵扰。

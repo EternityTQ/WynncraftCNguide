@@ -88,6 +88,12 @@ icon: scroll
 
 
 
+:::tip 接下来去哪？
+打算往沙漠走的话，30 级可以先接 [The Mercenary](/quests/lvl21-30/level%2030%20-%20the%20mercenary.html)，奖励里有一条手镯。
+
+[查看前期路线](/guide/newbie/earlygame.html#lv-20)
+:::
+
 ## 剧情省流 / Summary
 Orikal在腐化村庄外围的传送门附近焦躁徘徊，误将前来的玩家认作暴民。得知玩家是援军后，他解释道：村庄周围突现的腐化尖刺正在侵蚀居民心智，请求玩家协助调查最高处的尖刺。
 

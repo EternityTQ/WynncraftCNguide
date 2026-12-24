@@ -19,7 +19,7 @@ icon: scroll
 
 ### Step 1 接取任务
 ---
-和<NPC>Eluzterp</NPC><CC>1172 8 -2072</CC>对话
+和<NPC>Eluzterp</NPC><CC>1172 80 -2027</CC>对话
 
 ![](/assets/img/lv31-1.png)
 
@@ -48,9 +48,15 @@ icon: scroll
 
 ### Step 5 交付任务
 ---
-和<NPC>Eluzterp</NPC><CC>1172 8 -2072</CC>对话
+和<NPC>Eluzterp</NPC><CC>1172 80 -2027</CC>对话
 
 
+
+:::tip 接下来去哪？
+现在可以进 Almuj 的饰品店了。想知道城里出了什么事，32 级去银行门口接 [A Sandy Scandal](/quests/lvl31-40/level%2032%20-%20a%20sandy%20scandal.html)。
+
+[查看前期路线](/guide/newbie/earlygame.html#lv-30)
+:::
 
 ## 剧情省流 / Summary
 

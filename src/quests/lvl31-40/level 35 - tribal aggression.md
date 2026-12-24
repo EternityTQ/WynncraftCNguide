@@ -48,6 +48,12 @@ Gold Bars建议留着，后面会有任务要来Rymek用Gold Bars买东西
 
 ![](/assets/img/lv35-4.png)
 
+:::tip 接下来去哪？
+想做 [Wrath of the Mummy（Lv.36）](/quests/lvl31-40/level%2036%20-%20wrath%20of%20the%20mummy.html) 又缺粉色羊毛？留 32 根金条就能在 Rymek 买到，别全花光了！
+
+[查看前期路线](/guide/newbie/earlygame.html#lv-30)
+:::
+
 ## 剧情省流 / Summary
 冒险者在猫头鹰部落的营地遇见首领Caras，得知他们与鹰部落因互相盗取神圣图腾而陷入百年战争。猫头鹰部落的猫头鹰图腾被鹰部落夺走，作为报复，猫头鹰部落也藏匿了对方的鹰图腾。
 

@@ -12,7 +12,7 @@ icon: scroll
 + 100 经验值![=20x](/assets/icon/Experience_Orb.gif)
 + 1 First Steps ![=20x](https://cdn.wynncraft.com/nextgen/itemguide/icons/259_15.webp)
 
-First Steps需要鉴定后使用，且需要完成cook assistant任务(Level 3)
+佩戴条件：战斗等级 **5**、完成 Cook Assistant，并鉴定戒指。
 
 
 
@@ -41,7 +41,7 @@ First Steps需要鉴定后使用，且需要完成cook assistant任务(Level 3)
 ![哎哟我滴妈](/assets/img/lv1-3_en.png)
 
 :::tip 接下来去哪？
-拿到的 First Steps 戒指先留好别扔！2 级可以顺路去农场做 [Dearly Departed (level 2)](/quests/lvl1-10/level%202%20-%20dearly%20departed.html) 学属性点加点，等 3 级搞定 [Cook Assistant (level 3)](/quests/lvl1-10/level%203%20-%20cook%20assistant.html) 后，拿去鉴定一下就能戴上啦。
+拿到的 First Steps 戒指先留好！2 级去农场做 [Dearly Departed](/quests/lvl1-10/level%202%20-%20dearly%20departed.html) 学加点，3 级回城找厨师做 [Cook Assistant](/quests/lvl1-10/level%203%20-%20cook%20assistant.html)。戒指要到 **5 级** 才能戴哦。
 
 [查看前期路线](/guide/newbie/earlygame.html#开局路线)
 :::

@@ -13,7 +13,7 @@ icon: bookmark
 
 + 270 经验值
 + 32 绿宝石![=20x](/assets/icon/Emerald.png)
-+ 可以使用Waist Apron了
++ 满足 Waist Apron 的任务要求，战斗等级满 7 级就能穿啦
 ### Step 1 接取任务
 ---
 \> Meet up with Tasim at the entrance to Nivla Woods at [-424, 71, -1595].
@@ -32,7 +32,7 @@ icon: bookmark
 ---
 \> Locate the medicine in the spider cave behind Ope at [-322, 75, -1565].
 
-从 Ope 身后的洞口 <CC>-322 75 -1565</CC> 钻进去，一路往下走到 <CC>-343 41 -1522</CC> 干掉蜘蛛女王，接着从出口出去就行
+从 Ope 身后的洞口 <CC>-322 75 -1565</CC> 钻进去，一路往下走到 <CC>-343 41 -1522</CC> 干掉蜘蛛女王。**先别出洞！** 还得拿药草。
 
 ![](/assets/img/lv4-1.png)
 
@@ -46,7 +46,7 @@ icon: bookmark
 ---
 \> Exit the cave at [-322, 71, -1565] with the medicinal herb.
 
-【鼠标右键】采集药草，随后离开洞穴。
+右键采集 **Saccharum Plant**。看到获得药草的提示再出洞，省得又跑下来一趟。
 
 ![](/assets/img/lv4-2.png)
 

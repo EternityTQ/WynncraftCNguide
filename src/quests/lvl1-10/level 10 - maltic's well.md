@@ -65,9 +65,9 @@ icon: scroll
 :::
 
 :::tip 接下来去哪？
-升到 11 级就可以去做 [Elemental Exercise (level 11)](/quests/lvl11-20/level%2011%20-%20elemental%20exercise.html) 啦，它也是后面解锁第二个地牢的前置任务之一！
+升到 11 级就可以去做 [Elemental Exercise (level 11)](/quests/lvl11-20/level%2011%20-%20elemental%20exercise.html) 啦，它也是蜘蛛洞背景任务 Arachnids' Ascent 的前置之一！
 
-[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+[查看前期路线](/guide/newbie/earlygame.html#detlas-route)
 :::
 
 ## 剧情省流 / Summary

@@ -3,7 +3,7 @@ title: 值得做的任务
 icon: money-bill
 ---
 
-这篇文章主要从货币、功能性和副本前置三个方面来介绍必做的任务
+这篇文章主要从货币、功能性和地牢剧情三个方面来挑一些值得做的任务
 
 ## 货币
 
@@ -55,8 +55,8 @@ X：解锁的功能有意义，但都不是很重要
 | [Recover The Past (level 25)](/quests/lvl21-30/level%2025%20-%20recover%20the%20past.html) | 解锁了技能树洗点功能 | XX |
 | [Tempo Town Trouble (level 25)](/quests/lvl21-30/level%2025%20-%20tempo%20town%20trouble.html) | 解锁了Nemract和Tempo Town之间的快速传送石柱<br>解锁了Time Fragment兑换 | XX |
 | [Misadventure on the Sea (level 28)](/quests/lvl21-30/level%2028%20-%20misadventure%20on%20the%20sea.html) | 去Selchar的船票不再收费 | X |
-| [A Sandy Scandal (level 32)](/quests/lvl31-40/level%2032%20-%20a%20sandy%20scandal.html) | 解锁了Almuj的银行 | XXX- |
-| [Canyon Condor (level 38)](/quests/lvl31-40/level%2034%20-%20canyon%20condor.html) | 可以使用Rymek大电梯了<br>(不重要的原因是这地方不常来) | X |
+| [A Sandy Scandal (level 32)](/quests/lvl31-40/level%2032%20-%20a%20sandy%20scandal.html) | 喜欢破案可以做，Almuj 银行现在直接就能用 | X |
+| [Canyon Condor (level 34)](/quests/lvl31-40/level%2034%20-%20canyon%20condor.html) | 可以使用Rymek大电梯了<br>(不重要的原因是这地方不常来) | X |
 | [Realm of Light I - The Worm Holes (level 54)](/quests/lvl51-60/level%2054%20-%20realm%20of%20light%20i%20-%20the%20worm%20holes.html) | 解锁了Tome系统 | XXX |
 | [The Passage(level 57)](/quests/lvl51-60/level%2057%20-%20the%20passage.html) | 解锁了Troms-猪人峡谷之间的通道<br>(不重要的原因是之后一般用快速传送卷轴了) | XX |
 | [The Order of the Grook (level 59)](/quests/lvl51-60/level%2059%20-%20the%20order%20of%20the%20grook.html) | 解锁了魔法传送通道<br>(重要的原因是奖励很值钱) | XXX |
@@ -80,9 +80,11 @@ X：解锁的功能有意义，但都不是很重要
 
 
 
-## 副本前置
+## 地牢背景任务与强制前置
 
-| 任务名 | 解锁副本 |
+前七个都是背景任务，想看剧情、拿钥匙就做。最后两个地牢才有强制前置。[查看各地牢入场等级](/guide/dungeon.html#常规地牢)
+
+| 任务名 | 对应地牢 |
 | :---: | :---: |
 | [Sewers of Ragni (level 5)](/quests/lvl1-10/level%205%20-%20sewers%20of%20ragni.html) | Decrepit Sewers |
 | [Arachnids' Ascent ( level 14 )](/quests/lvl11-20/level%2014%20-%20arachnids'%20ascent.html) | Infested Pit |
@@ -91,8 +93,8 @@ X：解锁的功能有意义，但都不是很重要
 | [Fate of the Fallen (level 43)](/quests/lvl41-50/level%2043%20-%20fate%20of%20the%20fallen.html) | Ice Barrows |
 | [Corrupted Betrayal (level 52)](/quests/lvl51-60/level%2052%20-%20corrupted%20betrayal.html) | Undergrowth Ruins |
 | [Redbeard's Booty (level 61)](/quests/lvl61-70/level%2061%20-%20redbeard's%20booty.html) | Galleon’s Graveyard |
-| [The Envoy Part II (Level 89)](/quests/lvl81-90/level%2089%20-%20the%20envoy%20part%20ii.html) | Fallen Factory | 
-| [A Journey Further (level 101)](/quests/lvl101-110/level%20101%20-%20a%20journey%20further.html) | Eldritch Outlook |
+| [The Envoy Part II (Level 89)](/quests/lvl81-90/level%2089%20-%20the%20envoy%20part%20ii.html) | Fallen Factory（强制前置） |
+| [A Journey Further (level 101)](/quests/lvl101-110/level%20101%20-%20a%20journey%20further.html) | Eldritch Outlook（强制前置） |
 
 
 

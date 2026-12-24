@@ -112,6 +112,12 @@ Selchar可以前往海洋中绝大部分的岛屿。
 
 
 
+:::tip 接下来去哪？
+以后去 Selchar 可以省下船票了！回到陆地想继续做任务，28 级还有 [The Corrupted Village](/quests/lvl21-30/level%2028%20-%20the%20corrupted%20village.html)。
+
+[查看前期路线](/guide/newbie/earlygame.html#lv-20)
+:::
+
 ## 剧情省流 / Summary
 
 Honip在Nemract酒吧佯装热情，以"出海冒险"为诱饵将玩家骗至海盗船。登船后他立即翻脸，揭露绑架真相并强迫玩家清理船舱内的七具尸骸。

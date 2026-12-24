@@ -49,13 +49,13 @@ BOSS的技能分为两个：[撼地]和[冲锋]
 
 
 :::tip
-关于马匹，可以看看[这一章](/guide/commonfunction/horse.html)
+免费送的马不用再买一遍！回 Ternaves 马棚 <CC>838 69 -1651</CC> 右键食槽，把马鞍放进左边空位，左键点它拿马哨。拿着马哨右键就能骑啦。
 :::
 
 :::tip 接下来去哪？
-拿到马先试试[怎么召唤和骑马](/guide/commonfunction/horse.html)跑两圈吧！想要解锁第二个地牢的话，14 级就可以去看 [Arachnids' Ascent (level 14)](/quests/lvl11-20/level%2014%20-%20arachnids'%20ascent.html) 的前置要求咯。
+找不到食槽？[看这里的图](/guide/commonfunction/horse.html#第一次骑马)。想看蜘蛛洞的背景剧情，14 级就可以去看 [Arachnids' Ascent (level 14)](/quests/lvl11-20/level%2014%20-%20arachnids'%20ascent.html) 的前置要求咯。
 
-[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+[查看前期路线](/guide/newbie/earlygame.html#horse-route)
 :::
 
 ## 剧情省流 / Summary

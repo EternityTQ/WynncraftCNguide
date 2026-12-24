@@ -9,7 +9,7 @@ icon: skull
 中文译名：红胡子的宝藏
 
 :::tip 重要任务
-解锁 Galleon’s Graveyard (帆船葬场) 副本
+Galleon’s Graveyard（帆船葬场）的背景任务
 :::
 
 ## 奖励清单 / Rewards

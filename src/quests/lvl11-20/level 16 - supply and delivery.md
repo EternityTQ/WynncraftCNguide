@@ -62,9 +62,9 @@ icon: route
 ![](/assets/img/lv16-4.png)
 
 :::tip 接下来去哪？
-捷径通了，以后在 Alekin 和 Detlas 之间跑腿就方便多啦！等 18 级想去打第二个地牢的话，记得先确认自己已经做完了 [Arachnids' Ascent (level 14)](/quests/lvl11-20/level%2014%20-%20arachnids'%20ascent.html) 哦。
+捷径通了，以后在 Alekin 和 Detlas 之间跑腿就方便多啦！等 18 级想去打第二个地牢的话，没有钥匙可以去做背景任务 [Arachnids' Ascent (level 14)](/quests/lvl11-20/level%2014%20-%20arachnids'%20ascent.html) 拿一把。
 
-[查看前期路线](/guide/newbie/earlygame.html#开局路线)
+[查看前期路线](/guide/newbie/earlygame.html#horse-route)
 :::
 
 ## 剧情省流 / Summary

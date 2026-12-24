@@ -65,6 +65,12 @@ icon: scroll
 
 
 
+:::tip 接下来去哪？
+还想出海寻宝？到 40 级可以看看 [Ice Nations](/quests/lvl31-40/level%2040%20-%20ice%20nations.html)，出发前先看一眼任务地点。
+
+[查看前期路线](/guide/newbie/earlygame.html#lv-30)
+:::
+
 ## 剧情省流 / Summary
 退休水手Damiral在Llevigar城外拦下冒险者，讲述古代海盗船长Hastor将财宝藏在城中的传说。他提出合作寻宝，声称只要解开四道谜题就能找到宝藏，并许诺平分财富。
 

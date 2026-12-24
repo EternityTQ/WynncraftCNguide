@@ -11,13 +11,13 @@ icon: skull
 中文译名：Ragni的下水道
 
 :::tip 5 级先做任务拿钥匙，地牢可以晚点再打！
-本页写的是拿钥匙的前置任务流程。正式地牢 Decrepit Sewers 虽然 5 级就能进，但第一次去还是建议练到 9 级、装备换好再来打会轻松很多。
+这是 Decrepit Sewers 的背景任务，做完送钥匙。地牢最低 3 级能进，头一次玩建议等到 9 级，正好能穿上这次送的胸甲！
 :::
 
 ## 奖励清单 / Rewards
 
 + 450 经验值![=20x](/assets/icon/Experience_Orb.gif)
-+ Thoracic(胸甲，需要鉴定)
++ Thoracic（9 级胸甲，需要鉴定）
 + 1 Decrepit Sewers Dungeon Key(Ragni下水道副本的钥匙)
 + 1 Witherhead's Rib（Dungeon Fragments 素材）
 

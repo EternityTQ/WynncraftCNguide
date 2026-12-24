@@ -14,7 +14,7 @@ icon: scroll
 
 + 16600经验值![=20x](/assets/icon/Experience_Orb.gif)
 + 128绿宝石![=20x](/assets/icon/Emerald.png)
-+ Mummy's Rag(胸甲)
++ Mummy's Rag（38 级胸甲）
 
 ### Step 1 接取任务
 ---
@@ -74,6 +74,12 @@ icon: scroll
 
 
 
+
+:::tip 接下来去哪？
+刚拿到的胸甲要 38 级才能穿。还差点经验的话，先看看附近有没有没开过的洞穴。
+
+[查看前期路线](/guide/newbie/earlygame.html#lv-30)
+:::
 
 ## 剧情省流 / Summary
 在沙漠营地中，流亡者Ormrod向冒险者求助，透露自己因误闯北方古墓唤醒了古代木乃伊而遭受诅咒。他恳求冒险者前往Almuj城寻找研究木乃伊的学者Achper寻求解法，却因害怕诅咒波及他人而拒绝亲自返回城市。

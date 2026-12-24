@@ -110,6 +110,12 @@ icon: scroll
 
 
 
+:::tip 接下来去哪？
+沙漠东边还有个地牢。想先看看它的故事，33 级去找 Junes 接 [Kingdom of Sand](/quests/lvl31-40/level%2033%20-%20kingdom%20of%20sand.html)。
+
+[查看前期路线](/guide/newbie/earlygame.html#lv-30)
+:::
+
 ## 剧情省流 / Summary
 
 Almuj的银行卫兵请求冒险者协助调查一系列可疑的盗窃事件。

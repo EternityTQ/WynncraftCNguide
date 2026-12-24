@@ -47,6 +47,12 @@ icon: scroll
 
 回去找<NPC>Laen</NPC><CC>24 37 -2199</CC>对话
 
+:::tip 接下来去哪？
+在 Nemract 再升一级，去找 Tyko 接 [Tempo Town Trouble](/quests/lvl21-30/level%2025%20-%20tempo%20town%20trouble.html)，以后去时间谷就方便多了。
+
+[查看前期路线](/guide/newbie/earlygame.html#lv-20)
+:::
+
 ## 剧情省流 / Summary
 
 Nemract的居民Laen请求玩家寻回家族遗物《骸骨之书》（Book of the Bones）。该书记载了古代强大生物与地点的秘密，在Ancient Nemract毁灭时被骷髅盗走，现藏于废墟中的失落之塔（Lost Tower）。

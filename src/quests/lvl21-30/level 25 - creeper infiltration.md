@@ -93,6 +93,12 @@ icon: scroll
 
 然后回去找<NPC>Thomas</NPC><CC>-608 89 -1431</CC>
 
+:::tip 接下来去哪？
+把 Creeper Mask 存好。想换技能树的点法？同样是 25 级，去做 [Recover the Past](/quests/lvl21-30/level%2025%20-%20recover%20the%20past.html) 就能解锁洗点。
+
+[查看前期路线](/guide/newbie/earlygame.html#lv-20)
+:::
+
 ## 剧情省流 / Summary
 
 食物管理员Thomas向玩家寻求帮助，称猪人占据了通往谷物田的隧道，并疑似用TNT破坏作物。玩家进入隧道时，遭遇自爆的爬行者（Creeper），被炸回落谷底并带回爬行者皮肤。
