@@ -46,7 +46,7 @@ Emerald Merchant的标志是绿宝石
 ![](/assets/img/bank2.jpg)
 :::
 
->除了银行外，还有专门存放杂项物品、Tome的“银行”，[具体见这里](/guide/commonfunction/house.html)
+> 找不到存入的物品、转移装备给小号或银行空间不足，详见[仓库与背包管理](/guide/commonfunction/storage.html)。
 
 ## Item Identifier
 ~~知名绿宝石诈骗商~~
@@ -118,9 +118,11 @@ Potion Merchant的标志是治疗药水+红紫色地毯
 :::
 
 ## Scroll Merchant
-卷轴商人能出售当前城市的传送卷轴，玩家可以通过在任意安全区域使用传送卷轴来进行快速传送
+卷轴商人出售传送卷轴。找个安全、允许传送的地方，手持卷轴右键，站稳等倒计时走完就能回城。
 
-只有大城市例如Ragni、Detlas才存在Scroll Merchant，较小的城市是没有Scroll Merchant的。
+前往未探索的区域时，可查看[快速旅行与交通](/guide/commonfunction/travel.html)了解坐船、隧道和飞艇路线。
+
+Ragni、Detlas都有卷轴商人，但并非每个城镇都有。
 
 你还可以在Scroll Merchant买到其他城市的传送卷轴，但是注意会比其他城市高几倍的价格，最好只买当前城市的。
 

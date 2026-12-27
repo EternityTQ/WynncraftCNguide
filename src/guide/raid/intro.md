@@ -56,7 +56,15 @@ TNA则需要角色重新完成前置任务才可参加。
 
 这一章主要负责把Raid共通的系统讲清楚，各个Raid具体有哪些挑战房、BOSS怎么打，会放在对应Raid的单独页面中。
 
+<span id="start-raid"></span>
+
 ## 如何开始一场Raid？
+
+:::warning 65级后的入场登记与任务等级
+从 **65级** 开始，进入 Raid 前需前往 Cinfras 附近的银牛大厦（Silverbull Company Headquarters），在一楼南翼找 `Raid Chief`（X 为 -101，Z 为 -4777）免费加入 Raid Division（注意不要与另一侧的 Lootrun Chief 混淆）。
+
+此外，表中标注的是**角色入场等级**。例如 TCC 标注 95 级，但前置任务 [The Breaking Point](/quests/lvl91-100/level%2097%20-%20the%20breaking%20point.html) 需要 97 级才能接取；首个角色需先完成任务，之后小号 95 级即可入场。
+:::
 
 你可以通过两种方式进入Raid队列：
 

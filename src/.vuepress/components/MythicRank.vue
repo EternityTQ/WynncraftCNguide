@@ -51,7 +51,8 @@
 
 <script setup>
 import { computed, nextTick, ref, useSlots, watch } from 'vue';
-import mythicIconsJson from './data/mythic-icons.json';
+import { findItem, equipmentIcon } from './equipment.js';
+import { itemTooltipPosition } from './itemTooltip.js';
 import MythicItem from './MythicItem.vue';
 
 const props = defineProps({
@@ -69,10 +70,6 @@ const LAMPS = [
   { icon: 'earth-americas', label: 'World Event (WE)' },
   { icon: 'sun', label: '其他日常' },
 ];
-
-const iconMap = new Map(
-  Object.entries(mythicIconsJson).map(([name, icon]) => [name.toLowerCase(), { name, icon }])
-);
 
 function extractVNodeText(vnodes) {
   if (!vnodes) return '';
@@ -118,13 +115,13 @@ function parseRankText(text) {
 
       const masterworkMatch = rawName.match(/^Masterwork\s+(.+)$/i);
       const baseLookupKey = (masterworkMatch ? masterworkMatch[1] : rawName).toLowerCase();
-      const found = iconMap.get(baseLookupKey);
+      const found = findItem(baseLookupKey);
       const displayName = masterworkMatch
         ? `Masterwork ${found ? found.name : masterworkMatch[1]}`
         : found
           ? found.name
           : rawName;
-      const icon = found ? found.icon : '';
+      const icon = equipmentIcon(findItem(displayName) ?? found ?? {});
       const href =
         '#' +
         displayName
@@ -152,45 +149,6 @@ const popupRef = ref(null);
 const tooltipStyle = ref({});
 let hoverSeq = 0;
 
-function placeTooltip() {
-  if (!anchorEl.value || !popupRef.value) return;
-  const rect = anchorEl.value.getBoundingClientRect();
-  const popupRect = popupRef.value.getBoundingClientRect();
-  const w = popupRect.width;
-  const h = popupRect.height;
-  const vw = document.documentElement.clientWidth;
-  const vh = document.documentElement.clientHeight;
-  const gutter = 8;
-  const gap = 10;
-
-  const maxLeft = Math.max(gutter, vw - w - gutter);
-  const maxTop = Math.max(gutter, vh - h - gutter);
-  const centeredLeft = Math.max(gutter, Math.min(maxLeft, rect.left + rect.width / 2 - w / 2));
-  const centeredTop = Math.max(gutter, Math.min(maxTop, rect.top + rect.height / 2 - h / 2));
-
-  let left = centeredLeft;
-  let top = gutter;
-
-  if (rect.top - h - gap >= gutter) {
-    top = rect.top - h - gap;
-  } else if (rect.bottom + gap + h <= vh - gutter) {
-    top = rect.bottom + gap;
-  } else if (rect.right + gap + w <= vw - gutter) {
-    left = rect.right + gap;
-    top = centeredTop;
-  } else if (rect.left - gap - w >= gutter) {
-    left = rect.left - gap - w;
-    top = centeredTop;
-  } else {
-    top = gutter;
-  }
-
-  tooltipStyle.value = {
-    left: `${left}px`,
-    top: `${top}px`,
-  };
-}
-
 function handleEnter(name, event) {
   if (event.pointerType === 'touch') return;
   const seq = ++hoverSeq;
@@ -198,7 +156,7 @@ function handleEnter(name, event) {
   hoveredName.value = name;
   nextTick(() => {
     if (seq !== hoverSeq || hoveredName.value !== name) return;
-    placeTooltip();
+    if (popupRef.value) tooltipStyle.value = itemTooltipPosition(anchorEl.value, popupRef.value);
   });
 }
 
@@ -264,6 +222,7 @@ watch(hoveredName, (name, _, onCleanup) => {
 }
 
 .rank-weapon-icon {
+  image-rendering: pixelated;
   width: 48px;
   height: 48px;
   object-fit: contain;
@@ -315,8 +274,7 @@ watch(hoveredName, (name, _, onCleanup) => {
   position: fixed;
   z-index: 999999;
   pointer-events: none;
-  max-height: calc(100vh - 16px);
-  overflow: hidden;
+  width: max-content;
 }
 
 .rank-tooltip-fade-enter-active,

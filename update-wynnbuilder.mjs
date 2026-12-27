@@ -3,6 +3,8 @@ import { readFile, writeFile, rename, mkdtemp, rm } from 'node:fs/promises'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
+import { updateIcons } from './scripts/update-equipment-icons.mjs'
+
 const dir = fileURLToPath(new URL('./src/.vuepress/components/data/', import.meta.url))
 const base = 'https://wynnbuilder.github.io/'
 const files = ['majid.json', 'items.json', 'atree.json']
@@ -84,7 +86,9 @@ async function update() {
   }
 }
 
-update().catch(error => {
+update().then(() => updateIcons().catch(error => {
+  console.warn('装备数据已更新，图标同步失败，可单独运行 node scripts/update-equipment-icons.mjs', error.message)
+})).catch(error => {
   console.error('更新失败：' + error.message)
   process.exitCode = 1
 })

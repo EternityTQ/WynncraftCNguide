@@ -13,7 +13,7 @@ icon: shield
 
 Tcc是当前游戏流程内最难的raid之一
 
-Tcc可以产出当前版本的毕业防具tome与功能性tome(包括最高-5% spell cost的mythic tome)，是游戏重要流程之一。
+想刷防具Tome、移速或技能减耗词条的，可以看看TCC。不同等级的Tome数值不一样，具体见[各级减耗Tome对照表](/guide/advancesystem/tome.html#mysticism)。
 
 :::danger
 tcc的BOSS战对生存有较大的要求

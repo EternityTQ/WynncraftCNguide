@@ -14,7 +14,12 @@
       <textarea v-if="shareFallback" rows="2" readonly :value="shareFallback"
         aria-label="Wynntils 分享字符串，选中后可手动复制" @focus="$event.target.select()" />
     </div>
-    <img v-if="icon" :src="icon" :alt="item.name" class="item-icon">
+    <span v-if="icon && item.icon?.format === 'skin' && icon.endsWith('.png')"
+      class="item-icon skin-head" role="img" :aria-label="item.name">
+      <img :src="icon" alt="" loading="lazy">
+      <img :src="icon" alt="" loading="lazy">
+    </span>
+    <img v-else-if="icon" :src="icon" :alt="item.name" class="item-icon" loading="lazy">
     
     <div class="item-details">
       <p class="item-header">
@@ -57,11 +62,12 @@
       </p>
 
       <p class="attribute-bonus" v-if="item.str || item.dex || item.int || item.def || item.agi">
-        <template v-if="item.str"><span :class="item.str > 0 ? 'bonus-positive' : 'bonus-negative'">{{ item.str > 0 ? '+' : '' }}{{ item.str }}</span> Strength<br></template>
-        <template v-if="item.dex"><span :class="item.dex > 0 ? 'bonus-positive' : 'bonus-negative'">{{ item.dex > 0 ? '+' : '' }}{{ item.dex }}</span> Dexterity<br></template>
-        <template v-if="item.int"><span :class="item.int > 0 ? 'bonus-positive' : 'bonus-negative'">{{ item.int > 0 ? '+' : '' }}{{ item.int }}</span> Intelligence<br></template>
-        <template v-if="item.def"><span :class="item.def > 0 ? 'bonus-positive' : 'bonus-negative'">{{ item.def > 0 ? '+' : '' }}{{ item.def }}</span> Defence<br></template>
-        <template v-if="item.agi"><span :class="item.agi > 0 ? 'bonus-positive' : 'bonus-negative'">{{ item.agi > 0 ? '+' : '' }}{{ item.agi }}</span> Agility<br></template>
+        <template v-for="(label, key) in pointNames" :key="key">
+          <template v-if="item[key]">
+            <SkillPointEye v-if="item.category === 'weapon'" />
+            <span :class="item[key] > 0 ? 'bonus-positive' : 'bonus-negative'">{{ signed(item[key]) }}</span> {{ label }}<br>
+          </template>
+        </template>
       </p>
 
       <p class="bonuses" v-if="identifications.length > 0 || majorIds.length > 0">
@@ -191,6 +197,7 @@ const pricing = computed(() => {
     total: rollCount.value ? formatEmeralds(total) : null,
   };
 });
+const pointNames = { str: 'Strength', dex: 'Dexterity', int: 'Intelligence', def: 'Defence', agi: 'Agility' };
 const signed = value => (value > 0 ? '+' : '') + value;
 const translatedMajors = computed(() => props.majorIds.map(mid => ({
   ...mid,
@@ -364,7 +371,21 @@ const formatMajorIdDesc = (desc) => {
 .powder-special-title.fire { color: #FF5555; }
 .powder-special-title.air { color: #FFFFFF; }
 .translated-lore { white-space: pre-line; }
+/* 64×32 和 64×64 皮肤的正脸与帽层分别从 (8,8)、(40,8) 开始 */
+.skin-head { position: relative; overflow: hidden; }
+.skin-head img {
+  position: absolute;
+  width: 800%;
+  max-width: none;
+  height: auto;
+  top: -100%;
+  left: -100%;
+  image-rendering: pixelated;
+}
+.skin-head img + img { left: -500%; }
 .item-icon {
+  object-fit: contain;
+  image-rendering: pixelated;
   width: 80px;
   height: 80px;
   display: block;

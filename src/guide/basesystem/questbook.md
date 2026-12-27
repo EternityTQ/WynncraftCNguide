@@ -180,9 +180,7 @@ Wynntils的第三方任务书不稳定，容易出问题，因此比较建议读
 
 ![](/assets/img/questbook11.jpg)
 
-更是有点鸡肋...
-
-和副本一样，就不过多介绍了
+第一次打可以跟着信标去门口认认路，想直接排队输入 `/pf` 即可。等级足够但无法点击 Ready 时，需检查前置任务、背包里的 Rune 以及[65级的入场登记要求](/guide/raid/intro.html#start-raid)。
 
 ## Boss Altar
 
@@ -218,3 +216,15 @@ BOSS祭坛通常较为隐蔽，在这之前如果没有wiki的话
 
 
 
+
+## World Event
+
+切到 World Event 可以查看并追踪即将开始的事件，点击后跟随信标到达触发圈等待开打。尚未进入准备时间的事件无法追踪。
+
+和朋友一起去记得提前组队，站在同一个圈里也可能各打各的，详见[世界事件](/guide/advancesystem/worldevent.html)。
+
+## Time Trial
+
+切到 Time Trial 可选择已解锁的坐骑赛道并追踪至起点。开跑后需按顺序通过所有检查点，漏掉检查点即使先到终点也不会计为完成。
+
+这是单人计时赛。不同赛道要求的坐骑、任务和奖励见[坐骑计时赛表](/guide/commonfunction/horse.html#trials)。

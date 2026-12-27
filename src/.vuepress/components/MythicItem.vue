@@ -12,10 +12,10 @@
     
     <ClientOnly>
       <Teleport to="body">
-        <Transition name="fade">
+        <Transition name="item-fade">
           <div 
             v-if="showTooltip" 
-            class="mythic-tooltip-teleported"
+            ref="popupRef" class="mythic-tooltip-teleported"
             :style="tooltipStyle"
           >
             <ItemPanelBlock 
@@ -52,11 +52,11 @@
 </template>
 
 <script setup>
-import { ref, computed, onMounted } from 'vue';
+import { ref, computed, onMounted, nextTick, watch } from 'vue';
 
-import itemsJson from './data/items.json';
+import { findItem, equipmentIcon } from './equipment.js';
+import { itemTooltipPosition } from './itemTooltip.js';
 import majidJson from './data/majid.json';
-import mythicIconsJson from './data/mythic-icons.json';
 
 import ItemPanelBlock from './ItemPanelBlock.vue'; 
 
@@ -86,14 +86,7 @@ onMounted(() => {
 const resolvedName = computed(() => props.name || slotText.value);
 
 // 获取对应物品的底层数据
-const itemData = computed(() => {
-  const targetName = resolvedName.value;
-  if (!targetName) return {};
-  return itemsJson.items.find(i => 
-    i.name.toLowerCase() === targetName.toLowerCase() || 
-    (i.displayName && i.displayName.toLowerCase() === targetName.toLowerCase())
-  ) || {};
-});
+const itemData = computed(() => findItem(resolvedName.value) ?? {});
 
 // 检查是否真实读取到了数据
 const hasValidData = computed(() => Object.keys(itemData.value).length > 0);
@@ -105,11 +98,7 @@ const itemTierClass = computed(() => {
 });
 
 // 匹配图标
-const iconUrl = computed(() => {
-  if (itemData.value.tier !== 'Mythic') return null;
-  const baseName = resolvedName.value.replace(/^Masterwork\s+/i, '');
-  return mythicIconsJson[baseName] || null;
-});
+const iconUrl = computed(() => equipmentIcon(itemData.value));
 
 // 鉴定范围计算 (包含 Cost 类词条的反转逻辑)
 const calcRoll = (val, lowerIsBetter = false, isFixed = false) => {
@@ -309,21 +298,25 @@ const majorIds = computed(() => {
 const showTooltip = ref(false);
 const tooltipStyle = ref({});
 
-const handleMouseEnter = () => {
-  // 即使没有数据也不 return，以展示报错面板
-  if (wrapperRef.value) {
-    const rect = wrapperRef.value.getBoundingClientRect();
-    tooltipStyle.value = {
-      top: `${rect.top + window.scrollY - 10}px`,
-      left: `${rect.left + window.scrollX + (rect.width / 2)}px`
-    };
-  }
+const popupRef = ref(null);
+const handleMouseEnter = async () => {
   showTooltip.value = true;
+  await nextTick();
+  if (showTooltip.value && wrapperRef.value && popupRef.value) {
+    tooltipStyle.value = itemTooltipPosition(wrapperRef.value, popupRef.value);
+  }
 };
+const handleMouseLeave = () => { showTooltip.value = false; };
 
-const handleMouseLeave = () => {
-  showTooltip.value = false;
-};
+watch(showTooltip, (visible, _, onCleanup) => {
+  if (!visible) return;
+  window.addEventListener('scroll', handleMouseLeave, true);
+  window.addEventListener('resize', handleMouseLeave);
+  onCleanup(() => {
+    window.removeEventListener('scroll', handleMouseLeave, true);
+    window.removeEventListener('resize', handleMouseLeave);
+  });
+});
 </script>
 
 <style scoped>
@@ -365,18 +358,12 @@ const handleMouseLeave = () => {
 <style>
 /* 传送至 Body 后的全局定位样式 */
 .mythic-tooltip-teleported {
-  position: absolute;
-  transform: translate(-50%, -100%);
+  position: fixed;
+  width: max-content;
   z-index: 999999;
   pointer-events: none;
 }
 
-/* 动画效果：改由比最终位置偏高（-8px）的地方轻柔落下 */
-.fade-enter-active, .fade-leave-active {
-  transition: opacity 0.15s ease-out, transform 0.15s ease-out;
-}
-.fade-enter-from, .fade-leave-to {
-  opacity: 0;
-  transform: translate(-50%, calc(-100% - 8px)); 
-}
+.item-fade-enter-active, .item-fade-leave-active { transition: opacity 0.15s ease-out; }
+.item-fade-enter-from, .item-fade-leave-to { opacity: 0; }
 </style>
